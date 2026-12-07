@@ -47,3 +47,4 @@ build
 keystore.properties
 *.jks
 *.keystore
+node.key
