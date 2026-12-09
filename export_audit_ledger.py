@@ -47,6 +47,23 @@ def export_ledger():
         "records": records
     }
     
+    prev_master_root = None
+    prev_records = None
+    if os.path.exists(OUTPUT_FILE):
+        try:
+            with open(OUTPUT_FILE, "r", encoding="utf-8") as existing_f:
+                prev_data = json.load(existing_f)
+            prev_master_root = prev_data.get("masterStateRoot")
+            prev_records = prev_data.get("records")
+        except Exception:
+            prev_master_root = None
+            prev_records = None
+
+    ledger_changed = (prev_master_root != master_root_hash) or (prev_records != records)
+    if not ledger_changed and os.path.exists(OUTPUT_FILE):
+        with open(OUTPUT_FILE, "r", encoding="utf-8") as existing_f:
+            summary = json.load(existing_f)
+
     with open(OUTPUT_FILE, 'w') as f:
         json.dump(summary, f, indent=2)
         
