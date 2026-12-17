@@ -5,6 +5,11 @@
       "abstract": "Abstract 544",
       "status": "VERIFIED",
       "sha512_anchor": "5023474e056f7de58a202fa17c122711fd7ddd9e6d2083da364856a3831991ebb3aee36633162581d435d18f97a3e841784bd11a9984dfdb9c19db3031650c5c"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "ESCALATION_REQUIRED",
+      "days_elapsed": 80
     }
   ]
 }

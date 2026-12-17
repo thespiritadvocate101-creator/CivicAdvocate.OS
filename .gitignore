@@ -48,3 +48,6 @@ keystore.properties
 *.jks
 *.keystore
 node.key
+
+codespaces-blank/
+artifacts/sample_record.jsonld

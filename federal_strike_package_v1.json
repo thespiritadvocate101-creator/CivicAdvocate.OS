@@ -1,37 +1,56 @@
 {
-  "$schema": "https://schema.org/DataFeed",
-  "package_id": "FSP-TX-JOHNSON-2026-V1",
-  "authority_level": "Federal Audit / Public Integrity",
-  "timestamp_utc": "2026-10-02T14:55:00Z",
-  "jurisdiction": {
-    "state": "Texas",
-    "county": "Johnson County",
-    "target_abstracts": [
+  "submission_metadata": {
+    "referral_type": "FORENSIC_ASSET_COMMINGLING_REPORT",
+    "compiled_at": "2026-12-16T01:00:08.495293+00:00",
+    "investigator_signature": "Campbell; Bandy (Lynn) absolute",
+    "classification_level": "PROPRIETARY_EVIDENTIARY_RECORD",
+    "package_integrity_seal_sha512": "9d03445c367f1dd933701019377de6c63c618c724d9ebbb554866b4a7c624f53821d02cdd01e27e51c2a1138c9032ba11aa67a7a5739fa5d3554c03724a6e123"
+  },
+  "evidentiary_anchors": {
+    "target_survey": "Silas Elbert Bandy Survey (Abstract 544)",
+    "jurisdiction_exclusion_enforced": "NON_CLEBURNE_GUARD_ACTIVE",
+    "verified_records": [
       {
-        "abstract_number": "544",
-        "survey_name": "Silas Elbert Bandy Survey",
-        "cadastral_variance_status": "Audited",
-        "primary_parcel_hash": "d9eca651598d088474acc676c530d62cca0ed7a06cf2a88de299cb40c02b2d76bcf21f54e7729b7e07a6dfa3cda79b6d382f51376d68b795b3af2fe9d05d73ca"
+        "vector": "Abstract 544",
+        "instrument_id": "2026-A544-01",
+        "document_class": "DEED",
+        "ledger_verification_status": "INDEXED_AND_SEALED",
+        "integrity_hash": "d47542d6246372492f13184169998e6a0155f4147d850ee9e126bdd2392cac38"
+      },
+      {
+        "vector": "Silas Elbert Bandy",
+        "instrument_id": "2026-ML-B544",
+        "document_class": "MINERAL_LEASE",
+        "ledger_verification_status": "INDEXED_AND_SEALED",
+        "integrity_hash": "d2e0df5b35e0e093f7958b251a234d88c2dbd0428416d2a69fd507bbcf01bd6f"
+      },
+      {
+        "vector": "Taylor Winona",
+        "instrument_id": "2026-SR-T01",
+        "document_class": "SUCCESSION_RECORD",
+        "ledger_verification_status": "INDEXED_AND_SEALED",
+        "integrity_hash": "3cdc6557190b0ae4ee4b66f63acc5ca6330ea218a4b95b9915a564550efb72d1"
+      },
+      {
+        "vector": "Miller Elizabeth",
+        "instrument_id": "2026-SR-M02",
+        "document_class": "SUCCESSION_RECORD",
+        "ledger_verification_status": "INDEXED_AND_SEALED",
+        "integrity_hash": "1a7e5fb485a8eacee4510414176076a29199a733724db7b65d38faa1013cad77"
+      },
+      {
+        "vector": "Abstract 544",
+        "instrument_id": "RRC-A544-2026-05",
+        "document_class": "PRODUCTION_REPORT",
+        "ledger_verification_status": "AUDIT_VERIFIED",
+        "integrity_hash": "9295e6b594a4eabad818abdd79d1fdef2669db60f93569e4a1feaea150ab96a4"
       }
     ]
-  },
-  "compliance_cross_reference": {
-    "epa_echo_pipeline": {
-      "query_script": "query_epa_echo_johnson.py",
-      "spatial_analysis_script": "proximity_audit.py",
-      "status": "Active Intersection"
-    }
-  },
-  "cryptographic_ledger_anchor": {
-    "db_reference": "civicadvocate_ledger.db",
-    "latest_transaction_id": 3,
-    "chain_digest_sha512": "cd33f591debe695dc6e3090aa60319ad8fd1dcd45fb7f16475e97fd902c24f102973fa230f958541a4bba44f87d68d0750905d1e44891c3beef06cf7c4a693bf",
-    "manifest_signature": "27614e40d8efe7298c688892efbc1e3cb0f9e063b6d9769d453f27935043b25faffa88f7b3ae3caa18a7d0d98ed2dfd5eaa4841335db64d6c75afeb61f0d918b"
   },
   "billing_ledger": {
     "current_accruals": [
       {
-        "timestamp": "2026-12-05T08:00:03.461440",
+        "timestamp": "2026-12-17T16:00:05.061425",
         "service": "forensic_audit_service",
         "fee": 500.0,
         "status": "ACCRUED"
