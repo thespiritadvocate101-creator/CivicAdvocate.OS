@@ -3,13 +3,13 @@
     "https://www.w3.org/2018/credentials/v1",
     "https://w3id.org/security/suites/ed25519-2020/v1"
   ],
-  "id": "urn:uuid:civicadvocate-audit-opbnb-20261218205502",
+  "id": "urn:uuid:civicadvocate-audit-opbnb-20261218210003",
   "type": [
     "VerifiableCredential",
     "AuditLedger"
   ],
   "issuer": "urn:did:civicadvocate:os:core",
-  "issuanceDate": "2026-12-18T20:55:02.528272+00:00Z",
+  "issuanceDate": "2026-12-18T21:00:03.116754+00:00Z",
   "credentialSubject": {
     "id": "urn:civicadvocate:opbnb:transfers",
     "transfers": [
@@ -14675,6 +14675,61 @@
         "valueWei": "0",
         "evidenceSeal": "617ca1adab07aea62efaf9af8ef2a97de45006c0f33ab3296f082ea6500cd0ab85f3d625602aef861c54aa10cae17364e150c2356565790f7f90756197d1a979",
         "recordedAt": "2026-12-18T14:55:01.818335-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0xf69b7e99967d203789fdd4571826c365bf5f5eda1051cc9d62a0b2f1277ab181",
+        "blockNumber": 218042671,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "0d838dead35fed2afe237b6356c4c436a9ee154948888e3efe9f97efe5787ed23aeb21dcd1f6248d5c77f3712f6ab949f0d9fbeb85a6510cc1a4dd3d3574a58e",
+        "recordedAt": "2026-12-18T15:00:02.586670-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0x24d8e88f29669cf05d36d6c0e21935ad08d5f8993d8fb4cb4817fbac0e05f50f",
+        "blockNumber": 218042672,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "88c10dd3d07551c0775d5e95adb9e39df15815b25e922b83f2f51678ac0c227c80b696d5fb9232d853030e7d2bbfd8ddc1f7b37c049658e19d6398dfcb56d47b",
+        "recordedAt": "2026-12-18T15:00:02.476447-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0xc64aea0dd62cd7cde13e6a899a04e89ccb18cfddbb2fdcdcb6a4c59f00008d96",
+        "blockNumber": 218042673,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "bb738ae1c7fa6698d0c6dab04abdd3fe9958a90b055f38ddfee0d3930f6c772419796221e8217b6e50165b2eb04cc6b0b82adeda281b05b0da73a457aa9d6d35",
+        "recordedAt": "2026-12-18T15:00:02.387913-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0x0e2a88433cc66aaaf1829ddc0183f90c592c2d9276ea2980873cb7110df3e823",
+        "blockNumber": 218042674,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "e48431b1c726c110e5dd0b1099b4ed20ef03c92b54afface4c9a285de61ddda90c739aa81cb528cd617f4c4b0ffb6e2ea8728ce45f41a3a4637b69cd45eee344",
+        "recordedAt": "2026-12-18T15:00:02.299206-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0xf3592719101c0b06415550a663c9d2fc27bb338148aec718709ebeb6e93122ca",
+        "blockNumber": 218042675,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "140c6750f0a3b5c0d53b17a6469ea939007c750f68c68f8a4efb6dc73ea146cf222012c97b8b234a22219370705797c7c764c51fbf31f27e8e1928c31ecc3565",
+        "recordedAt": "2026-12-18T15:00:02.215687-06:00"
       }
     ]
   }
