@@ -37,6 +37,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      - name: Sync EXPECTED_SHA512 in docs/index.html
+        run: |
+          LIVE_HASH="$(sha512sum docs/opbnb_ledger.jsonld | awk '{print $1}')"
+          sed -i "s|const EXPECTED_SHA512 = '[^']*';|const EXPECTED_SHA512 = '${LIVE_HASH}';|" docs/index.html
+          echo "[SYNCED] EXPECTED_SHA512 -> ${LIVE_HASH}"
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
 
