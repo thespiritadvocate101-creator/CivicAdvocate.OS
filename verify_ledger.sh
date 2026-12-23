@@ -59,22 +59,57 @@ if stored != computed:
 print(f"[PASS] Manifest seal verified: {computed[:16]}...")
 PY
 else
-  echo "[WARN] earmark_routing_manifest.json not found; skipping manifest seal validation."
+  echo "[FAIL] earmark_routing_manifest.json not found." >&2
+  exit 1
+fi
+
+if [ -f "docs/opbnb_ledger.jsonld" ]; then
+  echo "[*] Verifying docs/opbnb_ledger.jsonld schema and SHA-512 seal..."
+  if [ -f "docs/opbnb_ledger.jsonld.sha512" ]; then
+    sha512sum -c docs/opbnb_ledger.jsonld.sha512
+  fi
+  python3 - <<'PY'
+import hashlib, json, sys
+
+with open("docs/opbnb_ledger.jsonld", "rb") as f:
+    raw = f.read()
+
+computed_sha512 = hashlib.sha512(raw).hexdigest()
+doc = json.loads(raw.decode("utf-8"))
+
+transfers = doc.get("credentialSubject", {}).get("transfers")
+if not isinstance(transfers, list) or len(transfers) == 0:
+    print("[FAIL] docs/opbnb_ledger.jsonld has no valid credentialSubject.transfers records.", file=sys.stderr)
+    raise SystemExit(1)
+
+with open("earmark_routing_manifest.json", "r", encoding="utf-8") as f:
+    manifest = json.load(f)
+
+bound_sha512 = manifest.get("opbnb_ledger_binding", {}).get("sha512")
+if not bound_sha512:
+    print("[FAIL] earmark_routing_manifest.json missing opbnb_ledger_binding.sha512.", file=sys.stderr)
+    raise SystemExit(1)
+
+if computed_sha512 != bound_sha512:
+    print(f"[FAIL] opbnb_ledger.jsonld SHA-512 mismatch. Bound={bound_sha512} Computed={computed_sha512}", file=sys.stderr)
+    raise SystemExit(1)
+
+print(f"[PASS] opbnb_ledger.jsonld verified ({len(transfers)} transfers, SHA-512={computed_sha512[:16]}...).")
+PY
+else
+  echo "[FAIL] docs/opbnb_ledger.jsonld not found." >&2
+  exit 1
 fi
 
 if [ -f "ledger_export.jsonld" ] && [ -f "ledger_export.jsonld.sha512" ]; then
-  echo "[*] Verifying SHA-512 checksum..."
+  echo "[*] Verifying legacy ledger_export.jsonld SHA-512 checksum..."
   sha512sum -c ledger_export.jsonld.sha512
-else
-  echo "[WARN] ledger_export.jsonld or checksum file not found; skipping SHA-512 validation."
 fi
 
 if [ -f "ledger_export.jsonld" ] && [ -f "ledger_export.jsonld.sig" ] && [ -f "ed25519_public.pem" ]; then
   echo "[*] Verifying Ed25519 signature..."
   openssl pkeyutl -verify -pubin -inkey ed25519_public.pem -sigfile ledger_export.jsonld.sig -in ledger_export.jsonld
   echo "[PASS] Ed25519 signature verification succeeded."
-else
-  echo "[WARN] Signature inputs not found; skipping Ed25519 validation."
 fi
 
 echo "[PASS] Ledger integrity verification completed successfully."
