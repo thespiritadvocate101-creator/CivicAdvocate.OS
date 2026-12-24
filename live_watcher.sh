@@ -25,6 +25,28 @@ get_free_mb() {
     df -Pm "$PREFIX" | awk 'NR==2 {print $4}'
 }
 
+verify_pages_deployment() {
+    local head_sha
+    head_sha="$(git rev-parse HEAD 2>/dev/null || true)"
+    if command -v gh >/dev/null 2>&1 && [ -n "$head_sha" ]; then
+        echo "[*] Waiting for GitHub Pages deployment on ${head_sha:0:8}..."
+        sleep 5
+        local run_id
+        run_id="$(gh run list --workflow "Verify and Publish Ledger" --commit "$head_sha" --limit 1 --json databaseId --jq '.[0].databaseId' 2>/dev/null || true)"
+        if [ -n "$run_id" ] && [ "$run_id" != "null" ]; then
+            gh run watch "$run_id" --exit-status >/dev/null 2>&1 || echo "[WARN] GitHub Actions run ${run_id} reported non-zero status."
+        else
+            sleep 30
+        fi
+    else
+        sleep 35
+    fi
+
+    if [ -x "$REPO_DIR/verify_live_ledger.sh" ]; then
+        "$REPO_DIR/verify_live_ledger.sh" || echo "[WARN] Live GitHub Pages parity check reported a mismatch."
+    fi
+}
+
 LAST_REAPER="$(get_reaper_count)"
 LAST_OPBNB="$(get_opbnb_count)"
 echo "[+] Baselines verified | reaper_audit=${LAST_REAPER} | opbnb_transfers=${LAST_OPBNB}"
@@ -52,6 +74,7 @@ while true; do
             if python3 export_opbnb_jsonld.py --push; then
                 LAST_OPBNB="$CUR_OPBNB"
                 echo "[+] opBNB ledger exported, sealed, and pushed at count=${CUR_OPBNB}"
+                verify_pages_deployment
             else
                 echo "[ERR] export_opbnb_jsonld.py --push failed; will retry on next cycle."
             fi
