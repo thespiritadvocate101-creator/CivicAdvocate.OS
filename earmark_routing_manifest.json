@@ -2,7 +2,7 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "5fb42793170407c9804ee9df43df67ffc057b0674abfa8f8966ebb53a92626e5d5c19834f6cfc8ba7cf18339efae4fd608dabbf9f6a81f42b600dcb9f0679a9c",
+  "cryptographic_seal": "9211ebfa35234fd193659ad4203337cd94df065c5e4c31eaf0d72c17a39c2e157e74e134efdc02e26ed60b03222aaecc33e92f60b4b1f377ace555e41de65194",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -17,5 +17,26 @@
     "path": "docs/opbnb_ledger.jsonld",
     "sha512": "5407b416d0742690a7ca35ccaaa4193ce587fa23cecf18cecf70595f9c7cba6bc37e001ad2d756f3fd0d41af7e658901680e65db92a5a2cf27caa098c365674f",
     "transfer_count": 1883
+  },
+  "vital_filing_ledger_binding": {
+    "credential_id": "urn:uuid:civicadvocate-vital-filing-p195406969",
+    "issuance_date": "2026-12-24T18:25:59Z",
+    "issuer": "urn:did:civicadvocate:os:core",
+    "path": "docs/vital_filing_ledger.jsonld",
+    "sha512": "05ab96b6e5c263e737ea6966f53bfda2022ec2d3f338c7013ae9d31a44ca09eb9d5331e8cb5b6c58530a6cc2c0d1ec319f3d96372a362de7f47e4cd37b7d5f41",
+    "subject_keys": [
+      "birthDate",
+      "birthPlace",
+      "exhibitA1_VitalRecord",
+      "exhibitA2_TransmittalLetter",
+      "exhibitB_TruthMandateLedger",
+      "id",
+      "jurisdiction",
+      "lineage",
+      "name",
+      "officialRecordDesignation",
+      "operatorSignature",
+      "sovereignPatent"
+    ]
   }
 }

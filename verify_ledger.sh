@@ -101,6 +101,44 @@ else
   exit 1
 fi
 
+if [ -f "docs/vital_filing_ledger.jsonld" ]; then
+  echo "[*] Verifying docs/vital_filing_ledger.jsonld schema and SHA-512 seal..."
+  if [ -f "docs/vital_filing_ledger.jsonld.sha512" ]; then
+    sha512sum -c docs/vital_filing_ledger.jsonld.sha512
+  fi
+  python3 - <<'PY'
+import hashlib, json, sys
+
+with open("docs/vital_filing_ledger.jsonld", "rb") as f:
+    raw = f.read()
+
+computed_sha512 = hashlib.sha512(raw).hexdigest()
+doc = json.loads(raw.decode("utf-8"))
+
+subject = doc.get("credentialSubject")
+if not isinstance(subject, dict) or len(subject) == 0:
+    print("[FAIL] docs/vital_filing_ledger.jsonld has no valid credentialSubject object.", file=sys.stderr)
+    raise SystemExit(1)
+
+with open("earmark_routing_manifest.json", "r", encoding="utf-8") as f:
+    manifest = json.load(f)
+
+bound_sha512 = manifest.get("vital_filing_ledger_binding", {}).get("sha512")
+if not bound_sha512:
+    print("[FAIL] earmark_routing_manifest.json missing vital_filing_ledger_binding.sha512.", file=sys.stderr)
+    raise SystemExit(1)
+
+if computed_sha512 != bound_sha512:
+    print(f"[FAIL] vital_filing_ledger.jsonld SHA-512 mismatch. Bound={bound_sha512} Computed={computed_sha512}", file=sys.stderr)
+    raise SystemExit(1)
+
+print(f"[PASS] vital_filing_ledger.jsonld verified (SHA-512={computed_sha512[:16]}...).")
+PY
+else
+  echo "[FAIL] docs/vital_filing_ledger.jsonld not found." >&2
+  exit 1
+fi
+
 if [ -f "ledger_export.jsonld" ] && [ -f "ledger_export.jsonld.sha512" ]; then
   echo "[*] Verifying legacy ledger_export.jsonld SHA-512 checksum..."
   sha512sum -c ledger_export.jsonld.sha512
