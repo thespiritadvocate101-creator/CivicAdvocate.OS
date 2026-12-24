@@ -1,0 +1,75 @@
+{
+  "@context": [
+    "https://w3.org",
+    "https://w3id.org"
+  ],
+  "id": "urn:uuid:civicadvocate-vital-filing-p195406969",
+  "type": [
+    "VerifiableCredential",
+    "CivicAdvocateVitalFilingRecord"
+  ],
+  "issuer": "urn:did:civicadvocate:os:core",
+  "issuanceDate": "2026-12-24T18:25:59Z",
+  "credentialSubject": {
+    "id": "urn:person:brandon-lynn-campbell:1987-07-23",
+    "name": "Brandon Lynn Campbell",
+    "officialRecordDesignation": "CAMPBELL; BANDY (LYNN)",
+    "operatorSignature": "The_Anti_Advocate / #THE~SPIRIT~ADVOCATE",
+    "birthDate": "1987-07-23",
+    "birthPlace": "Johnson County, Texas",
+    "jurisdiction": {
+      "county": "Johnson County",
+      "state": "Texas",
+      "countyCode": "251",
+      "fips": "48251",
+      "dockets": [
+        "P195406969",
+        "DC-C201500725"
+      ]
+    },
+    "lineage": {
+      "father": "Delbert Lee Campbell",
+      "mother": "Laura Marie Bandy",
+      "maternalAncestor": "Silas Elbert Bandy (1832-1904)"
+    },
+    "sovereignPatent": {
+      "survey": "Silas Elbert Bandy Survey, Abstract No. 544",
+      "patentNumber": "State of Texas Patent No. 53 (1874)",
+      "gloFileNumber": "000371",
+      "gloPatentVolume": "19",
+      "countyDeedRecord": "Book D, Page 142"
+    },
+    "exhibitA1_VitalRecord": {
+      "documentType": "Certified Abstract of Birth Record",
+      "stateFileNumber": "167688-1987",
+      "dateFiled": "1987-09-09",
+      "recordType": "EBR",
+      "securityPaperControlNumber": "R00638523",
+      "securityFormSerialNumber": "001071137",
+      "issuedDate": "2017-06-08",
+      "stateRegistrar": "Tara Das"
+    },
+    "exhibitA2_TransmittalLetter": {
+      "agency": "Texas Department of State Health Services",
+      "commissioner": "John Hellerstedt, MD",
+      "signatory": "Erica Brock, Admin II, Vital Statistics",
+      "issuedDate": "2017-06-08",
+      "routingNumber": "2127486",
+      "archiveFileNumber": "16067510",
+      "certificateNumber": "167688",
+      "requestNumber": "N408754",
+      "oimsScanLog": "0133 (2017-06-14 / 2017-06-20)",
+      "secondaryStamp": "JC 10-16-2017"
+    },
+    "exhibitB_TruthMandateLedger": {
+      "node": "civicadvocate-os-johnson-county / Marystown Genesis Node",
+      "linkedCredential": "urn:uuid:civicadvocate-audit-opbnb-20261222212010",
+      "canonicalDigests": {
+        "sha512": "19a4f07d62065043f951fb8f05a747049f66da65599d078a94d7a25c9101de75e81d2cb1ae708c2bf67e3d50759c0ca92ee2417aa8345cb7c47e8cd77eccfbff",
+        "sha3_512": "eb9d4429e33e7e6678bd1dc32135d31f1d374ae74d8bec3319c4dcb6d7e9ba61b65cca8497f330057489ae4cc1b8e144b3ef50b1d51c3d5d3928804a645a932f",
+        "sha256": "63044e6c93943abb3da850d6adf931defbda801f609bb4e3bc007e1fcb79e91b",
+        "blake2b_512": "07eb229ca5328fdcefa7df13e7e253ed70bb6e19851cd41e661ccc6a3de4da136d8f39db418622c0b9974b635ef4e4ee5bae604eea7da603555597f7a60f3488"
+      }
+    }
+  }
+}
