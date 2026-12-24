@@ -5,7 +5,7 @@
 set -u
 
 REPO_DIR="$HOME/CivicAdvocate.OS"
-PG_SOCKET="127.0.0.1"
+PG_SOCKET="$PREFIX/tmp"
 REAPER_DB="u0_a540"
 AUDIT_DB="civic_audit"
 MIN_FREE_MB=250
@@ -14,11 +14,11 @@ cd "$REPO_DIR" || exit 1
 echo "[*] Initializing Continuous Dual-Ledger Watcher Daemon..."
 
 get_reaper_count() {
-    psql -h "$PG_SOCKET" -d "$REAPER_DB" -t -A -c "SELECT count(*) FROM public.reaper_audit;" 2>/dev/null || echo "-1"
+    PGCONNECT_TIMEOUT=5 psql -w -h "$PG_SOCKET" -d "$REAPER_DB" -t -A -c "SELECT count(*) FROM public.reaper_audit;" 2>/dev/null || echo "-1"
 }
 
 get_opbnb_count() {
-    psql -h "$PG_SOCKET" -d "$AUDIT_DB" -t -A -c "SELECT count(*) FROM public.opbnb_transfers WHERE sha512_seal IS NOT NULL;" 2>/dev/null || echo "-1"
+    PGCONNECT_TIMEOUT=5 psql -w -h "$PG_SOCKET" -d "$AUDIT_DB" -t -A -c "SELECT count(*) FROM public.opbnb_transfers WHERE sha512_seal IS NOT NULL;" 2>/dev/null || echo "-1"
 }
 
 get_free_mb() {
