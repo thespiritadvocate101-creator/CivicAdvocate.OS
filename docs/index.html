@@ -6,7 +6,7 @@
   <title>CivicAdvocate.OS // Ledger Verification Status</title>
   <style>
     body { font-family: 'Liberation Mono', monospace; background: #0d1117; color: #c9d1d9; margin: 1.5rem; line-height: 1.5; }
-    .panel { border: 1px solid #30363d; padding: 1.5rem; border-radius: 6px; max-width: 900px; }
+    .panel { border: 1px solid #30363d; padding: 1.5rem; border-radius: 6px; max-width: 900px; margin-bottom: 1.5rem; }
     .ok { color: #3fb950; font-weight: bold; }
     .err { color: #f85149; font-weight: bold; }
     .meta { background: #161b22; border: 1px solid #30363d; padding: 1rem; border-radius: 4px; margin: 1rem 0; word-break: break-all; }
@@ -31,8 +31,33 @@
     </div>
     <pre id="ledger-output">Fetching opbnb_ledger.jsonld...</pre>
   </div>
+
+  <div class="panel">
+    <h2>CivicAdvocate.OS // VITAL FILING LEDGER</h2>
+    <p>Verification Status: <span id="vital-status" class="ok">COMPUTING SHA-512...</span></p>
+    <p>Jurisdiction: <strong>Johnson County, Texas (FIPS 48251)</strong> | Raw Ledger: <a href="./vital_filing_ledger.jsonld" target="_blank">vital_filing_ledger.jsonld</a></p>
+    <div class="meta" id="vital-meta-output">
+      <div><strong>Credential ID:</strong> <span id="vital-cred-id">LOADING...</span></div>
+      <div><strong>Subject Designation:</strong> <span id="vital-subject">LOADING...</span></div>
+      <div><strong>Dockets:</strong> <span id="vital-dockets">LOADING...</span></div>
+      <div><strong>State File / Form Serial:</strong> <span id="vital-file-no">LOADING...</span></div>
+      <div><strong>Sovereign Patent:</strong> <span id="vital-patent">LOADING...</span></div>
+      <div><strong>Canonical Payload SHA-512:</strong> <span id="vital-canonical-sha512">LOADING...</span></div>
+      <div><strong>Live File SHA-512 Seal:</strong> <span id="vital-sha512-seal">COMPUTING...</span></div>
+    </div>
+    <pre id="vital-ledger-output">Fetching vital_filing_ledger.jsonld...</pre>
+  </div>
+
   <script>
-    const EXPECTED_SHA512 = '51ab7cf000765239012eb48c0728be38f89f242c98b251e13b99ef39540f63e6ae9a708890c67e852f322dcd932330ec2be227c05a5b5d7aeff28a419cf3d239';
+    const EXPECTED_SHA512 = '5407b416d0742690a7ca35ccaaa4193ce587fa23cecf18cecf70595f9c7cba6bc37e001ad2d756f3fd0d41af7e658901680e65db92a5a2cf27caa098c365674f';
+    const EXPECTED_VITAL_SHA512 = '05ab96b6e5c263e737ea6966f53bfda2022ec2d3f338c7013ae9d31a44ca09eb9d5331e8cb5b6c58530a6cc2c0d1ec319f3d96372a362de7f47e4cd37b7d5f41';
+
+    async function sha512Hex(buf) {
+      const hashBuf = await crypto.subtle.digest('SHA-512', buf);
+      return Array.from(new Uint8Array(hashBuf))
+        .map(b => b.toString(16).padStart(2, '0'))
+        .join('');
+    }
 
     async function verifyLedger() {
       try {
@@ -40,11 +65,7 @@
         if (!res.ok) throw new Error('HTTP ' + res.status);
 
         const buf = await res.arrayBuffer();
-        const hashBuf = await crypto.subtle.digest('SHA-512', buf);
-        const liveHash = Array.from(new Uint8Array(hashBuf))
-          .map(b => b.toString(16).padStart(2, '0'))
-          .join('');
-
+        const liveHash = await sha512Hex(buf);
         const text = new TextDecoder('utf-8').decode(buf);
         const data = JSON.parse(text);
 
@@ -92,7 +113,51 @@
       }
     }
 
+    async function verifyVitalLedger() {
+      try {
+        const res = await fetch('./vital_filing_ledger.jsonld', { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+
+        const buf = await res.arrayBuffer();
+        const liveHash = await sha512Hex(buf);
+        const text = new TextDecoder('utf-8').decode(buf);
+        const data = JSON.parse(text);
+        const cs = data.credentialSubject || {};
+        const dockets = Array.isArray(cs.jurisdiction?.dockets) ? cs.jurisdiction.dockets.join(' / ') : 'N/A';
+        const stateFile = cs.exhibitA1_VitalRecord?.stateFileNumber || 'N/A';
+        const formSerial = cs.exhibitA1_VitalRecord?.securityFormSerialNumber || 'N/A';
+        const patent = cs.sovereignPatent
+          ? `${cs.sovereignPatent.survey} — ${cs.sovereignPatent.patentNumber}`
+          : 'N/A';
+        const canonicalSha512 = cs.exhibitB_TruthMandateLedger?.canonicalDigests?.sha512 || 'N/A';
+
+        document.getElementById('vital-cred-id').textContent = data.id || 'UNKNOWN';
+        document.getElementById('vital-subject').textContent = `${cs.name || 'UNKNOWN'} (${cs.officialRecordDesignation || 'N/A'})`;
+        document.getElementById('vital-dockets').textContent = dockets;
+        document.getElementById('vital-file-no').textContent = `${stateFile} / Serial ${formSerial}`;
+        document.getElementById('vital-patent').textContent = patent;
+        document.getElementById('vital-canonical-sha512').textContent = canonicalSha512;
+        document.getElementById('vital-sha512-seal').textContent = liveHash;
+
+        const statusEl = document.getElementById('vital-status');
+        if (liveHash === EXPECTED_VITAL_SHA512) {
+          statusEl.textContent = 'VERIFIED // LIVE SHA-512 PARITY CONFIRMED';
+          statusEl.className = 'ok';
+        } else {
+          statusEl.textContent = 'HASH MISMATCH // CHECK CI SEAL';
+          statusEl.className = 'err';
+        }
+
+        document.getElementById('vital-ledger-output').textContent = JSON.stringify(data, null, 2);
+      } catch (err) {
+        const el = document.getElementById('vital-status');
+        el.textContent = 'UNAVAILABLE (' + err.message + ')';
+        el.className = 'err';
+      }
+    }
+
     verifyLedger();
+    verifyVitalLedger();
   </script>
 </body>
 </html>
