@@ -5,7 +5,7 @@
 set -u
 
 REPO_DIR="$HOME/CivicAdvocate.OS"
-PG_SOCKET="$PREFIX/tmp"
+PG_SOCKET="127.0.0.1"
 REAPER_DB="u0_a540"
 AUDIT_DB="civic_audit"
 MIN_FREE_MB=250
@@ -22,7 +22,7 @@ get_opbnb_count() {
 }
 
 get_free_mb() {
-    df -Pm "$PREFIX" | awk 'NR==2 {print $4}'
+    df -k "$PREFIX" | awk 'NR==2 {print int($4 / 1024)}'
 }
 
 verify_pages_deployment() {
