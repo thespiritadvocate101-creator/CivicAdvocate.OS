@@ -2,7 +2,7 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "d91a9caef52ddf1ab34d5f589896d573616ea8984ee7e3eba37af711c8e60a1ac7100f361a9b5e7996dc383ac622b51534fb0b0d066c19b41bfb25d0eb12d8ff",
+  "cryptographic_seal": "0da380f70cd6067c980210abdd843ee0a76bef193d28f2077a2643c75cdb101e8b96b8d7fd0f28dd79dedbef31bce8d0ed1c45d3ee6ed430990b458ba2a3a4b8",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -11,11 +11,11 @@
   "earmark_amount": 0.0,
   "opbnb_ledger_binding": {
     "block_range": "193809094 -> 220239952",
-    "credential_id": "urn:uuid:civicadvocate-audit-opbnb-20261225054644",
-    "issuance_date": "2026-12-25T05:46:44Z",
+    "credential_id": "urn:uuid:civicadvocate-audit-opbnb-20261225054700",
+    "issuance_date": "2026-12-25T05:47:00Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/opbnb_ledger.jsonld",
-    "sha512": "aff02fe12c0926d78a02f1908be33889967078e4cce42471bf42b8767ebfc454cae746cbacd11a477daaafb34bed4b3e5a67803799296ad3f1bdcd3da62934c6",
+    "sha512": "725a12099b9c481637660dc428e817e492a06f6e76d7d12311db331ab880552683685c0b26a00e6f3039fc84c2be3e8965245c49a5a3dc26333beb3da43e7776",
     "transfer_count": 2003
   },
   "vital_filing_ledger_binding": {
