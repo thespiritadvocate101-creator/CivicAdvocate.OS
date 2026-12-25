@@ -3,13 +3,13 @@
     "https://www.w3.org/2018/credentials/v1",
     "https://w3id.org/security/suites/ed25519-2020/v1"
   ],
-  "id": "urn:uuid:civicadvocate-audit-opbnb-20261225050501",
+  "id": "urn:uuid:civicadvocate-audit-opbnb-20261225051001",
   "type": [
     "VerifiableCredential",
     "AuditLedger"
   ],
   "issuer": "urn:did:civicadvocate:os:core",
-  "issuanceDate": "2026-12-25T05:05:01Z",
+  "issuanceDate": "2026-12-25T05:10:01Z",
   "credentialSubject": {
     "id": "urn:civicadvocate:opbnb:transfers",
     "transfers": [
@@ -21940,9 +21940,9 @@
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-25T05:05:01Z",
+    "created": "2026-12-25T05:10:01Z",
     "verificationMethod": "urn:did:civicadvocate:os:core#keys-1",
     "proofPurpose": "assertionMethod",
-    "proofValue": "z5a8b46257e8cbea9cfc7c87b31032f44762e3d6f1ea0c069bf82eb31814aea5f71a25a6fa85714a90e7a1349cec9dfbcd392ae1378888ba4b001a00bc039c801"
+    "proofValue": "zebdedffd3915fca23b0e24b14fe108e97b9387d4a2ceb4c76bd42015202a333e3c5a8fea68ad0fde718b2717d1fb16629d81a5fc0ed790294b87d7292d9bdf0c"
   }
 }
