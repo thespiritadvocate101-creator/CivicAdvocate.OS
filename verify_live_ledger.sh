@@ -5,10 +5,10 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OWNER="thespiritadvocate101-creator"
 REPO="CivicAdvocate.OS"
 BASE_URL="https://${OWNER}.github.io/${REPO}"
+MAX_RETRIES=6
+RETRY_DELAY=5
 
 echo "[+] Verifying live GitHub Pages SHA-512 parity for ${OWNER}/${REPO}..."
-
-HTML_CONTENT="$(curl -fsSL -H "Cache-Control: no-cache" "${BASE_URL}/")"
 
 verify_asset() {
   local label="$1"
@@ -29,11 +29,21 @@ verify_asset() {
     local_sha512="$(sha512sum "$local_file" | awk '{print $1}')"
   fi
 
-  local live_sha512
-  live_sha512="$(curl -fsSL -H "Cache-Control: no-cache" "${BASE_URL}/${rel_path}" | sha512sum | awk '{print $1}')"
+  local live_sha512="" html_sha512="" attempt=1
+  while [ "$attempt" -le "$MAX_RETRIES" ]; do
+    live_sha512="$(curl -fsSL -H "Cache-Control: no-cache" "${BASE_URL}/${rel_path}" | sha512sum | awk '{print $1}')"
+    html_sha512="$(curl -fsSL -H "Cache-Control: no-cache" "${BASE_URL}/" | sed -n "s/.*const ${js_var} = '\([^']*\)';.*/\1/p" | head -n 1)"
 
-  local html_sha512
-  html_sha512="$(printf '%s\n' "$HTML_CONTENT" | sed -n "s/.*const ${js_var} = '\([^']*\)';.*/\1/p" | head -n 1)"
+    if [ "$local_sha512" = "$live_sha512" ] && [ -n "$html_sha512" ] && [ "$live_sha512" = "$html_sha512" ]; then
+      break
+    fi
+
+    if [ "$attempt" -lt "$MAX_RETRIES" ]; then
+      echo "[WAIT] ${label}: CDN rollout in progress (attempt ${attempt}/${MAX_RETRIES}); retrying in ${RETRY_DELAY}s..."
+      sleep "$RETRY_DELAY"
+    fi
+    attempt=$((attempt + 1))
+  done
 
   echo "----------------------------------------"
   echo "[*] ${label} (${rel_path})"
@@ -41,13 +51,8 @@ verify_asset() {
   echo "    LIVE  SHA-512 : ${live_sha512}"
   echo "    INDEX EXPECTED: ${html_sha512:-MISSING}"
 
-  if [ "$local_sha512" != "$live_sha512" ]; then
-    echo "[FAIL] ${label}: Local vs. Live SHA-512 mismatch." >&2
-    exit 1
-  fi
-
-  if [ -z "$html_sha512" ] || [ "$live_sha512" != "$html_sha512" ]; then
-    echo "[FAIL] ${label}: Live SHA-512 does not match ${js_var} in live index.html." >&2
+  if [ "$local_sha512" != "$live_sha512" ] || [ -z "$html_sha512" ] || [ "$live_sha512" != "$html_sha512" ]; then
+    echo "[FAIL] ${label}: 3-way SHA-512 parity mismatch after ${MAX_RETRIES} attempts." >&2
     exit 1
   fi
 
