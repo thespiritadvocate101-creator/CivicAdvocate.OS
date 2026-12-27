@@ -51,3 +51,9 @@ node.key
 
 codespaces-blank/
 artifacts/sample_record.jsonld
+
+# Local ledger backups and exported artifacts
+artifacts/
+
+# Generated Gradle / dependency-graph submission output
+dependency-graph_dynamicdependency-graphauto-submission-submit-gradle.json/
