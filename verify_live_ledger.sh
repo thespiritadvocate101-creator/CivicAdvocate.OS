@@ -1,6 +1,27 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# --- SHACL Fail-Closed Pre-Check ---
+REPO_ROOT="${REPO_ROOT:-$HOME/CivicAdvocate.OS}"
+SHAPES_FILE="$REPO_ROOT/shapes/provenance.ttl"
+DATA_FILE="$REPO_ROOT/data/audit.ttl"
+SHACL_OUT_DIR="$REPO_ROOT/out/shacl"
+LEDGER_JSONLD="$REPO_ROOT/docs/opbnb_ledger.jsonld"
+
+if [ ! -f "$LEDGER_JSONLD" ]; then
+  echo "FAIL-CLOSED: missing ledger export $LEDGER_JSONLD" >&2
+  exit 1
+fi
+
+if [ ! -x "$REPO_ROOT/export_provenance_ttl.py" ] || [ ! -x "$REPO_ROOT/verify_shacl_gate.sh" ]; then
+  echo "FAIL-CLOSED: missing executable export_provenance_ttl.py or verify_shacl_gate.sh" >&2
+  exit 1
+fi
+
+python3 "$REPO_ROOT/export_provenance_ttl.py" "$LEDGER_JSONLD" "$DATA_FILE"
+"$REPO_ROOT/verify_shacl_gate.sh" "$SHAPES_FILE" "$DATA_FILE" "$SHACL_OUT_DIR"
+# --- End SHACL Pre-Check ---
+
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OWNER="thespiritadvocate101-creator"
 REPO="CivicAdvocate.OS"

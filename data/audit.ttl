@@ -1,0 +1,9 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex:   <https://example.org/audit#> .
+
+ex:opbnb_ledger_snapshot
+    a prov:Entity ;
+    ex:sha512 "1f73d765d7c61e41603939368ffdf4076f345a70bfeaee5820b01c1d35ec3fda1fccdb117d6a7c323608656e873c0fd521296b35b5096c42dcfb2f428bdea67a" ;
+    prov:wasDerivedFrom <file:///data/data/com.termux/files/home/CivicAdvocate.OS/docs/opbnb_ledger.jsonld> ;
+    prov:generatedAtTime "2026-12-27T22:18:44.237624Z"^^xsd:dateTime .
