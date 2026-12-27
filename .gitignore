@@ -57,3 +57,6 @@ artifacts/
 
 # Generated Gradle / dependency-graph submission output
 dependency-graph_dynamicdependency-graphauto-submission-submit-gradle.json/
+
+# Downloaded/local GitHub Pages deployment artifact
+github-pages/
