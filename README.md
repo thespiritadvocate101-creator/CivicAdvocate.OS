@@ -20,7 +20,7 @@ The **Truth Mandate Ledger** serves as its immutable evidence layer—a tamper-e
 
 ## Active Milestones
 
-- **Three-Way Ledger Parity:** Synchronized and verified SHA-512 parity across local repositories, live GitHub Pages, and embedded dashboard data (`opbnb_ledger.jsonld`) covering 2,428 transfers across blocks `193809094` to `221144672`.
+- **Three-Way Ledger Parity:** Synchronized and verified SHA-512 parity across local repositories, live GitHub Pages, and embedded dashboard data (`opbnb_ledger.jsonld`) covering 2,488 transfers across blocks `193809094` to `221160275`.
 - **Vital Record Filing Ledger:** Verified 3-way SHA-512 parity for `vital_filing_ledger.jsonld` (`urn:uuid:civicadvocate-vital-filing-p195406969`) covering dockets `P195406969` and `DC-C201500725`.
 - **Spatial Audit Publications:** Published cryptographically verified land and parcel reconciliations for Abstract 544 (Silas Elbert Bandy Survey) and Abstract 545 in Johnson County, Texas.
 - **Automated Verification Workflows:** Continuous GitHub Actions pipelines handle SHA-512 ledger verification, JSON-LD publication, and static dashboard deployment.
