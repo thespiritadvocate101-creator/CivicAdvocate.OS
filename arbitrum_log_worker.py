@@ -12,6 +12,13 @@ DB_NAME = "civicadvocate_db"
 POLL_INTERVAL_SECONDS = 5
 BLOCK_CHUNK_SIZE = 100  # Number of blocks to fetch per RPC call
 
+TARGET_ADDRESSES: List[str] = []
+TARGET_TOPICS: List[List[str]] = [
+    [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+    ]
+]
+
 # Setup logging
 logging.basicConfig(
     level=logging.INFO,
@@ -23,7 +30,25 @@ w3 = Web3(Web3.HTTPProvider(ARBITRUM_RPC_URL))
 
 def get_db_connection():
     """Returns a connection to local PostgreSQL server."""
-    return psycopg2.connect(dbname=DB_NAME)
+    return psycopg2.connect(dbname=DB_NAME, host="127.0.0.1")
+
+def reconnect(conn):
+    if conn is not None:
+        try:
+            if not conn.closed:
+                conn.rollback()
+                conn.close()
+        except psycopg2.Error:
+            pass
+    return get_db_connection()
+
+def build_log_filter(from_block: int, to_block: int) -> Dict[str, Any]:
+    flt: Dict[str, Any] = {"fromBlock": from_block, "toBlock": to_block}
+    if TARGET_ADDRESSES:
+        flt["address"] = [Web3.to_checksum_address(a) for a in TARGET_ADDRESSES]
+    if TARGET_TOPICS:
+        flt["topics"] = TARGET_TOPICS
+    return flt
 
 def insert_logs_batch(conn, logs: List[Dict[str, Any]]) -> int:
     """Inserts a batch of raw EVM log objects using execute_values."""
@@ -83,10 +108,16 @@ def main():
     conn = get_db_connection()
     
     # Determine the latest processed block stored in PostgreSQL
-    with conn.cursor() as cursor:
-        cursor.execute("SELECT MAX(block_number) FROM arbitrum_raw_logs;")
-        result = cursor.fetchone()
-        last_processed_block = result[0] if result[0] else None
+    try:
+        with conn.cursor() as cursor:
+            cursor.execute("SELECT MAX(block_number) FROM arbitrum_raw_logs;")
+            result = cursor.fetchone()
+            last_processed_block = result[0] if result[0] else None
+        conn.commit()
+    except psycopg2.Error as exc:
+        logging.warning(f"Failed reading MAX(block_number), reconnecting: {exc}")
+        conn = reconnect(conn)
+        last_processed_block = None
 
     # Default to recent blocks if starting fresh
     if last_processed_block is None:
@@ -108,12 +139,14 @@ def main():
             logging.info(f"Fetching logs from block {from_block} to {to_block}...")
 
             # Query RPC for event logs across all contracts in range
-            logs = w3.eth.get_logs({
-                "fromBlock": from_block,
-                "toBlock": to_block
-            })
+            logs = w3.eth.get_logs(build_log_filter(from_block, to_block))
 
-            inserted_count = insert_logs_batch(conn, logs)
+            try:
+                inserted_count = insert_logs_batch(conn, logs)
+            except psycopg2.Error as exc:
+                logging.warning(f"DB write failed, reconnecting and retrying batch: {exc}")
+                conn = reconnect(conn)
+                inserted_count = insert_logs_batch(conn, logs)
             logging.info(f"Processed blocks {from_block}..{to_block} | Logs ingested: {inserted_count}")
 
             last_processed_block = to_block
