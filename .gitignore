@@ -61,3 +61,6 @@ dependency-graph_dynamicdependency-graphauto-submission-submit-gradle.json/
 # Downloaded/local GitHub Pages deployment artifact
 github-pages/
 out/shacl/
+*.key
+*.pem
+*.sqlite
