@@ -16,7 +16,7 @@ git commit -m "Initial commit: CivicAdvocate.OS Core and Audit Utilities"
 # Use 'git remote add origin https://github.com/YOUR_USERNAME/CivicAdvocate.OS.git' 
 # or SSH equivalent
 echo "[*] Configuring remote..."
-git remote add origin <YOUR_REMOTE_URL>
+# git remote add origin "git@github.com:thespiritadvocate101-creator/CivicAdvocate.OS.git"
 
 echo "[*] Pushing to master..."
 git push -u origin main
