@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thespiritadvocate101-creator.github.io/CivicAdvocate.OS/sitemap.xml
