@@ -9,6 +9,6 @@ python3 build_truth_blockchain.py
 # Add to git tracking
 git add build_truth_blockchain.py truth_mandate_chain.json
 git commit -m "feat(blockchain): initialize immutable Truth Mandate Ledger engine and genesis block"
-git push origin main
+"$HOME/bin/caos-daily-push"
 
 echo "[+] Truth Mandate Blockchain successfully deployed and pushed to origin main."

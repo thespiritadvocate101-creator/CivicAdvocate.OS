@@ -84,6 +84,6 @@ python3 financial_ledger.py
 # 3. Add files to Git and push to origin main
 git add financial_ledger.py financial_ledger.json
 git commit -m "feat(accounting): implement double-entry financial ledger with SHA-512 cryptographic seals"
-git push origin main
+"$HOME/bin/caos-daily-push"
 
 echo "[+] Financial Accounting engine deployed and version controlled successfully."

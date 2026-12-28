@@ -18,7 +18,7 @@ git add opbnb_ledger.jsonld >> pipeline_cron.log 2>&1
 # Only commit and push if the file actually changed
 if ! git diff --staged --quiet; then
     git commit -m "Auto-seal audit ledger: $(date -Iseconds)" >> pipeline_cron.log 2>&1
-    git push >> pipeline_cron.log 2>&1
+    "$HOME/bin/caos-daily-push" >> pipeline_cron.log 2>&1
     echo "-> Deployed new ledger signatures to GitHub" >> pipeline_cron.log
 else
     echo "-> No new transfers. Ledger is current." >> pipeline_cron.log

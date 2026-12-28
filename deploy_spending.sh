@@ -143,6 +143,6 @@ python3 spending_account.py
 # 4. Commit to Git and push to origin main
 git add financial_ledger.py spending_account.py financial_ledger.json
 git commit -m "fix(accounting): correct transaction count syntax and finalize spending account integration"
-git push origin main
+"$HOME/bin/caos-daily-push"
 
 echo "[+] Spending Account subsystem deployed and synchronized successfully."
