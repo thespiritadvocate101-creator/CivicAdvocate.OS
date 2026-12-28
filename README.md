@@ -28,3 +28,12 @@ The **Truth Mandate Ledger** serves as its immutable evidence layer—a tamper-e
 ## Developer
 
 **Brandon Lynn Campbell** — Manual machinist, craftsman, and independent developer focused on non-partisan civic auditing and cryptographic accountability.
+
+- **opBNB Ledger Milestone:** 2,883 transfers across blocks `193809094 -> 221256275` (`urn:uuid:civicadvocate-audit-opbnb-20261228041003`, SHA-512 `a9ec9d3b14a72962ca19eec5cbf4958841b9d4ec3df1473252130eb83d8d5887b6890e64924048e4336e33270f06483395d75ea4391faaaa362e6a21a9aa427a`).
+
+## How to Verify & Cite
+
+- **Author / Architect:** Brandon Lynn Campbell (`thespiritadvocate101-creator`)
+- **Local & Live Parity Check:** `./verify_ledger.sh` and `./verify_live_ledger.sh`
+- **Bound Manifest:** `earmark_routing_manifest.json` (seal `901f68b9cf2fcc28e7e0d7bc052d6da32dcb5882620cfd81f788a25194e9e2b8092f1d744eaf82193d199cf73932833e3e208fd782fdeba8aa8abd69fa029a36`)
+- **Vital Filing Ledger:** `docs/vital_filing_ledger.jsonld` (SHA-512 `05ab96b6e5c263e737ea6966f53bfda2022ec2d3f338c7013ae9d31a44ca09eb9d5331e8cb5b6c58530a6cc2c0d1ec319f3d96372a362de7f47e4cd37b7d5f41`)
