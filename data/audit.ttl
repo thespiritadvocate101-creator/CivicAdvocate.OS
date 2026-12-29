@@ -4,6 +4,6 @@
 
 ex:opbnb_ledger_snapshot
     a prov:Entity ;
-    ex:sha512 "83437fba7412ed44c888b6399e663530409f5cfdd46f8ac0268cf67ad49f6401e90fd615d74cda1f4aa2d87ff48563180abae009a9949f8331ce0eef1f9159c6" ;
+    ex:sha512 "03f4e2ad26a7318dd9279eaf55d6dc8ec28585c3ec71d46ac0b0df9e30f9083293d9ecb144e7ad0e55145a31964c46c71319633a312a07814164aee202984b27" ;
     prov:wasDerivedFrom <file:///data/data/com.termux/files/home/CivicAdvocate.OS/docs/opbnb_ledger.jsonld> ;
-    prov:generatedAtTime "2026-12-28T00:06:00.840271Z"^^xsd:dateTime .
+    prov:generatedAtTime "2026-12-28T18:04:20.662823Z"^^xsd:dateTime .
