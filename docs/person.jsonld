@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://thespiritadvocate101-creator.github.io/CivicAdvocate.OS/#brandon-lynn-campbell",
+  "name": "Brandon Lynn Campbell",
+  "givenName": "Brandon",
+  "additionalName": "Lynn",
+  "familyName": "Campbell",
+  "alternateName": "The Spirit Advocate",
+  "jobTitle": "Independent Software Developer and Non-Partisan Civic Auditor",
+  "description": "Developer of CivicAdvocate.OS and The Truth Mandate Ledger, specializing in primary-source public-record verification, EPSG:2276 geospatial parcel reconciliation, and SHA-512 cryptographic accountability.",
+  "url": "https://thespiritadvocate101-creator.github.io/CivicAdvocate.OS/",
+  "sameAs": [
+    "https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS",
+    "https://github.com/thespiritadvocate101-creator/TruthMandate_Evidence"
+  ],
+  "homeLocation": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "TX",
+      "addressCountry": "US"
+    }
+  },
+  "knowsAbout": [
+    "CivicAdvocate.OS",
+    "The Truth Mandate Ledger",
+    "SHA-512 cryptographic hashing",
+    "JSON-LD",
+    "EPSG:2276 geospatial reconciliation",
+    "PostgreSQL",
+    "Public-record verification"
+  ]
+}
