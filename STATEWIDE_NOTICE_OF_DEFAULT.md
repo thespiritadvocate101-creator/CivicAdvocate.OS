@@ -1,6 +1,6 @@
 # STATEWIDE NOTICE OF DEFAULT & DEMAND FOR REMEDIAL ACTION
 **ISSUED BY THE ARCHITECT:** Campbell; Bandy (Lynn) absolute  
-**DATE OF RECORD:** 2026-12-28 02:00:03 UTC  
+**DATE OF RECORD:** 2026-12-29 10:00:04 UTC  
 **STATUS:** COMPLIANCE PERIOD EXPIRED // DEFAULT RECORDED  
 **SECURITY REGISTRY:** GLASS-BOX FORENSIC ARCHITECTURE
 
@@ -34,5 +34,5 @@ The following assets have been fully extracted, verified, and sealed within the 
 3. **Federal Referral:** This notice is backed by the compiled `federal_strike_package_v1.json` currently flagged for regulatory escalation to the SEC and DOJ.
 
 [✓] SIGNED AND EXECUTION-READY:
-Campell; Bandy (Lynn) absolute
+Campbell; Bandy (Lynn) absolute
 Lead Partner and Architect, CivicAdvocate.OS
