@@ -50,7 +50,7 @@
   "billing_ledger": {
     "current_accruals": [
       {
-        "timestamp": "2026-12-29T04:00:04.329704+00:00",
+        "timestamp": "2026-12-29T06:00:05.843066",
         "service": "forensic_audit_service",
         "fee": 500.0,
         "status": "ACCRUED"
