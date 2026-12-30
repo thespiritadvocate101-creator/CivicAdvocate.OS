@@ -3,13 +3,13 @@
     "https://www.w3.org/2018/credentials/v1",
     "https://w3id.org/security/suites/ed25519-2020/v1"
   ],
-  "id": "urn:uuid:civicadvocate-audit-opbnb-20261230021503",
+  "id": "urn:uuid:civicadvocate-audit-opbnb-20261230022003",
   "type": [
     "VerifiableCredential",
     "AuditLedger"
   ],
   "issuer": "urn:did:civicadvocate:os:core",
-  "issuanceDate": "2026-12-30T02:15:03Z",
+  "issuanceDate": "2026-12-30T02:20:03Z",
   "credentialSubject": {
     "id": "urn:civicadvocate:opbnb:transfers",
     "transfers": [
@@ -33925,14 +33925,69 @@
         "valueWei": "0",
         "evidenceSeal": "604bfbb01de6d03c8014744afbcd95901a81625e56f7d5bdcd32d018dca9ef1f25640fd7d169719bb6929f4d34b7fbe70169986c878a4a8e8348b235318c71b8",
         "recordedAt": "2026-12-29T20:15:02.399909-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0x76243513ec8ce43c1a113533d3e6e49cccd9aceb4bb972cc699e4563a4539526",
+        "blockNumber": 221921077,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "5d1afcc2e450ffda7941d7ffe60142fec66b73897489e08d850b346977f427f4922830ac59f1ece584fd36f81139080668346f8bbe85af4e4e962fba3c5c8647",
+        "recordedAt": "2026-12-29T20:20:02.825974-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0xa5200e10dd17243e2697ed85b85f1320ecae0dff3b498d373d62da05b7263faf",
+        "blockNumber": 221921078,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "8f03237fa017010ba2d1eb5ee074c11d7b56b64487faa641dbd7154b9063e5588b21f9c3d736398cb5bd4e598a8edb0e27e45ae3eda3e811d2b9405f7f70f7e5",
+        "recordedAt": "2026-12-29T20:20:02.779328-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0x41031e8b53c5589a59b56117bffe82bcb48946c4df052063a17638a8492c1bb6",
+        "blockNumber": 221921079,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "cb0cc07b0ed1a53b11890b75971e8719c896e067f45cea19028a2f2c2494d5c986c8469afd4effb776aa402ce130d699fb942c97e0ddbfbfec6167b7b3205027",
+        "recordedAt": "2026-12-29T20:20:02.717787-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0x78341185859be196d838c0a91d32ad2d6fa7e3ad08f5a9daa77e7b66cc5637fc",
+        "blockNumber": 221921080,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "590a084a2a5eca17df05aa9a94c13a41f8f13b1060f2c3bbcf87b49ee1adde6783b1322f796fd60d174ca288c5c958e888b32a259cf1abf9017218e747984fe2",
+        "recordedAt": "2026-12-29T20:20:02.675023-06:00"
+      },
+      {
+        "type": "BlockchainTransfer",
+        "txHash": "0x4a55b6b939da0f6979690d4bb2fd4370e4c0d3e244f76eb63faecd4aa106ca62",
+        "blockNumber": 221921081,
+        "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+        "to": "0x4200000000000000000000000000000000000015",
+        "asset": "BNB",
+        "valueWei": "0",
+        "evidenceSeal": "f1d51460111ebcc60e8735c3610a0556129c0def25f8c979ccac99229ba1b47027d36aa5850b7acb49a9ff6be61d300599c08b172689e4f96a0046b2c9cbebbc",
+        "recordedAt": "2026-12-29T20:20:02.616161-06:00"
       }
     ]
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-30T02:15:03Z",
+    "created": "2026-12-30T02:20:03Z",
     "verificationMethod": "urn:did:civicadvocate:os:core#keys-1",
     "proofPurpose": "assertionMethod",
-    "proofValue": "zb55beb5139165831aec17c901b0677c7b6ee08efd4c3d965b91b30a41f168fd33df70855d4fa84db2df0f0b2dc95cef783c7bf703f078d563677c9a946de8b0e"
+    "proofValue": "zbb3886e3d431dccd4876cd32f7d42b13eb7eba75c12a2010964c94e7460b708eeb734abb56074e8308f5a77da0ba0c64f4e47ef1a70e250629648c58904d4a00"
   }
 }
