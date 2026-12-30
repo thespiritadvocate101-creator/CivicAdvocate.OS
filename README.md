@@ -1,40 +1,72 @@
-# CivicAdvocate.OS & The Truth Mandate Ledger
+# CivicAdvocate.OS
 
-![Verification](https://img.shields.io/badge/integrity-SHA--512-blue)
-![Schema](https://img.shields.io/badge/schema-JSON--LD-brightgreen)
-![CRS](https://img.shields.io/badge/CRS-EPSG%3A2276-orange)
-![Dependencies](https://img.shields.io/badge/runtime-zero--trust-lightgrey)
-[![Verify and Publish Ledger](https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_ledger.yml/badge.svg?branch=main&event=push)](https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_ledger.yml)
+**Developer:** Brandon Lynn Campbell (*The Spirit Advocate*)  
+**Repository:** `thespiritadvocate101-creator/CivicAdvocate.OS`  
+**Focus:** Non-partisan public record verification, geospatial reconciliation, and cryptographic ledger integrity.
 
-**CivicAdvocate.OS** is an independent, open-source auditing framework built to verify public records, environmental compliance data, and ledger integrity through reproducible mathematics rather than institutional trust.
-
-The **Truth Mandate Ledger** serves as its immutable evidence layer—a tamper-evident system designed to preserve public records and geospatial audits with cryptographically verifiable fingerprints.
+![Ledger Verification](https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_ledger.yml/badge.svg)
 
 ---
 
-## Core Architecture
+## Overview
 
-- **Tamper-Evident Verification:** Every audited record and manifest is locked with **SHA-512** digital fingerprints, append-only JSONL hash chains (`ledger_chain.jsonl`), and read-only storage protections (`chmod 0400`) so any post-publication alteration is immediately detectable.
-- **Geospatial & Environmental Auditing:** Reconciles official Texas General Land Office (GLO) survey polygons with county appraisal parcel data (`EPSG:2276`) and public federal datasets to track environmental compliance and land-use records.
-- **Local-First Pipeline:** Powered by PostgreSQL, Python (`cryptography`), GDAL/OGR, and automated background monitors operating in a lightweight Linux environment.
-- **Zero-Trust Public Dashboards:** Static HTML and **JSON-LD** (`schema.org`) dashboards deployed via GitHub Pages allow anyone to verify `masterStateRoot` digests and three-way parity directly in their browser using local Web Crypto APIs, with zero external tracking or third-party dependencies (`connect-src 'none'`).
+**CivicAdvocate.OS** is an open-source, local-first civic auditing framework built to ingest, validate, and cryptographically anchor public records, environmental compliance datasets, and geospatial parcel data without relying on opaque cloud backends or mutable state.
 
-## Active Milestones
+Paired with **The Truth Mandate Ledger** (`TruthMandate_Evidence`), the platform enforces **three-way SHA-512 parity verification** across local repository artifacts, live GitHub Pages deployments, and embedded single-file static HTML dashboards.
 
-- **Three-Way Ledger Parity:** Synchronized and verified SHA-512 parity across local repositories, live GitHub Pages, and embedded dashboard data (`opbnb_ledger.jsonld`) covering 2,488 transfers across blocks `193809094` to `221160275`.
-- **Vital Record Filing Ledger:** Verified 3-way SHA-512 parity for `vital_filing_ledger.jsonld` (`urn:uuid:civicadvocate-vital-filing-p195406969`) covering dockets `P195406969` and `DC-C201500725`.
-- **Spatial Audit Publications:** Published cryptographically verified land and parcel reconciliations for Abstract 544 (Silas Elbert Bandy Survey) and Abstract 545 in Johnson County, Texas.
-- **Automated Verification Workflows:** Continuous GitHub Actions pipelines handle SHA-512 ledger verification, JSON-LD publication, and static dashboard deployment.
+---
 
-## Developer
+## Core Architecture & Stack
 
-**Brandon Lynn Campbell** — Manual machinist, craftsman, and independent developer focused on non-partisan civic auditing and cryptographic accountability.
+* **Local-First Execution Environment:** Linux/Termux (`com.termux`) running `zsh`, `bash`, and `runit` background services (`sv`), including `audit_ledger_daemon`, `arbitrum-worker`, `ledger-monitor`, and `crond`.
+* **Storage & Indexing:** PostgreSQL (`civicadvocate_db`) alongside append-only JSONL hash chains (`ledger_chain.jsonl`) and read-only file protections (`chmod 0400`).
+* **Data Validation & Semantics:** JSON-LD (`schema.org`), SHACL validation, `jq`, and Python automation pipelines.
+* **Cryptographic Verification:** SHA-512 checksums (`.sha512` sidecar digests) verified via automated GitHub Actions workflows (`Verify Master Ledger Integrity`, `Forensic Audit Ledger Verification`, `SHA-512 Audit Ledger Verification`, and `verify_ledger.yml`).
+* **Zero-Trust Presentation:** Standalone single-file static HTML/JSON-LD dashboards (`dashboard.html`) built with strict Content Security Policies (`connect-src 'none'`).
+* **Geospatial Processing:** GDAL/OGR pipelines operating in `EPSG:2276` (Texas North Central, US Survey Foot).
+* **Automation & Tooling:** Git, GitHub CLI (`gh`), atomic `mktemp`/`mv` sitemap updates, and `~/bin/caos-daily-push` routing.
 
-- **opBNB Ledger Milestone:** 2,988 transfers across blocks `193809094 -> 221281472` (`urn:uuid:civicadvocate-audit-opbnb-20261228055503`, SHA-512 `03f4e2ad26a7318dd9279eaf55d6dc8ec28585c3ec71d46ac0b0df9e30f9083293d9ecb144e7ad0e55145a31964c46c71319633a312a07814164aee202984b27`).
+---
 
-## How to Verify & Cite
+## Verified Milestones & Audit Scope
 
-- **Author / Architect:** Brandon Lynn Campbell (`thespiritadvocate101-creator`)
-- **Local & Live Parity Check:** `./verify_ledger.sh` and `./verify_live_ledger.sh`
-- **Bound Manifest:** `earmark_routing_manifest.json` (seal `6b5b465be87f7aa80045f7985622fb50c4f1a287ca3a4d470aaa27a4d183bc6a8aff04ccb168faf097ce5ec9a553e14a5ad1b87bfb35ed07c592296bcf5a8a90`)
-- **Vital Filing Ledger:** `docs/vital_filing_ledger.jsonld` (SHA-512 `05ab96b6e5c263e737ea6966f53bfda2022ec2d3f338c7013ae9d31a44ca09eb9d5331e8cb5b6c58530a6cc2c0d1ec319f3d96372a362de7f47e4cd37b7d5f41`)
+### 1. The Truth Mandate Ledger (`opbnb_ledger.jsonld`)
+* **Dataset Coverage:** 2,988 verified opBNB transfers spanning blocks `193809094` through `221281472`.
+* **Audit Identifier:** `urn:uuid:civicadvocate-audit-opbnb-20261228055503`.
+* **Parity Verification:** Three-way SHA-512 parity verified across local repository files, live GitHub Pages, and embedded dashboard data via `./verify_live_ledger.sh` (as of December 28, 2026).
+
+### 2. Geospatial Parcel & Survey Audits
+* **Jurisdiction:** Johnson County, Texas (`EPSG:2276`).
+* **Scope:** Cryptographically verified spatial audit ledgers and county appraisal parcel reconciliations covering **Abstract 544 (Silas Elbert Bandy Survey)** and **Abstract 545**, published under `TruthMandate_Evidence` (December 2026).
+
+### 3. Vital Filing Ledger
+* **Artifact:** `docs/vital_filing_ledger.jsonld`.
+* **Verification:** Three-way SHA-512 parity checks managed via `check_vital_parity.sh`.
+
+### 4. Environmental Compliance API Workflows
+* **Source:** U.S. EPA ECHO Clean Water Act endpoints (`get_facilities` and `get_qid`).
+* **Scope:** Automated Bash/`curl`/`jq` queries retrieving 3,304 Texas facility records for public-record auditing.
+
+---
+
+## Quick Verification
+
+To verify three-way SHA-512 parity for the live ledgers locally:
+
+```bash
+# Verify opBNB ledger parity across local, .sha512 sidecar, and live GitHub Pages
+./verify_live_ledger.sh
+
+# Verify vital filing ledger parity
+./check_vital_parity.sh
+
+
+
+
+```
+
+---
+
+## About the Developer
+
+**Brandon Lynn Campbell** (*The Spirit Advocate*) is a Texas-based independent software developer, non-partisan civic auditor, and manual machinist. Applying the same tolerance discipline used in precision manual metalworking to public-record verification, his work prioritizes primary-source evidence, literal definitions, and deterministic cryptographic auditing over probabilistic summaries.
