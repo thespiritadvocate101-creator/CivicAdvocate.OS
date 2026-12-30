@@ -70,5 +70,4 @@ To verify three-way SHA-512 parity for the live ledgers locally:
 ## About the Developer
 
 **Brandon Lynn Campbell** (*The Spirit Advocate*) is a Texas-based independent software developer, non-partisan civic auditor, and manual machinist. Applying the same tolerance discipline used in precision manual metalworking to public-record verification, his work prioritizes primary-source evidence, literal definitions, and deterministic cryptographic auditing over probabilistic summaries.
-[[https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_sha512.yml/badge.svg?event=workflow_dispatch]](https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_sha512.yml)
-[[https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_sha512.yml/badge.svg?event=workflow_dispatch]](https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_sha512.yml)
+[![SHA-512 Audit Ledger Verification](https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_sha512.yml/badge.svg?event=workflow_dispatch)](https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_sha512.yml)
