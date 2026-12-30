@@ -4,6 +4,7 @@
 ![Schema](https://img.shields.io/badge/schema-JSON--LD-brightgreen)
 ![CRS](https://img.shields.io/badge/CRS-EPSG%3A2276-orange)
 ![Dependencies](https://img.shields.io/badge/runtime-zero--trust-lightgrey)
+[![Verify and Publish Ledger](https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_ledger.yml/badge.svg?branch=main&event=push)](https://github.com/thespiritadvocate101-creator/CivicAdvocate.OS/actions/workflows/verify_ledger.yml)
 
 **CivicAdvocate.OS** is an independent, open-source auditing framework built to verify public records, environmental compliance data, and ledger integrity through reproducible mathematics rather than institutional trust.
 
