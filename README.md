@@ -31,7 +31,7 @@ Paired with **The Truth Mandate Ledger** (`TruthMandate_Evidence`), the platform
 ## Verified Milestones & Audit Scope
 
 ### 1. The Truth Mandate Ledger (`opbnb_ledger.jsonld`)
-* **Dataset Coverage:** 2,988 verified opBNB transfers spanning blocks `193809094` through `221281472`.
+* **Dataset Coverage:** 3,598 verified opBNB transfers spanning blocks `193809094` through `221281472`.
 * **Audit Identifier:** `urn:uuid:civicadvocate-audit-opbnb-20261228055503`.
 * **Parity Verification:** Three-way SHA-512 parity verified across local repository files, live GitHub Pages, and embedded dashboard data via `./verify_live_ledger.sh` (as of December 28, 2026).
 
