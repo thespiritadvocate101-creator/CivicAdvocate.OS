@@ -1,0 +1,69 @@
+{
+  "@context": [
+    "https://w3.org",
+    {
+      "civic": "urn:did:civicadvocate:os:vocab#",
+      "packageName": "civic:packageName",
+      "versionName": "civic:versionName",
+      "versionCode": "civic:versionCode",
+      "splitCount": "civic:splitCount",
+      "merkleRootSha512": "civic:merkleRootSha512",
+      "manifestSha512": "civic:manifestSha512",
+      "splits": "civic:splits",
+      "fileName": "civic:fileName",
+      "sha512": "civic:sha512"
+    }
+  ],
+  "id": "urn:uuid:civicadvocate-apk-audit-20261230151843",
+  "type": [
+    "VerifiableCredential",
+    "ApkIntegrityAuditCredential"
+  ],
+  "issuer": "urn:did:civicadvocate:os:core",
+  "issuanceDate": "2026-12-30T15:18:43Z",
+  "credentialSubject": {
+    "id": "android:package:com.google.android.apps.bard",
+    "packageName": "com.google.android.apps.bard",
+    "versionName": "1.0.411.1041356000.0-release",
+    "versionCode": "444",
+    "splitCount": 6,
+    "merkleRootSha512": "f5844414420af1794b8c66b4940e7f32c5d4456145d128f067a0b1792a340deb7daed15510da0c12e8f1ce94b084889d137df49e79e70c501778d2fad67db15f",
+    "manifestSha512": "d088b8ee8165e50a4468f46ef96e789f69fabc69478a1b5cd41e0f894cc5d368107f4056bfc35c4b1ced8da3ab6592d593e880985bc0a828ff7f815eef24dfce",
+    "splits": [
+      {
+        "fileName": "base.apk",
+        "sha512": "e0d0a2e5d6f2d11574e21564b7df230faa478c10d573d1a5b7aadd4464f8cf5d1dfd2acc2dd1bbb0127f788ba3693bb5631e2fa5ff9516dbae9ed319543c8b29"
+      },
+      {
+        "fileName": "split_config.arm64_v8a.apk",
+        "sha512": "bc0e814d23f7e7e63b7663220737735ad70e85dbeeaeef558575bda2aa4a39240fcb8830b91f0714ea96fb1b51f4b28b166f9ab1ed722b71cd3e876e77bcfc32"
+      },
+      {
+        "fileName": "split_config.az.apk",
+        "sha512": "3fa56cfffdd2bbc013e6ced54b894f0ad1dec1cc999138961e9b7ae9a530fdcb44a6c832938a6533c68e86cee8bf680340179a3eed5030b5b4a24aceaad95d0e"
+      },
+      {
+        "fileName": "split_config.en.apk",
+        "sha512": "ec0e15a336f43a14f02df1ff879e6b567638d4b6ffe395a7871818c16ae02d99630405493e5b604fa797b8700edb708282e901a955b85cd936e61c7803cce16e"
+      },
+      {
+        "fileName": "split_config.es.apk",
+        "sha512": "2c81cfe6c10a3d3d2cb8962131f20477ab156bd4a523676910ef0c49d340d43b78239fbfb57199a62bd75a23a098eb8419f507e21ab08017bf11c6da417ee029"
+      },
+      {
+        "fileName": "split_config.xhdpi.apk",
+        "sha512": "e355c8f70a769fc43f5cbe135cede0db69d27594c5225b23fb97f908db08a910a76c704ee128d8b980075130b562a8aede261cf3acb5791bc74ecd6cc6f20ce6"
+      }
+    ]
+  },
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-30T15:18:43Z",
+    "verificationMethod": "urn:did:civicadvocate:os:core#ed25519-8e1b05755a2dc5c8",
+    "proofPurpose": "assertionMethod",
+    "payloadSha512": "c461970c1ed74780f4b7a1b229660df1ca5dca28a1d61055f6f7b6bea9cba77fc904f960145ed2e3a07f2903240c6becf1798a741e65d48ae3928230fb54264d",
+    "publicKeyHex": "8e1b05755a2dc5c8b7196b885e59674c37b080d7709c396809d954cfee7bfb69",
+    "signatureHex": "7f3d6dfe6b38bd52392218a5de3d99e0c70fca7552ddb1d9a5ff6d8783aef1728d3a6bf87c4da220210a5c68799b5bee2d187f6e849fec1a3252a87eba7f7a0a",
+    "jws": "fz1t_ms4vVI5Ihil3j2Z4McPynVS3bHZpf9th4Ou8XKNOmv4fE2iICEKXGh5m1vuLRh_boSf7BoyUqh-un96Cg"
+  }
+}
