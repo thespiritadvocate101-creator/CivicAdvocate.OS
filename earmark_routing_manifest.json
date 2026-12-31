@@ -41,10 +41,10 @@
   },
   "android_suite_ledger_binding": {
     "ledger_path": "docs/android_suite_ledger.jsonld",
-    "ledger_sha512": "7a3ee9201b1ab2d454d65990bae2f311e5d9afe26527dbf4d27c8757a81f30134c2a59f5863cf7736691268d0a16c4725ace92a9e2f64d81092c23b2c8fd59d1",
-    "super_merkle_root_sha512_raw": "c0462cc4da536843417d1760c368111a965d78319d6b5c2d0284f710572d222bd7091049d2e7bbc6360c1effa7ab606af1c28462d486035b139c2c9bfee54c91",
-    "package_count": 2,
-    "total_suite_bytes": 383522277,
+    "ledger_sha512": "c6c19b43ada6312b2d5070c419b928f4f2a20ca6d560efc26a6de826eb8d2c8a3b8fc5e57f9d4a20c162ff7009251a9a097c8eb51debadbfe62b113fffa12d85",
+    "super_merkle_root_sha512_raw": "4bfeef4179ef0e4a85b298ae63e85401b723e4458b7c2d4e0f52a2af1974b1062a0535caf1b5826a899bc5f5f36669b83b9bf389124c1615e9210e8293f2ec40",
+    "package_count": 4,
+    "total_suite_bytes": 705867272,
     "packages": [
       {
         "identifier": "com.google.android.apps.bard",
@@ -52,11 +52,21 @@
         "merkleRootSha512Raw": "f5844414420af1794b8c66b4940e7f32c5d4456145d128f067a0b1792a340deb7daed15510da0c12e8f1ce94b084889d137df49e79e70c501778d2fad67db15f"
       },
       {
+        "identifier": "com.google.android.gms",
+        "softwareVersion": "26.50.31",
+        "merkleRootSha512Raw": "d3e4212a4291d3fe3c315759e733bdeff03abf7199f651dff0f579193918dea4055b318123e654c35019fe1735b444c28742334ec89203cf100312fd9fe89531"
+      },
+      {
         "identifier": "com.google.android.googlequicksearchbox",
         "softwareVersion": "17.88.13.ve.arm64",
         "merkleRootSha512Raw": "c8e7e27b42442db385d7a5cc8f9f73c3b11b1b114e95785d90906daa2fc3fe55377334f6d00994f0443b8605f5835d21b33a47d31486d6eac68eb77a2c421f13"
+      },
+      {
+        "identifier": "com.android.vending",
+        "softwareVersion": "55.1.15-34",
+        "merkleRootSha512Raw": "111a7c4ea1519876dc791e4c7aefe5a2d2b8502bd67615dd34d8af23f6daf9cbb8d3a2312b708b1b3ee7e1f8f7590b5f13fb70a956c9579008f1c56fa78ec608"
       }
     ],
-    "bound_at_utc": "2026-12-31T21:23:11Z"
+    "bound_at_utc": "2026-12-31T21:26:21Z"
   }
 }

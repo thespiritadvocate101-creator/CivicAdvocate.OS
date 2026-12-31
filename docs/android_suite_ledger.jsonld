@@ -8,10 +8,10 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2026-12-31T21:11:53Z",
-  "civic:packageCount": 2,
-  "civic:totalSuiteBytes": 383522277,
-  "civic:superMerkleRootSha512Raw": "c0462cc4da536843417d1760c368111a965d78319d6b5c2d0284f710572d222bd7091049d2e7bbc6360c1effa7ab606af1c28462d486035b139c2c9bfee54c91",
+  "civic:sealedAtUtc": "2026-12-31T21:26:20Z",
+  "civic:packageCount": 4,
+  "civic:totalSuiteBytes": 705867272,
+  "civic:superMerkleRootSha512Raw": "4bfeef4179ef0e4a85b298ae63e85401b723e4458b7c2d4e0f52a2af1974b1062a0535caf1b5826a899bc5f5f36669b83b9bf389124c1615e9210e8293f2ec40",
   "civic:superMerkleRootSha512Ascii": null,
   "civic:packages": [
     {
@@ -26,6 +26,17 @@
       "merkleRootSha512Ascii": null
     },
     {
+      "identifier": "com.google.android.gms",
+      "softwareVersion": "26.50.31",
+      "versionCode": 265031035,
+      "ledgerFile": "gms_apk_ledger.jsonld",
+      "ledgerSha512": "5eed26eec2ece319183f96d2e0bd04f5ab50f1d6b82135f6e3244d6071bafe749f314f56c089bdaecda451af8b613c2250e19aec458721a330ee38c576f0c2d9",
+      "totalBytes": 244463653,
+      "componentCount": 13,
+      "merkleRootSha512Raw": "d3e4212a4291d3fe3c315759e733bdeff03abf7199f651dff0f579193918dea4055b318123e654c35019fe1735b444c28742334ec89203cf100312fd9fe89531",
+      "merkleRootSha512Ascii": "95e870e30c8db3ca0dd4047f2b10a81b0fa20e51b278fa9f70059bf2f1d70380d8512aaef22e63f7b147e60162d5123144a741e84c175822db1578221a6485fb"
+    },
+    {
       "identifier": "com.google.android.googlequicksearchbox",
       "softwareVersion": "17.88.13.ve.arm64",
       "versionCode": 301859392,
@@ -35,6 +46,17 @@
       "componentCount": 4,
       "merkleRootSha512Raw": "c8e7e27b42442db385d7a5cc8f9f73c3b11b1b114e95785d90906daa2fc3fe55377334f6d00994f0443b8605f5835d21b33a47d31486d6eac68eb77a2c421f13",
       "merkleRootSha512Ascii": "a2fcf49e2c49bf451adbafc004c70c53af8aeaf525b85b84a69e58c24ce549020719e2a7812be1ac60af333f710d3ce21ed180cc9e827f87576fa0b7d70aba4e"
+    },
+    {
+      "identifier": "com.android.vending",
+      "softwareVersion": "55.1.15-34",
+      "versionCode": 85511540,
+      "ledgerFile": "vending_apk_ledger.jsonld",
+      "ledgerSha512": "192dce612dd17fb7f098e2432362af8e18e18758affc964fc587a2e3504dc82e1df9106dd11c551d5ae4d6617f3d52561c41c9be1667fa496dd8e4ceba881a50",
+      "totalBytes": 77881342,
+      "componentCount": 8,
+      "merkleRootSha512Raw": "111a7c4ea1519876dc791e4c7aefe5a2d2b8502bd67615dd34d8af23f6daf9cbb8d3a2312b708b1b3ee7e1f8f7590b5f13fb70a956c9579008f1c56fa78ec608",
+      "merkleRootSha512Ascii": "11efd69c7ebddb5b758893f65f865cea4b3e6133267eaa3aeac50635663ccc0782f318db64b701a124e56f6d43a7ace4e5226418062592d8199ccb26ec4aed14"
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.android.vending:55.1.15-34",
+  "identifier": "com.android.vending",
+  "softwareVersion": "55.1.15-34",
+  "civic:versionCode": 85511540,
+  "civic:minSdk": 34,
+  "civic:targetSdk": 37,
+  "civic:firstInstallTime": "2026-03-22 12:26:33",
+  "civic:lastUpdateTime": "2026-12-21 11:48:45",
+  "civic:packageSignatures": "signatures=PackageSignatures{b82db41 version:3, signatures:[98deb0ca], past signatures:[e3ca78d8 flags: 17, 98deb0ca flags: 17]}",
+  "civic:sealedAtUtc": "2026-12-31T21:25:46Z",
+  "civic:totalBytes": 77881342,
+  "civic:merkleRootSha512Raw": "111a7c4ea1519876dc791e4c7aefe5a2d2b8502bd67615dd34d8af23f6daf9cbb8d3a2312b708b1b3ee7e1f8f7590b5f13fb70a956c9579008f1c56fa78ec608",
+  "civic:merkleRootSha512Ascii": "11efd69c7ebddb5b758893f65f865cea4b3e6133267eaa3aeac50635663ccc0782f318db64b701a124e56f6d43a7ace4e5226418062592d8199ccb26ec4aed14",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "bytes": 67032903,
+      "sha512": "2aa4b6e2b7b1d4e7b5a7488af7cd1b671a374d8e335ccb7e6517337f325783e61402796f97dfad66b06711d77111f81ce81976d71a58ceef1d4277eb2b25db36"
+    },
+    {
+      "name": "split_config.arm64_v8a.apk",
+      "bytes": 2720779,
+      "sha512": "5a7df53ab11fc86912084a03b99d24e4eef02b542f00bf25584e81218143f4a70e5bedcf1a564ddfe9a13f78296f911d303fb08a300963a952b90c3db954b4b7"
+    },
+    {
+      "name": "split_config.az.apk",
+      "bytes": 438482,
+      "sha512": "57b4c6198e6b55fb6f0afea8fa0de8603af0007d2602bce4a480c89305223dedf475f48c7666c30728b0bab147813b4978e2fe93f44d8f4459f1ec1b544dd21d"
+    },
+    {
+      "name": "split_config.en.apk",
+      "bytes": 635090,
+      "sha512": "f95e72b64e94bbd3577d8bc0f8fd82a1adbbbe7a86521439340f16a60e26906024798695d1c9cf7715f9f9f2fe12bdf8f3c8dc52d541daf1215e747b9fd594bf"
+    },
+    {
+      "name": "split_phonesky_data_loader.apk",
+      "bytes": 16534,
+      "sha512": "2a1d548e161bc279c1b4750bf5f76adbb6ae0d91e8e1adc434d0e2c685531d1c79f557b943a454bb0839cc44e5688a4af0c666f619403b547077165d87945324"
+    },
+    {
+      "name": "split_phonesky_data_loader.config.arm64_v8a.apk",
+      "bytes": 65772,
+      "sha512": "9cab5b1c04e2ff70aaaa9553888a780122591e3ca1a7f37b5dc85b4ad2ca8a99eafd2792add1e6782c6198e62a55907c16533f828ad03fec282dfde89115dddb"
+    },
+    {
+      "name": "split_phonesky_webrtc_native_lib.apk",
+      "bytes": 16534,
+      "sha512": "9bc032e8a7b21791ceb869af5f6f9ac58e69be5350f3e30b3f45b6411fffd8d7118e1c79f5eaf91c0170623a1c7a113067947c7f097b712fe78eccfe6d1e0ecd"
+    },
+    {
+      "name": "split_phonesky_webrtc_native_lib.config.arm64_v8a.apk",
+      "bytes": 6955248,
+      "sha512": "f2b8d279109972b5ecb1628ec2b6b87867bb90db639ca4716aa6e231d2968e61d353000de01dd793135399927ee228b4d38e4b7a94833b84fef01bc5f60d7c20"
+    }
+  ]
+}
