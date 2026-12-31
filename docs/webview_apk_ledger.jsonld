@@ -1,0 +1,29 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.google.android.webview:159.0.8154.107",
+  "identifier": "com.google.android.webview",
+  "softwareVersion": "159.0.8154.107",
+  "civic:versionCode": 815410703,
+  "civic:minSdk": 32,
+  "civic:targetSdk": 37,
+  "civic:firstInstallTime": "2008-12-31 18:00:00",
+  "civic:lastUpdateTime": "2026-12-18 00:30:53",
+  "civic:packageSignatures": "signatures=PackageSignatures{c5731e7 version:3, signatures:[f4ae824f], past signatures:[]}",
+  "civic:sealedAtUtc": "2026-12-31T21:38:30Z",
+  "civic:totalBytes": 264320474,
+  "civic:merkleRootSha512Raw": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3",
+  "civic:merkleRootSha512Ascii": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "bytes": 264320474,
+      "sha512": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3"
+    }
+  ]
+}

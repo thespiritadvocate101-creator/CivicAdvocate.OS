@@ -83,3 +83,6 @@ while true; do
 
     sleep 15
 done
+
+# Verify live GitHub Pages Android suite SHA-512 parity
+[[ -x ./verify_suite_parity.sh ]] && ./verify_suite_parity.sh || true

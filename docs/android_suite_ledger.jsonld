@@ -8,10 +8,10 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2026-12-31T21:26:20Z",
-  "civic:packageCount": 4,
-  "civic:totalSuiteBytes": 705867272,
-  "civic:superMerkleRootSha512Raw": "4bfeef4179ef0e4a85b298ae63e85401b723e4458b7c2d4e0f52a2af1974b1062a0535caf1b5826a899bc5f5f36669b83b9bf389124c1615e9210e8293f2ec40",
+  "civic:sealedAtUtc": "2026-12-31T21:39:35Z",
+  "civic:packageCount": 6,
+  "civic:totalSuiteBytes": 1231298692,
+  "civic:superMerkleRootSha512Raw": "ac7be67012530440f6093d0197ce39851f76abb148063a54acdda22a77d3a00e08d1b2d997cb9127244e5523ad79378237010aa7797c5e1340529bbb2d00c369",
   "civic:superMerkleRootSha512Ascii": null,
   "civic:packages": [
     {
@@ -24,6 +24,17 @@
       "componentCount": 0,
       "merkleRootSha512Raw": "f5844414420af1794b8c66b4940e7f32c5d4456145d128f067a0b1792a340deb7daed15510da0c12e8f1ce94b084889d137df49e79e70c501778d2fad67db15f",
       "merkleRootSha512Ascii": null
+    },
+    {
+      "identifier": "com.android.chrome",
+      "softwareVersion": "161.0.8219.7",
+      "versionCode": 821900714,
+      "ledgerFile": "chrome_apk_ledger.jsonld",
+      "ledgerSha512": "ce96089b24f7e1e9b9a3fdcc706d384069f354eea2f2c6df74d60680117b004cc8d434ed999dc9b9e7f113a1446d7a7de275834faeb59adae5047e1621b06927",
+      "totalBytes": 261110946,
+      "componentCount": 7,
+      "merkleRootSha512Raw": "52b646735cb4fa0a26478b1b40614f3891945ea6222d498b5785ee4462c7e9753fd9ca16028a9236a266e213e4108675a4a233fa4b0f992620dfdef559004524",
+      "merkleRootSha512Ascii": "4375a035f1b3580a9ea2a83765316a917a14d4efc145a95f03ee82e53407e2e4d0d0d691a9dc7c9c98d584359cd1a1d5d1c8419872686fcf94a29c37a9386c1b"
     },
     {
       "identifier": "com.google.android.gms",
@@ -57,6 +68,17 @@
       "componentCount": 8,
       "merkleRootSha512Raw": "111a7c4ea1519876dc791e4c7aefe5a2d2b8502bd67615dd34d8af23f6daf9cbb8d3a2312b708b1b3ee7e1f8f7590b5f13fb70a956c9579008f1c56fa78ec608",
       "merkleRootSha512Ascii": "11efd69c7ebddb5b758893f65f865cea4b3e6133267eaa3aeac50635663ccc0782f318db64b701a124e56f6d43a7ace4e5226418062592d8199ccb26ec4aed14"
+    },
+    {
+      "identifier": "com.google.android.webview",
+      "softwareVersion": "159.0.8154.107",
+      "versionCode": 815410703,
+      "ledgerFile": "webview_apk_ledger.jsonld",
+      "ledgerSha512": "09ab7f9ab3113782adbea00d81af98552af2a9e9d73ef07893d50db5f63410e1cf41194173339e4b169bcd2f442e8307a9610667abcd41243aa8ac8128648ad1",
+      "totalBytes": 264320474,
+      "componentCount": 1,
+      "merkleRootSha512Raw": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3",
+      "merkleRootSha512Ascii": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3"
     }
   ]
 }

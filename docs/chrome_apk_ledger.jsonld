@@ -1,0 +1,59 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.android.chrome:161.0.8219.7",
+  "identifier": "com.android.chrome",
+  "softwareVersion": "161.0.8219.7",
+  "civic:versionCode": 821900714,
+  "civic:minSdk": 32,
+  "civic:targetSdk": 37,
+  "civic:firstInstallTime": "2026-08-04 14:04:28",
+  "civic:lastUpdateTime": "2026-12-18 00:14:47",
+  "civic:packageSignatures": "signatures=PackageSignatures{86724a0 version:3, signatures:[e3ca78d8], past signatures:[]}",
+  "civic:sealedAtUtc": "2026-12-31T21:38:28Z",
+  "civic:totalBytes": 261110946,
+  "civic:merkleRootSha512Raw": "52b646735cb4fa0a26478b1b40614f3891945ea6222d498b5785ee4462c7e9753fd9ca16028a9236a266e213e4108675a4a233fa4b0f992620dfdef559004524",
+  "civic:merkleRootSha512Ascii": "4375a035f1b3580a9ea2a83765316a917a14d4efc145a95f03ee82e53407e2e4d0d0d691a9dc7c9c98d584359cd1a1d5d1c8419872686fcf94a29c37a9386c1b",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "bytes": 239215301,
+      "sha512": "fe7cc0e79a0538defcef480c5780a5e299c53562cf36ad3d71795339ab27914a8fc39c34c1cf1069e64f277a58f09cc0cea7cbc987c1fc8d7884b4c9e2c2fa73"
+    },
+    {
+      "name": "split_chrome.apk",
+      "bytes": 8843471,
+      "sha512": "7a897aee14ae27ff67e7e39a4d82ec5c4dbbfc214df2731938c5f304c530ccd53bc8c41f092d39ecce0c9783fc45f11a3559b26d1dced37c54bdf6577aa72dc4"
+    },
+    {
+      "name": "split_config.az.apk",
+      "bytes": 537112,
+      "sha512": "fd6338de4a666964bd984e4b10bbb2b9fc2829eac736ffee513cdb32bc0cbc66fb5fcd7853ece9cc02a4eec7ec0417ca9c243efa1ac0b863677308b02a6ab0a2"
+    },
+    {
+      "name": "split_config.en.apk",
+      "bytes": 271144,
+      "sha512": "75f3d815414cd493bdfae3b4964905920d569eb528326ef41c89669118cfaffa9ea5bc69cf3dd680027ab851a9ebf659b649a586219ed4961c11826e8e6773da"
+    },
+    {
+      "name": "split_dev_ui.apk",
+      "bytes": 5300504,
+      "sha512": "75bbe221b87874ef1077f7462cd17134b652bdc99736f1873f96b35b94f5ec55d9dd76f4b7f1281c7d1fb1f02045938f7ea3a591dd7786286b9dd9bb9009b20a"
+    },
+    {
+      "name": "split_on_demand.apk",
+      "bytes": 6930919,
+      "sha512": "03969074ff467d4689e83c782682c8aa3fa02561ec8bd95337d4b32493b83ad41e3164fac318466fdf4f97b941fd14cf129c9ce12f8972448cef77cac26b06d2"
+    },
+    {
+      "name": "split_stack_unwinder.apk",
+      "bytes": 12495,
+      "sha512": "c2b643d5c82194f5da81a6e31eba475b8514542d2fc22f7a61347f1b09b100f2101d0bf22f473bcdd8c3f473091bccc03dea73c96ee8d0cc142d6760d9dd293a"
+    }
+  ]
+}

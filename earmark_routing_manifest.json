@@ -40,15 +40,20 @@
   },
   "android_suite_ledger_binding": {
     "ledger_path": "docs/android_suite_ledger.jsonld",
-    "ledger_sha512": "c6c19b43ada6312b2d5070c419b928f4f2a20ca6d560efc26a6de826eb8d2c8a3b8fc5e57f9d4a20c162ff7009251a9a097c8eb51debadbfe62b113fffa12d85",
-    "super_merkle_root_sha512_raw": "4bfeef4179ef0e4a85b298ae63e85401b723e4458b7c2d4e0f52a2af1974b1062a0535caf1b5826a899bc5f5f36669b83b9bf389124c1615e9210e8293f2ec40",
-    "package_count": 4,
-    "total_suite_bytes": 705867272,
+    "ledger_sha512": "131d76dea15614f0484516db05e93811506197365e900b56b3ab394675bcca20d255bb7a9ccd4c6d783bff12f26ef3babad5f972242dd9ffec24d04f5a90ee18",
+    "super_merkle_root_sha512_raw": "ac7be67012530440f6093d0197ce39851f76abb148063a54acdda22a77d3a00e08d1b2d997cb9127244e5523ad79378237010aa7797c5e1340529bbb2d00c369",
+    "package_count": 6,
+    "total_suite_bytes": 1231298692,
     "packages": [
       {
         "identifier": "com.google.android.apps.bard",
         "softwareVersion": "1.0.411.1041356000.0-release",
         "merkleRootSha512Raw": "f5844414420af1794b8c66b4940e7f32c5d4456145d128f067a0b1792a340deb7daed15510da0c12e8f1ce94b084889d137df49e79e70c501778d2fad67db15f"
+      },
+      {
+        "identifier": "com.android.chrome",
+        "softwareVersion": "161.0.8219.7",
+        "merkleRootSha512Raw": "52b646735cb4fa0a26478b1b40614f3891945ea6222d498b5785ee4462c7e9753fd9ca16028a9236a266e213e4108675a4a233fa4b0f992620dfdef559004524"
       },
       {
         "identifier": "com.google.android.gms",
@@ -64,9 +69,14 @@
         "identifier": "com.android.vending",
         "softwareVersion": "55.1.15-34",
         "merkleRootSha512Raw": "111a7c4ea1519876dc791e4c7aefe5a2d2b8502bd67615dd34d8af23f6daf9cbb8d3a2312b708b1b3ee7e1f8f7590b5f13fb70a956c9579008f1c56fa78ec608"
+      },
+      {
+        "identifier": "com.google.android.webview",
+        "softwareVersion": "159.0.8154.107",
+        "merkleRootSha512Raw": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3"
       }
     ],
-    "bound_at_utc": "2026-12-31T21:30:08Z"
+    "bound_at_utc": "2026-12-31T21:39:35Z"
   },
-  "cryptographic_seal": "85ac840fd28f84a99ecc8284d1009bec871c5b206019b8d7960807ea8ce8b374f90780a98bc01fc4ed167a51b9d35b17bcfd4d468802897c04f6b90e9974cc5a"
+  "cryptographic_seal": "3e28827705d4e7cf898471effec8e796086c61809988307f351c3c27f820c1f3610b60bbb213ff3dd0384a12d0514e2abaec3ed737bf6816096b2eaef28483c8"
 }
