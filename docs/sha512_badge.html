@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHA-512 Parity Badges</title>
+  <style>
+    body {
+      margin: 16px;
+      background-color: #0d1117;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .sha512-badge {
+      display: inline-flex;
+      align-items: center;
+      font-family: 'Liberation Mono', monospace;
+      font-size: 0.85rem;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid #30363d;
+      background-color: #161b22;
+      color: #c9d1d9;
+    }
+    .sha512-label {
+      padding: 6px 10px;
+      background-color: #21262d;
+      font-weight: bold;
+      border-right: 1px solid #30363d;
+    }
+    .sha512-status {
+      padding: 6px 12px;
+      font-weight: bold;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .status-pending {
+      background-color: #1f242c;
+      color: #8b949e;
+    }
+    .status-match {
+      background-color: #12261e;
+      color: #3fb950;
+    }
+    .status-mismatch {
+      background-color: #2c1619;
+      color: #f85149;
+    }
+  </style>
+</head>
+<body>
+  <div id="badges"></div>
+
+  <script>
+    const LEDGERS = [
+      {
+        label: 'opbnb_ledger.jsonld',
+        targetUrl: './opbnb_ledger.jsonld',
+        sidecarUrl: './opbnb_ledger.jsonld.sha512',
+        // Optional: pin a known-good 128-char hex digest (e.g. from CI/CD)
+        expectedSha512: ''
+      },
+      {
+        label: 'vital_filing_ledger.jsonld',
+        targetUrl: '../vital_filing_ledger.jsonld',
+        sidecarUrl: '../vital_filing_ledger.jsonld.sha512',
+        expectedSha512: ''
+      }
+    ];
+
+    const container = document.getElementById('badges');
+
+    function createBadge(label) {
+      const badgeEl = document.createElement('div');
+      badgeEl.className = 'sha512-badge';
+      badgeEl.title = 'Awaiting verification...';
+
+      const labelEl = document.createElement('span');
+      labelEl.className = 'sha512-label';
+      labelEl.textContent = label;
+
+      const statusEl = document.createElement('span');
+      statusEl.className = 'sha512-status status-pending';
+      statusEl.textContent = 'VERIFYING...';
+
+      badgeEl.append(labelEl, statusEl);
+      container.appendChild(badgeEl);
+      return { badgeEl, statusEl };
+    }
+
+    async function verifyLedger(cfg) {
+      const { badgeEl, statusEl } = createBadge(cfg.label);
+
+      try {
+        if (!window.crypto || !window.crypto.subtle) {
+          throw new Error('Requires HTTPS or localhost');
+        }
+
+        // 1. Resolve expected digest (pinned string or .sha512 sidecar)
+        let expectedHash = cfg.expectedSha512.trim().toLowerCase();
+        if (!expectedHash) {
+          const sidecarRes = await fetch(cfg.sidecarUrl, { cache: 'no-store' });
+          if (!sidecarRes.ok) throw new Error(`Sidecar HTTP ${sidecarRes.status}`);
+          const sidecarText = await sidecarRes.text();
+          // Matches standard sha512sum output and OpenSSL "SHA512(file)= <hex>"
+          const match = sidecarText.match(/\b[0-9a-f]{128}\b/i);
+          if (!match) throw new Error('Invalid sidecar format (no 128-hex digest)');
+          expectedHash = match[0].toLowerCase();
+        } else if (!/^[0-9a-f]{128}$/.test(expectedHash)) {
+          throw new Error('Invalid pinned expectedSha512');
+        }
+
+        // 2. Fetch raw bytes of target payload
+        const payloadRes = await fetch(cfg.targetUrl, { cache: 'no-store' });
+        if (!payloadRes.ok) throw new Error(`Payload HTTP ${payloadRes.status}`);
+        const buffer = await payloadRes.arrayBuffer();
+
+        // 3. Compute SHA-512 via native Web Crypto API
+        const digestBuffer = await crypto.subtle.digest('SHA-512', buffer);
+        const computedHash = Array.from(new Uint8Array(digestBuffer))
+          .map(b => b.toString(16).padStart(2, '0'))
+          .join('');
+
+        // 4. Update badge state
+        if (computedHash === expectedHash) {
+          statusEl.textContent = `VERIFIED (${computedHash.slice(0, 12)}...)`;
+          statusEl.className = 'sha512-status status-match';
+          badgeEl.title = `MATCH: ${computedHash}`;
+        } else {
+          statusEl.textContent = 'MISMATCH';
+          statusEl.className = 'sha512-status status-mismatch';
+          badgeEl.title = `EXPECTED: ${expectedHash}\nCOMPUTED: ${computedHash}`;
+        }
+      } catch (err) {
+        statusEl.textContent = `ERROR (${err.message})`;
+        statusEl.className = 'sha512-status status-mismatch';
+        badgeEl.title = err.stack || err.message;
+      }
+    }
+
+    LEDGERS.forEach(verifyLedger);
+  </script>
+</body>
+</html>

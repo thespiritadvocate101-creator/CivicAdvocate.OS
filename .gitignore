@@ -64,3 +64,4 @@ out/shacl/
 *.key
 *.pem
 *.sqlite
+news_audit_output/
