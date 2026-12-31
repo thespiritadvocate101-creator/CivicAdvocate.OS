@@ -1,0 +1,28 @@
+{
+  "@context": [
+    "https://w3.org",
+    "https://schema.org"
+  ],
+  "@type": "Dataset",
+  "name": "CivicAdvocate.OS Android Package Integrity Suite",
+  "dateCreated": "2026-12-30T23:52:00-06:00",
+  "cryptographicAnchor": {
+    "algorithm": "SHA-512",
+    "superMerkleRoot": "c0462cc4da536843417d1760c368111a965d78319d6b5c2d0284f710572d222bd7091049d2e7bbc6360c1effa7ab606af1c28462d486035b139c2c9bfee54c91",
+    "superManifestHash": "2871e969b101b7f3fd73a31cdf4de1c8f7ee1c60cf3e425e7262fa5e9bdfc30ad575316c120be2ff6a9d5e83c2f6a56a56ecedeadd9eea06f67416d4a93aa6a3",
+    "packages": [
+      {
+        "identifier": "com.google.android.apps.bard",
+        "softwareVersion": "1.0.411.1041356000.0-release",
+        "merkleRoot": "f5844414420af1794b8c66b4940e7f32c5d4456145d128f067a0b1792a340deb7daed15510da0c12e8f1ce94b084889d137df49e79e70c501778d2fad67db15f",
+        "ledgerReference": "docs/bard_apk_ledger.jsonld"
+      },
+      {
+        "identifier": "com.google.android.googlequicksearchbox",
+        "softwareVersion": "17.88.13.ve.arm64",
+        "merkleRoot": "c8e7e27b42442db385d7a5cc8f9f73c3b11b1b114e95785d90906daa2fc3fe55377334f6d00994f0443b8605f5835d21b33a47d31486d6eac68eb77a2c421f13",
+        "ledgerReference": "docs/googlequicksearchbox_apk_ledger.jsonld"
+      }
+    ]
+  }
+}

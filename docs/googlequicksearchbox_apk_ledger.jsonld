@@ -1,0 +1,34 @@
+{
+  "@context": [
+    "https://w3.org",
+    "https://schema.org"
+  ],
+  "@type": "SoftwareApplication",
+  "identifier": "com.google.android.googlequicksearchbox",
+  "softwareVersion": "17.88.13.ve.arm64",
+  "operatingSystem": "Android",
+  "dateCreated": "2026-12-30T23:49:00-06:00",
+  "cryptographicAnchor": {
+    "algorithm": "SHA-512",
+    "merkleRoot": "c8e7e27b42442db385d7a5cc8f9f73c3b11b1b114e95785d90906daa2fc3fe55377334f6d00994f0443b8605f5835d21b33a47d31486d6eac68eb77a2c421f13",
+    "manifestHash": "9607422c10b94a39fa9271c6f8bad533f3fd6991e14fb6b9447b0d77166950128e44f8bfec02c640e843966aa04f1fd14f6f7a1607aec143ec844d37fd641aa9",
+    "components": [
+      {
+        "name": "base.apk",
+        "sha512": "0e4d659edf833de9655ecbd65723552ef9527ca9d51c6ea2b8e23bdbeb979d24ca40670bf866ab905f45208abb713abcfd0631283d9f15f818e65205fdc1d1ff"
+      },
+      {
+        "name": "split_config.xhdpi.apk",
+        "sha512": "a94362d3677f9c909f20d6dad68c4986a17e87eadb82a4530a58a07f0f5efdd9b80bf728d3d236ff5f844d6cadc18e66d9a0a67f313dc4b9e6ee973105dd191f"
+      },
+      {
+        "name": "split_lens_ondevice_engine_feature_module.apk",
+        "sha512": "01fd3c1f34ba0b66ef5e3d0145e0de0e2a6323eb314fd03eaf3fb8df396450acbb5df403bc25b50aa4f779e5f17484d27fe7f77cdc75c9a59123bea5800ce0d8"
+      },
+      {
+        "name": "split_lens_ondevice_engine_play_ml_module.apk",
+        "sha512": "10725c49f295396c3a86cfe8239a53926b244945dfbb4e412ffac70bb7115aea6bd9bcbd5c4261c39be8d44acfb65789675e7c50b112555bdfe7477544085d6c"
+      }
+    ]
+  }
+}
