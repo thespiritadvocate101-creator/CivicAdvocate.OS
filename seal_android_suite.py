@@ -20,11 +20,21 @@ def merkle_ascii(hex_hashes):
         layer = [hashlib.sha512(layer[i] + layer[i + 1]).hexdigest().encode("ascii") for i in range(0, len(layer), 2)]
     return layer[0].decode("ascii")
 
-def pick(doc, keys, default=None):
-    for k in keys:
-        if k in doc and doc[k] is not None:
-            return doc[k]
-    return default
+def deep_find(obj, keys):
+    if isinstance(obj, dict):
+        for k in keys:
+            if k in obj and obj[k] is not None:
+                return obj[k]
+        for v in obj.values():
+            found = deep_find(v, keys)
+            if found is not None:
+                return found
+    elif isinstance(obj, list):
+        for item in obj:
+            found = deep_find(item, keys)
+            if found is not None:
+                return found
+    return None
 
 def main():
     docs = Path("docs")
@@ -36,30 +46,36 @@ def main():
     for lf in ledger_files:
         raw_bytes = lf.read_bytes()
         doc = json.loads(raw_bytes.decode("utf-8"))
+        subject = doc.get("credentialSubject", doc)
 
-        pkg_id = pick(doc, ["identifier", "packageName", "civic:packageName", "name"])
-        if not pkg_id and "@id" in doc:
-            parts = str(doc["@id"]).split(":")
-            pkg_id = parts[-2] if len(parts) >= 2 else doc["@id"]
+        pkg_id = deep_find(subject, ["identifier", "packageName", "civic:packageName", "package", "name"])
+        if not pkg_id:
+            raw_id = str(deep_find(doc, ["@id", "id"]) or lf.stem)
+            pkg_id = raw_id.split(":")[-2] if ":" in raw_id and len(raw_id.split(":")) >= 2 else raw_id
 
-        version = pick(doc, ["softwareVersion", "versionName", "civic:versionName"], "unknown")
-        version_code = pick(doc, ["civic:versionCode", "versionCode"])
-        components = pick(doc, ["civic:components", "components", "hasPart"], [])
-        total_bytes = pick(doc, ["civic:totalBytes", "totalBytes"])
-        if total_bytes is None:
-            total_bytes = sum(c.get("bytes", c.get("size", 0)) for c in components)
+        version = deep_find(subject, ["softwareVersion", "versionName", "civic:versionName", "version"]) or "unknown"
+        version_code = deep_find(subject, ["civic:versionCode", "versionCode"])
+        components = deep_find(subject, ["civic:components", "components", "hasPart", "artifacts", "files"]) or []
+        total_bytes = deep_find(subject, ["civic:totalBytes", "totalBytes", "sizeBytes"])
+        if total_bytes is None and isinstance(components, list):
+            total_bytes = sum(c.get("bytes", c.get("size", 0)) for c in components if isinstance(c, dict))
 
-        raw_root = pick(doc, ["civic:merkleRootSha512Raw", "merkleRootSha512Raw", "civic:merkleRootSha512", "merkleRootSha512"])
-        ascii_root = pick(doc, ["civic:merkleRootSha512Ascii", "merkleRootSha512Ascii"])
-        if not ascii_root and components:
-            comp_hashes = [c["sha512"] for c in components if "sha512" in c]
+        raw_root = deep_find(subject, [
+            "civic:merkleRootSha512Raw", "merkleRootSha512Raw",
+            "civic:merkleRootSha512", "merkleRootSha512", "merkleRoot"
+        ])
+        ascii_root = deep_find(subject, ["civic:merkleRootSha512Ascii", "merkleRootSha512Ascii"])
+
+        if isinstance(components, list) and components:
+            comp_hashes = [c["sha512"] for c in components if isinstance(c, dict) and "sha512" in c]
             if comp_hashes:
-                ascii_root = merkle_ascii(comp_hashes)
                 if not raw_root:
                     raw_root = merkle_raw(comp_hashes)
+                if not ascii_root:
+                    ascii_root = merkle_ascii(comp_hashes)
 
         if not raw_root:
-            raise KeyError(f"Could not locate SHA-512 Merkle root in {lf.name}. Available keys: {list(doc.keys())}")
+            raise KeyError(f"No Merkle root or component hashes found in {lf.name}. Subject keys: {list(subject.keys()) if isinstance(subject, dict) else type(subject)}")
 
         packages.append({
             "identifier": pkg_id,
@@ -67,8 +83,8 @@ def main():
             "versionCode": version_code,
             "ledgerFile": lf.name,
             "ledgerSha512": hashlib.sha512(raw_bytes).hexdigest(),
-            "totalBytes": total_bytes,
-            "componentCount": len(components),
+            "totalBytes": total_bytes or 0,
+            "componentCount": len(components) if isinstance(components, list) else 0,
             "merkleRootSha512Raw": raw_root,
             "merkleRootSha512Ascii": ascii_root,
         })
