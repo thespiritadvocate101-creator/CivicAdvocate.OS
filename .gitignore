@@ -65,3 +65,4 @@ out/shacl/
 *.pem
 *.sqlite
 news_audit_output/
+*.egg-info/
