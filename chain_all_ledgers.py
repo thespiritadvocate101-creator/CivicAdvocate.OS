@@ -15,7 +15,7 @@ def write_json_with_sidecar(path: Path, doc: dict) -> str:
     path.write_text(payload, encoding="utf-8")
     digest = sha512_bytes(payload.encode("utf-8"))
     sidecar = Path(f"{path}.sha512")
-    sidecar.write_text(f"{digest}  {path.name}\n", encoding="utf-8")
+    sidecar.write_text(f"{digest}  {path}\n", encoding="utf-8")
     return digest
 
 def main():

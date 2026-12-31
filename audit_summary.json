@@ -1,41 +1,41 @@
 {
-  "masterStateRoot": "6ae5f181e79ece27076e6905ffd1e4d89410801289e6d0cf81338ad806bf758d8e0db21cee8abc27a13c47d21c9c7d73e0d215b1895cc8399af3d44898c8a80b",
-  "generatedAt": "2026-12-30T06:00:12Z",
+  "masterStateRoot": "8bf8b5f137d5b242aaf740920bf40ffe5c8b1abb2e30be3feb5fa7b98b286a42fae1ff1c968d85901c24add2812e701c621bfa691fefbce978eccccdeaa5e793",
+  "generatedAt": "2026-12-31T21:52:48Z",
   "totalRecordsExported": 3,
   "records": [
     {
       "id": "REC-0001",
-      "timestamp": "2026-12-30T06:00:12Z",
+      "timestamp": "2026-12-31T21:52:48Z",
       "vector": "/vector/001_soap_query.xml",
       "statusCode": 200,
       "payloadHash": "123a38920f54f9068baa2fd52289e55da3beac79c3e34bd78a18c5f0fef6fc18f048b3d7f5e0be1377ad66b37321aa940696ccff91c6ab4ebf437fd6c2197ec2"
     },
     {
       "id": "REC-0002",
-      "timestamp": "2026-12-30T06:00:12Z",
+      "timestamp": "2026-12-31T21:52:48Z",
       "vector": "/vector/002_rest_telemetry.json",
       "statusCode": 200,
       "payloadHash": "0e3ca3f75d92f956fefc7cfbc66faeec199855c060e4494487e6b29b907d6c0db0b0186b3a84d293bca8e3580d62b93d9b419f48fba9e8460529505251b9fef5"
     },
     {
       "id": "REC-0003",
-      "timestamp": "2026-12-30T06:00:12Z",
+      "timestamp": "2026-12-31T21:52:48Z",
       "vector": "/vector/003_soap_sync.xml",
       "statusCode": 200,
       "payloadHash": "74c3f220042cda37a1951d9c35fbcdc7611cfb2c2d006934847e3edcc0cbbd3a701eb63d9a10c4595d71b2fb524066f5ace608870ccebe7d3643c617a6a11f8d"
     }
   ],
-  "chainedAtUtc": "2026-12-31T21:52:46Z",
+  "chainedAtUtc": "2026-12-31T21:53:46Z",
   "ledgerChain": {
     "android_suite_ledger": {
       "sha512": "131d76dea15614f0484516db05e93811506197365e900b56b3ab394675bcca20d255bb7a9ccd4c6d783bff12f26ef3babad5f972242dd9ffec24d04f5a90ee18",
       "superMerkleRootSha512Raw": "ac7be67012530440f6093d0197ce39851f76abb148063a54acdda22a77d3a00e08d1b2d997cb9127244e5523ad79378237010aa7797c5e1340529bbb2d00c369"
     },
     "opbnb_ledger": {
-      "sha512": "39d1273da5c9313283003b7ed382f422bf614d78ea01f37575434e3ceca646a6bb60e7aae4fde50900477a584ea04237d6557cc14dec192ce53554b22f196ea3"
+      "sha512": "c06964b175b33aab87a0fcc76c95efe9acf3dc28f85a118a47da843cbf91daf35b54a6453462ed00e86092ccaf59c7b880b2e5171b4065f3633ea0ff992e98f7"
     },
     "vital_filing_ledger": {
-      "sha512": "c55c73b48243ef289c1d162535145a655565cea97d942b4e56f0dadc86d4ed9ff826c239eb22cbd2f030319478201ecd07a851376756e57b615b4ad457246b79"
+      "sha512": "833ab61b2721488a9b923c5a637d86451c391d6aac03805da5dbb3543e3ec2043a6ac2aa3e708ff696d04d9ccfdd62307d9f4e92b1c07065463e3c8c1503b636"
     },
     "legacy_ledger_export": {
       "sha512": "2890e3fff5f63f56d53b94559c04d4d380feef2df2512bbcb364bb354e47a47f4f2ac1e3e8c841751268fadbeee787c040beea0fa6c7b8818f10acfe2a9bca18"

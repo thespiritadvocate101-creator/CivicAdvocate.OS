@@ -14,7 +14,7 @@
     "issuance_date": "2026-12-31T17:55:03Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/opbnb_ledger.jsonld",
-    "sha512": "39d1273da5c9313283003b7ed382f422bf614d78ea01f37575434e3ceca646a6bb60e7aae4fde50900477a584ea04237d6557cc14dec192ce53554b22f196ea3",
+    "sha512": "c06964b175b33aab87a0fcc76c95efe9acf3dc28f85a118a47da843cbf91daf35b54a6453462ed00e86092ccaf59c7b880b2e5171b4065f3633ea0ff992e98f7",
     "transfer_count": 4298
   },
   "vital_filing_ledger_binding": {
@@ -22,7 +22,7 @@
     "issuance_date": "2026-12-24T18:25:59Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/vital_filing_ledger.jsonld",
-    "sha512": "c55c73b48243ef289c1d162535145a655565cea97d942b4e56f0dadc86d4ed9ff826c239eb22cbd2f030319478201ecd07a851376756e57b615b4ad457246b79",
+    "sha512": "833ab61b2721488a9b923c5a637d86451c391d6aac03805da5dbb3543e3ec2043a6ac2aa3e708ff696d04d9ccfdd62307d9f4e92b1c07065463e3c8c1503b636",
     "subject_keys": [
       "birthDate",
       "birthPlace",
@@ -76,16 +76,16 @@
         "merkleRootSha512Raw": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3"
       }
     ],
-    "bound_at_utc": "2026-12-31T21:52:46Z"
+    "bound_at_utc": "2026-12-31T21:53:46Z"
   },
   "master_chain_binding": {
-    "masterStateRoot": "6ae5f181e79ece27076e6905ffd1e4d89410801289e6d0cf81338ad806bf758d8e0db21cee8abc27a13c47d21c9c7d73e0d215b1895cc8399af3d44898c8a80b",
-    "audit_summary_sha512": "a1848622c991c34efd830a77b0c998c9ed8c9aad4474891bd7a6dc67f85ebfbfc5de7f2691eb6365d6aea12c90d9a61e66770f7afd01c67ee47f1b78747cad92",
+    "masterStateRoot": "8bf8b5f137d5b242aaf740920bf40ffe5c8b1abb2e30be3feb5fa7b98b286a42fae1ff1c968d85901c24add2812e701c621bfa691fefbce978eccccdeaa5e793",
+    "audit_summary_sha512": "7d0d77f6c9ce6d0c1810697309b22138707e7f6290592dd0543dc67639743a4647a2c642180234875b25242f2c9d844f635480483dc3fe4c483fe77ebd10271c",
     "android_suite_sha512": "131d76dea15614f0484516db05e93811506197365e900b56b3ab394675bcca20d255bb7a9ccd4c6d783bff12f26ef3babad5f972242dd9ffec24d04f5a90ee18",
     "super_merkle_root_sha512_raw": "ac7be67012530440f6093d0197ce39851f76abb148063a54acdda22a77d3a00e08d1b2d997cb9127244e5523ad79378237010aa7797c5e1340529bbb2d00c369",
-    "opbnb_ledger_sha512": "39d1273da5c9313283003b7ed382f422bf614d78ea01f37575434e3ceca646a6bb60e7aae4fde50900477a584ea04237d6557cc14dec192ce53554b22f196ea3",
-    "vital_filing_ledger_sha512": "c55c73b48243ef289c1d162535145a655565cea97d942b4e56f0dadc86d4ed9ff826c239eb22cbd2f030319478201ecd07a851376756e57b615b4ad457246b79",
-    "chained_at_utc": "2026-12-31T21:52:46Z"
+    "opbnb_ledger_sha512": "c06964b175b33aab87a0fcc76c95efe9acf3dc28f85a118a47da843cbf91daf35b54a6453462ed00e86092ccaf59c7b880b2e5171b4065f3633ea0ff992e98f7",
+    "vital_filing_ledger_sha512": "833ab61b2721488a9b923c5a637d86451c391d6aac03805da5dbb3543e3ec2043a6ac2aa3e708ff696d04d9ccfdd62307d9f4e92b1c07065463e3c8c1503b636",
+    "chained_at_utc": "2026-12-31T21:53:46Z"
   },
-  "cryptographic_seal": "d67f563f80fe84079524e20e01af1bbdefbb8b139e5016e2034eb9e1744a59a109011c20880b1c4a9737ef5d761d347148f8bd68f772ae88c91c3954866ad5fa"
+  "cryptographic_seal": "400f88dbe027ebdc52d28f05abfbf84c7fee86ee720aeaeb91f4b0d96831333803df7e91c4bfbdac6ab18c7aa773312cf0429eb4ec92c959fdc51439d4394b26"
 }
