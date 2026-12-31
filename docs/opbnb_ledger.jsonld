@@ -47299,5 +47299,13 @@
     "verificationMethod": "urn:did:civicadvocate:os:core#keys-1",
     "proofPurpose": "assertionMethod",
     "proofValue": "zdc0c274526bcdfc8378483ad994d96c1be6033feb581f8ee9368c4baeac3c91ed4740677b92bc73889106ee5c4cd99d39c8ba45cad00683b30545ef46898c605"
+  },
+  "civic:androidSuiteAnchor": {
+    "ledger": "docs/android_suite_ledger.jsonld",
+    "ledgerSha512": "131d76dea15614f0484516db05e93811506197365e900b56b3ab394675bcca20d255bb7a9ccd4c6d783bff12f26ef3babad5f972242dd9ffec24d04f5a90ee18",
+    "superMerkleRootSha512Raw": "ac7be67012530440f6093d0197ce39851f76abb148063a54acdda22a77d3a00e08d1b2d997cb9127244e5523ad79378237010aa7797c5e1340529bbb2d00c369",
+    "packageCount": 6,
+    "totalSuiteBytes": 1231298692,
+    "chainedAtUtc": "2026-12-31T21:52:46Z"
   }
 }

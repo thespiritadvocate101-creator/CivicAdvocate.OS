@@ -1,5 +1,5 @@
 {
-  "masterStateRoot": "b2c029e0000a9c21bc7b04142023b43ba1a7272776a13179215ecdf92dba8f6936c8d5c30b8c13aba42f27a50557c734740666591cb3aec6b53881f886a81652",
+  "masterStateRoot": "6ae5f181e79ece27076e6905ffd1e4d89410801289e6d0cf81338ad806bf758d8e0db21cee8abc27a13c47d21c9c7d73e0d215b1895cc8399af3d44898c8a80b",
   "generatedAt": "2026-12-30T06:00:12Z",
   "totalRecordsExported": 3,
   "records": [
@@ -24,5 +24,21 @@
       "statusCode": 200,
       "payloadHash": "74c3f220042cda37a1951d9c35fbcdc7611cfb2c2d006934847e3edcc0cbbd3a701eb63d9a10c4595d71b2fb524066f5ace608870ccebe7d3643c617a6a11f8d"
     }
-  ]
+  ],
+  "chainedAtUtc": "2026-12-31T21:52:46Z",
+  "ledgerChain": {
+    "android_suite_ledger": {
+      "sha512": "131d76dea15614f0484516db05e93811506197365e900b56b3ab394675bcca20d255bb7a9ccd4c6d783bff12f26ef3babad5f972242dd9ffec24d04f5a90ee18",
+      "superMerkleRootSha512Raw": "ac7be67012530440f6093d0197ce39851f76abb148063a54acdda22a77d3a00e08d1b2d997cb9127244e5523ad79378237010aa7797c5e1340529bbb2d00c369"
+    },
+    "opbnb_ledger": {
+      "sha512": "39d1273da5c9313283003b7ed382f422bf614d78ea01f37575434e3ceca646a6bb60e7aae4fde50900477a584ea04237d6557cc14dec192ce53554b22f196ea3"
+    },
+    "vital_filing_ledger": {
+      "sha512": "c55c73b48243ef289c1d162535145a655565cea97d942b4e56f0dadc86d4ed9ff826c239eb22cbd2f030319478201ecd07a851376756e57b615b4ad457246b79"
+    },
+    "legacy_ledger_export": {
+      "sha512": "2890e3fff5f63f56d53b94559c04d4d380feef2df2512bbcb364bb354e47a47f4f2ac1e3e8c841751268fadbeee787c040beea0fa6c7b8818f10acfe2a9bca18"
+    }
+  }
 }

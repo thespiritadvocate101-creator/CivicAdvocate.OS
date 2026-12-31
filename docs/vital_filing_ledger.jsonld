@@ -71,5 +71,13 @@
         "blake2b_512": "07eb229ca5328fdcefa7df13e7e253ed70bb6e19851cd41e661ccc6a3de4da136d8f39db418622c0b9974b635ef4e4ee5bae604eea7da603555597f7a60f3488"
       }
     }
+  },
+  "civic:androidSuiteAnchor": {
+    "ledger": "docs/android_suite_ledger.jsonld",
+    "ledgerSha512": "131d76dea15614f0484516db05e93811506197365e900b56b3ab394675bcca20d255bb7a9ccd4c6d783bff12f26ef3babad5f972242dd9ffec24d04f5a90ee18",
+    "superMerkleRootSha512Raw": "ac7be67012530440f6093d0197ce39851f76abb148063a54acdda22a77d3a00e08d1b2d997cb9127244e5523ad79378237010aa7797c5e1340529bbb2d00c369",
+    "packageCount": 6,
+    "totalSuiteBytes": 1231298692,
+    "chainedAtUtc": "2026-12-31T21:52:46Z"
   }
 }
