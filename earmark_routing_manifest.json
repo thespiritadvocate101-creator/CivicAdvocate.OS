@@ -2,7 +2,6 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "8baca38fd5b231aaeffd2bb2418d28fe210eabdf6f47d6f2d59ffc6eae5229a585927febb56326147d8fef1f98a2df09cd84a86affd15f24196d6e2a420a782a",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -67,6 +66,7 @@
         "merkleRootSha512Raw": "111a7c4ea1519876dc791e4c7aefe5a2d2b8502bd67615dd34d8af23f6daf9cbb8d3a2312b708b1b3ee7e1f8f7590b5f13fb70a956c9579008f1c56fa78ec608"
       }
     ],
-    "bound_at_utc": "2026-12-31T21:26:21Z"
-  }
+    "bound_at_utc": "2026-12-31T21:30:08Z"
+  },
+  "cryptographic_seal": "85ac840fd28f84a99ecc8284d1009bec871c5b206019b8d7960807ea8ce8b374f90780a98bc01fc4ed167a51b9d35b17bcfd4d468802897c04f6b90e9974cc5a"
 }

@@ -12,6 +12,7 @@ def main():
 
     manifest_path = Path("earmark_routing_manifest.json")
     manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
+    manifest.pop("cryptographic_seal", None)
 
     manifest["android_suite_ledger_binding"] = {
         "ledger_path": "docs/android_suite_ledger.jsonld",
@@ -30,15 +31,19 @@ def main():
         "bound_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
 
+    canonical_payload = json.dumps(manifest, sort_keys=True, separators=(",", ":"))
+    computed_seal = hashlib.sha512(canonical_payload.encode("utf-8")).hexdigest()
+    manifest["cryptographic_seal"] = computed_seal
+
     payload = json.dumps(manifest, indent=2) + "\n"
     manifest_path.write_text(payload, encoding="utf-8")
-    manifest_sha512 = hashlib.sha512(payload.encode("utf-8")).hexdigest()
+    manifest_file_sha512 = hashlib.sha512(payload.encode("utf-8")).hexdigest()
 
     sidecar = Path("earmark_routing_manifest.json.sha512")
     if sidecar.exists():
-        sidecar.write_text(f"{manifest_sha512}  earmark_routing_manifest.json\n", encoding="utf-8")
+        sidecar.write_text(f"{manifest_file_sha512}  earmark_routing_manifest.json\n", encoding="utf-8")
 
-    print(f"BOUND: earmark_routing_manifest.json ({manifest_sha512[:16]}...)")
+    print(f"RESEALED: earmark_routing_manifest.json | cryptographic_seal={computed_seal[:16]}...")
     print(f"SUITE SHA-512: {suite_sha512}")
 
 if __name__ == "__main__":
