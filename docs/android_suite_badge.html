@@ -3,186 +3,142 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CivicAdvocate.OS — Android Suite SHA-512 Badge</title>
+  <title>CivicAdvocate.OS | Android Suite Super-Merkle Verifier</title>
   <style>
     :root {
-      --bg: #0b0e14;
-      --panel: #131822;
-      --border: #263042;
+      --bg: #0b0f14;
+      --panel: #121821;
+      --border: #263244;
       --text: #e6edf3;
       --muted: #8b949e;
-      --pass: #2ea043;
-      --pass-bg: rgba(46, 160, 67, 0.14);
-      --fail: #f85149;
-      --fail-bg: rgba(248, 81, 73, 0.14);
-      --warn: #d29922;
-      --warn-bg: rgba(210, 153, 34, 0.14);
+      --ok: #2ea043;
+      --err: #f85149;
+      --accent: #58a6ff;
     }
+    * { box-sizing: border-box; }
     body {
+      margin: 0;
+      padding: 1.5rem;
       background: var(--bg);
       color: var(--text);
-      font-family: 'Liberation Mono', monospace;
-      margin: 0;
-      padding: 16px;
-      font-size: 13px;
+      font-family: "Liberation Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.875rem;
+      line-height: 1.5;
     }
-    .suite-badge {
+    .container { max-width: 920px; margin: 0 auto; }
+    .card {
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 6px;
-      padding: 14px 16px;
-      max-width: 760px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
     }
-    .badge-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 10px;
-      margin-bottom: 10px;
-    }
-    .badge-title {
-      font-weight: bold;
-      font-size: 14px;
-      letter-spacing: 0.03em;
-    }
-    .status-pill {
-      padding: 4px 10px;
+    h1 { font-size: 1.1rem; margin: 0 0 0.5rem 0; color: var(--accent); }
+    .status {
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
       border-radius: 4px;
       font-weight: bold;
-      font-size: 12px;
-      border: 1px solid currentColor;
+      margin-bottom: 0.75rem;
     }
-    .status-pending { color: var(--warn); background: var(--warn-bg); }
-    .status-pass    { color: var(--pass); background: var(--pass-bg); }
-    .status-fail    { color: var(--fail); background: var(--fail-bg); }
-    .meta-grid {
-      display: grid;
-      grid-template-columns: 190px 1fr;
-      gap: 6px 12px;
-      word-break: break-all;
-    }
-    .meta-label { color: var(--muted); }
-    .meta-value { color: var(--text); }
-    .pkg-list {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px dashed var(--border);
-      font-size: 12px;
-      color: var(--muted);
-    }
-    .pkg-item { margin-top: 4px; }
+    .status.ok { background: rgba(46, 160, 67, 0.15); color: var(--ok); border: 1px solid var(--ok); }
+    .status.err { background: rgba(248, 81, 73, 0.15); color: var(--err); border: 1px solid var(--err); }
+    .hash { word-break: break-all; color: #c9d1d9; font-size: 0.8rem; }
+    .label { color: var(--muted); font-size: 0.75rem; text-transform: uppercase; margin-top: 0.75rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; }
+    th, td { text-align: left; padding: 0.6rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-size: 0.75rem; }
+    a { color: var(--accent); text-decoration: none; }
   </style>
 </head>
 <body>
-  <div class="suite-badge" id="android-suite-badge" aria-live="polite">
-    <div class="badge-header">
-      <span class="badge-title">ANDROID SUITE INTEGRITY // SHA-512</span>
-      <span class="status-pill status-pending" id="badge-status">VERIFYING...</span>
+  <div class="container">
+    <div class="card">
+      <h1>CivicAdvocate.OS // Android Suite Super-Merkle Verifier</h1>
+      <div id="badge" class="status">VERIFYING VIA WEB CRYPTO SHA-512...</div>
+      <div class="label">Ledger File SHA-512 (Computed vs Sidecar)</div>
+      <div id="file-hash" class="hash">-</div>
+      <div class="label">Reconstructed Super-Merkle Root (SHA-512 Raw)</div>
+      <div id="merkle-hash" class="hash">-</div>
+      <div class="label">Artifacts</div>
+      <div>
+        <a href="./android_suite_ledger.jsonld">android_suite_ledger.jsonld</a> |
+        <a href="./android_suite_ledger.jsonld.sha512">android_suite_ledger.jsonld.sha512</a> |
+        <a href="./index.html">Main Verification Dashboard</a>
+      </div>
     </div>
-    <div class="meta-grid">
-      <div class="meta-label">LEDGER TARGET:</div>
-      <div class="meta-value" id="meta-target">android_suite_ledger.jsonld</div>
-      <div class="meta-label">FILE SHA-512:</div>
-      <div class="meta-value" id="meta-file-hash">Computing Web Crypto digest...</div>
-      <div class="meta-label">SUPER-MERKLE ROOT:</div>
-      <div class="meta-value" id="meta-merkle-root">Reconstructing binary tree...</div>
-      <div class="meta-label">VERIFIED AT (UTC):</div>
-      <div class="meta-value" id="meta-timestamp">—</div>
+    <div class="card">
+      <h1>Bound Package Leaves</h1>
+      <table>
+        <thead>
+          <tr><th>Package / Version</th><th>Bytes</th><th>Leaf Merkle Root (SHA-512)</th></tr>
+        </thead>
+        <tbody id="pkg-rows"></tbody>
+      </table>
     </div>
-    <div class="pkg-list" id="pkg-breakdown"></div>
   </div>
   <script>
-    (async function verifyAndroidSuiteLedger() {
-      const LEDGER_URL = './android_suite_ledger.jsonld';
-      const SIDECAR_URL = './android_suite_ledger.jsonld.sha512';
-      const statusEl = document.getElementById('badge-status');
-      const fileHashEl = document.getElementById('meta-file-hash');
-      const merkleEl = document.getElementById('meta-merkle-root');
-      const timeEl = document.getElementById('meta-timestamp');
-      const pkgEl = document.getElementById('pkg-breakdown');
+    const hexToBytes = (hex) => {
+      const bytes = new Uint8Array(hex.length / 2);
+      for (let i = 0; i < bytes.length; i++) bytes[i] = parseInt(hex.substr(i * 2, 2), 16);
+      return bytes;
+    };
+    const bytesToHex = (buf) => Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
 
-      const bufToHex = (buf) =>
-        Array.from(new Uint8Array(buf))
-          .map((b) => b.toString(16).padStart(2, '0'))
-          .join('');
-
-      const hexToBytes = (hex) => {
-        const bytes = new Uint8Array(hex.length / 2);
-        for (let i = 0; i < hex.length; i += 2) {
-          bytes[i / 2] = parseInt(hex.substring(i, i + 2), 16);
+    async function computeMerkleRaw(hexLeaves) {
+      let layer = hexLeaves.map(hexToBytes);
+      while (layer.length > 1) {
+        if (layer.length % 2 === 1) layer.push(layer[layer.length - 1]);
+        const next = [];
+        for (let i = 0; i < layer.length; i += 2) {
+          const combined = new Uint8Array(layer[i].length + layer[i + 1].length);
+          combined.set(layer[i], 0);
+          combined.set(layer[i + 1], layer[i].length);
+          next.push(new Uint8Array(await crypto.subtle.digest("SHA-512", combined)));
         }
-        return bytes;
-      };
+        layer = next;
+      }
+      return bytesToHex(layer[0]);
+    }
 
-      const sha512Bytes = async (uint8Array) => {
-        const digest = await crypto.subtle.digest('SHA-512', uint8Array);
-        return bufToHex(digest);
-      };
-
+    (async () => {
+      const badge = document.getElementById("badge");
       try {
-        const cacheBuster = `?t=${Date.now()}`;
-        const [ledgerRes, sidecarRes] = await Promise.all([
-          fetch(LEDGER_URL + cacheBuster, { cache: 'no-store' }),
-          fetch(SIDECAR_URL + cacheBuster, { cache: 'no-store' })
+        const ts = Date.now();
+        const [jsonRes, shaRes] = await Promise.all([
+          fetch(`./android_suite_ledger.jsonld?t=${ts}`),
+          fetch(`./android_suite_ledger.jsonld.sha512?t=${ts}`)
         ]);
+        const rawBuf = await jsonRes.arrayBuffer();
+        const sidecarText = await shaRes.text();
+        const expectedSha = sidecarText.trim().split(/\s+/)[0];
+        const actualSha = bytesToHex(await crypto.subtle.digest("SHA-512", rawBuf));
 
-        if (!ledgerRes.ok || !sidecarRes.ok) {
-          throw new Error(`HTTP ${ledgerRes.status} / ${sidecarRes.status}`);
-        }
+        const doc = JSON.parse(new TextDecoder().decode(rawBuf));
+        const pkgs = doc["civic:packages"] || [];
+        const rebuiltRoot = await computeMerkleRaw(pkgs.map(p => p.merkleRootSha512Raw));
+        const expectedRoot = doc["civic:superMerkleRootSha512Raw"];
 
-        const rawBytes = new Uint8Array(await ledgerRes.arrayBuffer());
-        const computedFileHash = await sha512Bytes(rawBytes);
+        document.getElementById("file-hash").textContent = `${actualSha} (${actualSha === expectedSha ? "SIDECAR MATCH" : "MISMATCH"})`;
+        document.getElementById("merkle-hash").textContent = `${rebuiltRoot} (${rebuiltRoot === expectedRoot ? "MERKLE MATCH" : "MISMATCH"})`;
 
-        const sidecarText = await sidecarRes.text();
-        const expectedFileHash = sidecarText.trim().split(/\s+/)[0].toLowerCase();
+        const tbody = document.getElementById("pkg-rows");
+        pkgs.forEach(p => {
+          const tr = document.createElement("tr");
+          tr.innerHTML = `<td><strong>${p.identifier}</strong><br><span style="color:var(--muted)">${p.softwareVersion}</span></td><td>${(p.totalBytes || 0).toLocaleString()}</td><td class="hash">${p.merkleRootSha512Raw}</td>`;
+          tbody.appendChild(tr);
+        });
 
-        const ledgerJson = JSON.parse(new TextDecoder('utf-8').decode(rawBytes));
-        const anchor = ledgerJson.cryptographicAnchor || {};
-        const packages = Array.isArray(anchor.packages) ? anchor.packages : [];
-
-        const leafBuffers = packages.map((pkg) => hexToBytes(pkg.merkleRoot.trim()));
-        const totalLength = leafBuffers.reduce((sum, arr) => sum + arr.length, 0);
-        const combinedLeaves = new Uint8Array(totalLength);
-
-        let offset = 0;
-        for (const buf of leafBuffers) {
-          combinedLeaves.set(buf, offset);
-          offset += buf.length;
-        }
-
-        const recomputedSuperRoot = await sha512Bytes(combinedLeaves);
-        const declaredSuperRoot = (anchor.superMerkleRoot || '').toLowerCase();
-
-        const sidecarMatch = computedFileHash === expectedFileHash;
-        const merkleMatch = recomputedSuperRoot === declaredSuperRoot && packages.length > 0;
-
-        fileHashEl.textContent = `${computedFileHash} (${sidecarMatch ? 'SIDECAR MATCH' : 'SIDECAR MISMATCH'})`;
-        merkleEl.textContent = `${recomputedSuperRoot} (${merkleMatch ? 'TREE VERIFIED' : 'ROOT MISMATCH'})`;
-        timeEl.textContent = new Date().toISOString();
-
-        pkgEl.innerHTML = packages
-          .map(
-            (p) =>
-              `<div class="pkg-item">[LEAF] ${p.identifier} (${p.softwareVersion}) → ${p.merkleRoot.slice(0, 24)}…</div>`
-          )
-          .join('');
-
-        if (sidecarMatch && merkleMatch) {
-          statusEl.textContent = 'VERIFIED // 100% PARITY';
-          statusEl.className = 'status-pill status-pass';
+        if (actualSha === expectedSha && rebuiltRoot === expectedRoot) {
+          badge.textContent = `VERIFIED // 100% SHA-512 & SUPER-MERKLE PARITY (${pkgs.length} PACKAGES)`;
+          badge.className = "status ok";
         } else {
-          statusEl.textContent = 'HASH MISMATCH';
-          statusEl.className = 'status-pill status-fail';
+          badge.textContent = "FAILED // CRYPTOGRAPHIC PARITY MISMATCH";
+          badge.className = "status err";
         }
       } catch (err) {
-        statusEl.textContent = 'VERIFICATION ERROR';
-        statusEl.className = 'status-pill status-fail';
-        fileHashEl.textContent = err.message;
-        merkleEl.textContent = 'Aborted';
-        timeEl.textContent = new Date().toISOString();
+        badge.textContent = `ERROR // ${err.message}`;
+        badge.className = "status err";
       }
     })();
   </script>

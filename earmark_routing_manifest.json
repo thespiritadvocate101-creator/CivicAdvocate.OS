@@ -2,7 +2,7 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "f491786ae92f8639710f62fbf63a10e4ed7dceaa9bb020b774a07da9adbd173023d883f5c06788753d05997135e27679c5d16ffdffb940b6a97ef70fea4037c6",
+  "cryptographic_seal": "8baca38fd5b231aaeffd2bb2418d28fe210eabdf6f47d6f2d59ffc6eae5229a585927febb56326147d8fef1f98a2df09cd84a86affd15f24196d6e2a420a782a",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -10,13 +10,13 @@
   },
   "earmark_amount": 0.0,
   "opbnb_ledger_binding": {
-    "block_range": "193809094 -> 222429882",
-    "credential_id": "urn:uuid:civicadvocate-audit-opbnb-20261231134003",
-    "issuance_date": "2026-12-31T13:40:03Z",
+    "block_range": "193809094 -> 222491079",
+    "credential_id": "urn:uuid:civicadvocate-audit-opbnb-20261231175503",
+    "issuance_date": "2026-12-31T17:55:03Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/opbnb_ledger.jsonld",
-    "sha512": "f31c86b765ff6288aff5e632fc58121f06de6aae723d0c58c4a57414f909620f43f651996b42822461bfb7da60b9e3469312d516a7024f89f6b08b0cfb9dee70",
-    "transfer_count": 4043
+    "sha512": "7e1fb0e8feb1218ddf2161ffe7eaeb111b25f4efdf29d0ced4126802e75e90a74553626c1abe8d8f5909eb50eab79159c4af28f5fd671121cebe7915e5a791ce",
+    "transfer_count": 4298
   },
   "vital_filing_ledger_binding": {
     "credential_id": "urn:uuid:civicadvocate-vital-filing-p195406969",
@@ -38,5 +38,25 @@
       "operatorSignature",
       "sovereignPatent"
     ]
+  },
+  "android_suite_ledger_binding": {
+    "ledger_path": "docs/android_suite_ledger.jsonld",
+    "ledger_sha512": "7a3ee9201b1ab2d454d65990bae2f311e5d9afe26527dbf4d27c8757a81f30134c2a59f5863cf7736691268d0a16c4725ace92a9e2f64d81092c23b2c8fd59d1",
+    "super_merkle_root_sha512_raw": "c0462cc4da536843417d1760c368111a965d78319d6b5c2d0284f710572d222bd7091049d2e7bbc6360c1effa7ab606af1c28462d486035b139c2c9bfee54c91",
+    "package_count": 2,
+    "total_suite_bytes": 383522277,
+    "packages": [
+      {
+        "identifier": "com.google.android.apps.bard",
+        "softwareVersion": "1.0.411.1041356000.0-release",
+        "merkleRootSha512Raw": "f5844414420af1794b8c66b4940e7f32c5d4456145d128f067a0b1792a340deb7daed15510da0c12e8f1ce94b084889d137df49e79e70c501778d2fad67db15f"
+      },
+      {
+        "identifier": "com.google.android.googlequicksearchbox",
+        "softwareVersion": "17.88.13.ve.arm64",
+        "merkleRootSha512Raw": "c8e7e27b42442db385d7a5cc8f9f73c3b11b1b114e95785d90906daa2fc3fe55377334f6d00994f0443b8605f5835d21b33a47d31486d6eac68eb77a2c421f13"
+      }
+    ],
+    "bound_at_utc": "2026-12-31T21:23:11Z"
   }
 }
