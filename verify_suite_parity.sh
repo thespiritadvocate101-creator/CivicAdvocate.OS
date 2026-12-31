@@ -14,21 +14,25 @@ if [[ "$LOCAL_HASH" != "$SIDECAR_HASH" ]]; then
 fi
 
 echo "LOCAL PARITY OK: $LOCAL_HASH"
-echo "Polling GitHub Pages for live deployment..."
+echo "Polling ${BASE_URL}/android_suite_ledger.jsonld ..."
 
 for i in $(seq 1 24); do
-  HTTP_CODE=$(curl -s -o /tmp/live_suite.jsonld -w "%{http_code}" "${BASE_URL}/android_suite_ledger.jsonld?t=$(date +%s)")
+  HTTP_CODE=$(curl -sL -o /tmp/live_suite.jsonld -w "%{http_code}" "${BASE_URL}/android_suite_ledger.jsonld?t=$(date +%s)")
   if [[ "$HTTP_CODE" == "200" ]]; then
     REMOTE_HASH=$(sha512sum /tmp/live_suite.jsonld | awk '{print $1}')
     if [[ "$REMOTE_HASH" == "$LOCAL_HASH" ]]; then
-      REMOTE_SIDECAR=$(curl -s "${BASE_URL}/android_suite_ledger.jsonld.sha512?t=$(date +%s)" | awk '{print $1}')
+      REMOTE_SIDECAR=$(curl -sL "${BASE_URL}/android_suite_ledger.jsonld.sha512?t=$(date +%s)" | awk '{print $1}')
       echo "HTTP 200 | LIVE PARITY MATCH (Attempt $i)"
       echo "  Local JSON:     $LOCAL_HASH"
       echo "  Live JSON:      $REMOTE_HASH"
       echo "  Live Sidecar:   $REMOTE_SIDECAR"
       rm -f /tmp/live_suite.jsonld
       exit 0
+    else
+      echo "Attempt $i: HTTP 200 (CDN updating: remote=${REMOTE_HASH:0:16}...)"
     fi
+  else
+    echo "Attempt $i: HTTP $HTTP_CODE"
   fi
   sleep 5
 done
