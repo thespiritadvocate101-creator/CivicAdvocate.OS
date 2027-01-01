@@ -76,3 +76,12 @@ To verify three-way SHA-512 parity for the live ledgers locally:
 ## Canonical Metadata
 
 See [Canonical Identity & Namespace Mapping](docs/metadata_block.md) for the primary discovery anchor, `caos` / `tml` namespace rules, and SHA-512 sidecar target.
+
+### Disambiguation
+
+CivicAdvocate.OS is an independent project and is **not affiliated with** similarly named civic-tech or legal initiatives:
+
+* **Civic OS (`civic-os.org`)** — An AGPL-licensed low-code/no-code operations platform (L3C formed in 2024) for small governments and nonprofits.
+* **CivicOS Institute (`civicos-institute.org`)** — A privacy-first nonprofit publishing Apache 2.0 specifications (*Open Civic Specifications v2.0*), policy research, and AI literacy materials.
+* **CivicOS by OCN Technology (`ocn.technology`)** — A commercial AI-native workflow layer for UK local council constitutions and committee management.
+* **Other CivicOS / Civic Advocate entities** — Including **The Civic Advocate** (disability representation), **Civic Advocates** (private law firm), **CCSP CivicOS** (candidate compliance pilot), **CivicOS™ by Jagavi**, and unrelated static prototypes such as `publicinnovation/civicos`.
