@@ -47,7 +47,7 @@
     "total_suite_bytes": 1401618041
   },
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "a117398ce452fa58427172ce049c4deed1aac1d01388dc5598ce3708f81752fb9fe4d91b33d43a5335b77f9a6923ab9b665fc008b18eaf5190ef8e0dba7756c5",
+  "cryptographic_seal": "8b67e483c84ba714deade890ace52609c987d3ae5ca1ee163afccb1220b7cd4ae105e74737ddf8ad70283dfd15106f83cefb5b491f5f911b38ca9eb4a214b38c",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -64,13 +64,13 @@
     "vital_filing_ledger_sha512": "833ab61b2721488a9b923c5a637d86451c391d6aac03805da5dbb3543e3ec2043a6ac2aa3e708ff696d04d9ccfdd62307d9f4e92b1c07065463e3c8c1503b636"
   },
   "opbnb_ledger_binding": {
-    "block_range": "193809094 -> 222620684",
-    "credential_id": "urn:uuid:civicadvocate-audit-opbnb-20270101025511",
-    "issuance_date": "2027-01-01T02:55:11Z",
+    "block_range": "193809094 -> 222621891",
+    "credential_id": "urn:uuid:civicadvocate-audit-opbnb-20270101030007",
+    "issuance_date": "2027-01-01T03:00:07Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/opbnb_ledger.jsonld",
-    "sha512": "977e5fd8f177618f85f9a124a33e8b1df1792814bf0e53bd5aec2328083a69343ddba6fb0da2b08044c6a4986c43875cb5a3c1731a4b9853a69f0699f00af134",
-    "transfer_count": 4428
+    "sha512": "a23842e064d950e38df10fa7cb86059fdd2eb35d0a765debd5c26fe83ad12b3f8a9db7ba551d7eaa1bea704530fd7be1ef3397edac984fffc0758ae13dc9db4a",
+    "transfer_count": 4433
   },
   "vital_filing_ledger_binding": {
     "credential_id": "urn:uuid:civicadvocate-vital-filing-p195406969",
