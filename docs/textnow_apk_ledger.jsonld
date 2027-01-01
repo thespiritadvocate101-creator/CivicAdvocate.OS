@@ -1,0 +1,36 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.enflick.android.TextNow:26.51.0.0",
+  "identifier": "com.enflick.android.TextNow",
+  "softwareVersion": "26.51.0.0",
+  "civic:versionCode": 15840,
+  "civic:minSdk": 32,
+  "civic:targetSdk": 36,
+  "civic:sealedAtUtc": "2027-01-01T01:03:26Z",
+  "civic:totalBytes": 170319349,
+  "civic:merkleRootSha512Raw": "16ae59d0b9752bb0eabc7e79c8e4635e62659e7e4ad38cc1601f00c032f4c43a04216112c9feb6657f944cdc0492e37da447cb66d644217523fa62a63a6c8df4",
+  "civic:merkleRootSha512Ascii": "06a52b6e0e52fb8ba964f6d6f8b80f10f12657e3a421437663c0bec3df6132cd86888129414004a9e20857d86c781174b840771866bf568df20a7245f53c778d",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "bytes": 130321789,
+      "sha512": "9471050e618abc95419a2286a5e847f3a3092a29d65b0676b3764595c656c9b199ed887c2831017fd99a1a2f09ff2a6b047891792a294ff15d24c05badbdeae4"
+    },
+    {
+      "name": "split_config.arm64_v8a.apk",
+      "bytes": 39483486,
+      "sha512": "ec78be428b016277236ad3ff4b67edfd63b8976b9f1978119bc36488662fac3612100bf3a610892019036d1fa266a02c3bb991159725c0a15017a4f2a99c83a2"
+    },
+    {
+      "name": "split_config.xhdpi.apk",
+      "bytes": 514074,
+      "sha512": "c0230ca50039859db84391122567e14c17c68b789ff9a29d820ad09680814647e97b9da4a77c71295ed55a09e8ea70d7759e167c5ac1cc2b6b78a0e66fa1507a"
+    }
+  ]
+}
