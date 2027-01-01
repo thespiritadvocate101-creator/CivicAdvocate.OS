@@ -45,6 +45,9 @@ verify_pages_deployment() {
     if [ -x "$REPO_DIR/verify_live_ledger.sh" ]; then
         "$REPO_DIR/verify_live_ledger.sh" || echo "[WARN] Live GitHub Pages parity check reported a mismatch."
     fi
+    if [ -x "$REPO_DIR/verify_suite_parity.sh" ]; then
+        "$REPO_DIR/verify_suite_parity.sh" || echo "[WARN] Live GitHub Pages suite parity check reported a mismatch."
+    fi
 }
 
 LAST_REAPER="$(get_reaper_count)"
