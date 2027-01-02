@@ -8,11 +8,11 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2027-01-02T10:30:18Z",
-  "civic:packageCount": 18,
-  "civic:totalSuiteBytes": 2213335130,
-  "civic:superMerkleRootSha512Raw": "78a54950ad8b9ef268456af5801e41c6d9ce2323325efe96c15e5e05d8d9fc344852ab38859c92f15682c762008e3f195aae4a7ef0507d6ca778fe6f000a69fa",
-  "civic:superMerkleRootSha512Ascii": "54aa242a845ee8a59d2475acbc5c691751448bb9f9a470abb5328589947b9e17c689ef151868d55b53119de0adb81f11d7bcc0b18e66e9fb656c5a8cf8706f30",
+  "civic:sealedAtUtc": "2027-01-02T10:35:57Z",
+  "civic:packageCount": 19,
+  "civic:totalSuiteBytes": 2221216280,
+  "civic:superMerkleRootSha512Raw": "50b49cce19be51c8b26788aad6f8dcb0c77345ec6e4ef8a26c27d8eb52b7ce23b66cd70c9789468eb1aa5dc3ccc47526dc40f1e6f8a2e82b733609b3d9157754",
+  "civic:superMerkleRootSha512Ascii": "dc399c1f0f602f076a278fb721a01870b17bc9cfbe2145753cff63909de57de3858c4734d990be48aaf3bb7ef4d5ab04a4df45459f473b66bcebbc3c650ebc3c",
   "civic:packages": [
     {
       "identifier": "com.google.android.apps.bard",
@@ -167,6 +167,17 @@
       "componentCount": 1,
       "merkleRootSha512Raw": "c0e953b33ea938e0e574a4de9ac1f8fca51c83fd517ee1b962606f4c45c54329019b5d61c3ed7807dcf3d27dee21c79a4ca2300b4a04e4699f5297031c70fd53",
       "merkleRootSha512Ascii": "c0e953b33ea938e0e574a4de9ac1f8fca51c83fd517ee1b962606f4c45c54329019b5d61c3ed7807dcf3d27dee21c79a4ca2300b4a04e4699f5297031c70fd53"
+    },
+    {
+      "identifier": "com.termux.tasker",
+      "softwareVersion": "0.9.0",
+      "versionCode": 1002,
+      "ledgerFile": "termux_tasker_apk_ledger.jsonld",
+      "ledgerSha512": "594c57ecb4c82f3daf68cca06fd8ff9b9dccaf06035f802f1a84e53d2f9df2217e44f4e27448617409e28d4898cdf530b1f88c578006c1f8f5c5f01ed3bb17d9",
+      "totalBytes": 7881150,
+      "componentCount": 1,
+      "merkleRootSha512Raw": "89dbf6d8f4639fb96976161acb1f944cb72dbfaa4d865ede57ba20bddcc031497ad262daab7973ed5781c06b5925ef3c0fc351b8b5195d0a3b460a0de13d804b",
+      "merkleRootSha512Ascii": "89dbf6d8f4639fb96976161acb1f944cb72dbfaa4d865ede57ba20bddcc031497ad262daab7973ed5781c06b5925ef3c0fc351b8b5195d0a3b460a0de13d804b"
     },
     {
       "identifier": "com.enflick.android.TextNow",

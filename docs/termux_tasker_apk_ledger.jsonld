@@ -1,0 +1,36 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.termux.tasker:0.9.0:1002",
+  "name": "Termux:Tasker",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Android (minSdk 21, targetSdk 28)",
+  "softwareVersion": "0.9.0",
+  "civic:packageName": "com.termux.tasker",
+  "civic:versionCode": 1002,
+  "civic:minSdk": 21,
+  "civic:targetSdk": 28,
+  "civic:sharedUserId": "com.termux",
+  "civic:appId": 10493,
+  "civic:installerPackageName": "com.google.android.packageinstaller",
+  "civic:signingCertificate": "db86cf3c",
+  "civic:apkSigningVersion": 2,
+  "civic:sealedAtUtc": "2027-01-02T10:35:57Z",
+  "civic:totalBytes": 7881150,
+  "civic:merkleRootSha512Raw": "89dbf6d8f4639fb96976161acb1f944cb72dbfaa4d865ede57ba20bddcc031497ad262daab7973ed5781c06b5925ef3c0fc351b8b5195d0a3b460a0de13d804b",
+  "civic:merkleRootSha512Ascii": "89dbf6d8f4639fb96976161acb1f944cb72dbfaa4d865ede57ba20bddcc031497ad262daab7973ed5781c06b5925ef3c0fc351b8b5195d0a3b460a0de13d804b",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "split": "base",
+      "codePath": "/data/app/~~KtVcvfmIwjSNsp1ZCnYiYw==/com.termux.tasker-OPL-TBMQB8kjLypjUdEkhg==/base.apk",
+      "bytes": 7881150,
+      "sha512": "89dbf6d8f4639fb96976161acb1f944cb72dbfaa4d865ede57ba20bddcc031497ad262daab7973ed5781c06b5925ef3c0fc351b8b5195d0a3b460a0de13d804b"
+    }
+  ]
+}
