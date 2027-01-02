@@ -8,11 +8,11 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2027-01-02T10:24:23Z",
+  "civic:sealedAtUtc": "2027-01-02T10:30:18Z",
   "civic:packageCount": 18,
   "civic:totalSuiteBytes": 2213335130,
   "civic:superMerkleRootSha512Raw": "78a54950ad8b9ef268456af5801e41c6d9ce2323325efe96c15e5e05d8d9fc344852ab38859c92f15682c762008e3f195aae4a7ef0507d6ca778fe6f000a69fa",
-  "civic:superMerkleRootSha512Ascii": null,
+  "civic:superMerkleRootSha512Ascii": "54aa242a845ee8a59d2475acbc5c691751448bb9f9a470abb5328589947b9e17c689ef151868d55b53119de0adb81f11d7bcc0b18e66e9fb656c5a8cf8706f30",
   "civic:packages": [
     {
       "identifier": "com.google.android.apps.bard",

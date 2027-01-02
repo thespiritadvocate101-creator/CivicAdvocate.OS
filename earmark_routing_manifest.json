@@ -2,10 +2,10 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "android_suite_ledger_binding": {
-    "bound_at_utc": "2027-01-02T08:28:35Z",
+    "bound_at_utc": "2027-01-02T10:30:18Z",
     "ledger_path": "docs/android_suite_ledger.jsonld",
-    "ledger_sha512": "15a0d17ba7d8bca417dd6826910ebe75866f5dbd84f58b2ba9dce3dac4a2d2186cc4640676e7157db4549c4a052babedc8a3f136768391fd045a0cb6fc20783f",
-    "package_count": 17,
+    "ledger_sha512": "e716f9ed01ac76c98a684744574f1c6ed5d9b64a3e1d28a3e2c7eb063652b0fed1a42645e2be19b2a8cef953c66183671109818229e85be090089e12dbb86fba",
+    "package_count": 18,
     "packages": [
       {
         "identifier": "com.google.android.apps.bard",
@@ -46,6 +46,11 @@
         "identifier": "com.google.android.apps.messaging",
         "merkleRootSha512Raw": "a2f234878e2b212d8a8f660b40a768c4cd01890fbb012d6a076a2fe4b1a3aa32a4206e0d64ae7badf6af4703de508381675e65af24e14104217a05c13040dce4",
         "softwareVersion": "messages.android_20261203_04_RC03.phone_dynamic"
+      },
+      {
+        "identifier": "com.motorola.moto",
+        "merkleRootSha512Raw": "2930b75f844c3affd16ff92a8324bd0505a2a11a03491881d9ec921a80f96847aca501f0de15caf19baf6d23f1f47d0c8392c4b85fcdf28f7b850e611e963383",
+        "softwareVersion": "9.0.710.10"
       },
       {
         "identifier": "com.motorola.systemserver",
@@ -93,11 +98,11 @@
         "softwareVersion": "21.51.370"
       }
     ],
-    "super_merkle_root_sha512_raw": "3628b4eaf9429a500bb7cfbe9ecaff980c34b2919db88cf391f8b8081a8bf65453c320acb9d71737f94f3063664afdaeac49ad5763a457be4f9578f1b663ec65",
-    "total_suite_bytes": 2130160432
+    "super_merkle_root_sha512_raw": "78a54950ad8b9ef268456af5801e41c6d9ce2323325efe96c15e5e05d8d9fc344852ab38859c92f15682c762008e3f195aae4a7ef0507d6ca778fe6f000a69fa",
+    "total_suite_bytes": 2213335130
   },
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "5b38a9bed27b903a1063bde2cd2d188e657ee739733a28740f6ac0a6e8a12c33c9cc5a7a1fcb840e1dd114a8b7e78d31c706f9f52e5497275a6ee1b77fc12db7",
+  "cryptographic_seal": "22e4af347e7dce4decf142bdf740ade49fb71f7e3a9ef5b4b349ac1e82fcceb26b544d8dca635221e1d1daba27edfe0b3587535ce0d90dc476aaf43f9adf268d",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -127,7 +132,7 @@
     "issuance_date": "2026-12-24T18:25:59Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/vital_filing_ledger.jsonld",
-    "sha512": "22777bcbaacca851d7ffbd564800af89b6c533574119d79867d44cdbbd995a6e6c18c0394bc18ee88da7d70a6e0a7e7bcfd80aa9260307c58a30389b9257f2e9",
+    "sha512": "1b24f1226ea0383ea65e9dcaaf895e842fffddc1263c08a3fb2dc67dbeedd3eb93e73b1a38c1f07887485a7726d7e629ff690942458302ae2818e1f7547aedc2",
     "subject_keys": [
       "birthDate",
       "birthPlace",

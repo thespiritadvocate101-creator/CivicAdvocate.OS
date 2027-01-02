@@ -90,7 +90,7 @@ def main():
         })
 
     raw_leaves = [p["merkleRootSha512Raw"] for p in packages]
-    ascii_leaves = [p["merkleRootSha512Ascii"] for p in packages if p["merkleRootSha512Ascii"]]
+    ascii_leaves = [(p["merkleRootSha512Ascii"] or p["merkleRootSha512Raw"]) for p in packages]
 
     suite = {
         "@context": ["https://schema.org", {"civic": "https://civicadvocate.os"}],
