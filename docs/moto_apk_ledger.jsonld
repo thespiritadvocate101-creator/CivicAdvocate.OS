@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.motorola.moto:9.0.710.10:340971010",
+  "name": "Moto",
+  "applicationCategory": "SystemApplication",
+  "operatingSystem": "Android 15 (SDK 35)",
+  "softwareVersion": "9.0.710.10",
+  "civic:packageName": "com.motorola.moto",
+  "civic:versionCode": 340971010,
+  "civic:minSdk": 34,
+  "civic:targetSdk": 35,
+  "civic:appId": 10253,
+  "civic:signingCertificate": "909cb538",
+  "civic:pastSigningCertificates": [
+    "fc5bde53"
+  ],
+  "civic:apkSigningVersion": 3,
+  "civic:sealedAtUtc": "2027-01-02T10:24:23Z",
+  "civic:totalBytes": 83174698,
+  "civic:merkleRootSha512Raw": "2930b75f844c3affd16ff92a8324bd0505a2a11a03491881d9ec921a80f96847aca501f0de15caf19baf6d23f1f47d0c8392c4b85fcdf28f7b850e611e963383",
+  "civic:merkleRootSha512Ascii": "2930b75f844c3affd16ff92a8324bd0505a2a11a03491881d9ec921a80f96847aca501f0de15caf19baf6d23f1f47d0c8392c4b85fcdf28f7b850e611e963383",
+  "civic:components": [
+    {
+      "name": "MotoAppUIRefresh.apk",
+      "split": "base",
+      "codePath": "/product/priv-app/MotoAppUIRefresh/MotoAppUIRefresh.apk",
+      "bytes": 83174698,
+      "sha512": "2930b75f844c3affd16ff92a8324bd0505a2a11a03491881d9ec921a80f96847aca501f0de15caf19baf6d23f1f47d0c8392c4b85fcdf28f7b850e611e963383"
+    }
+  ]
+}

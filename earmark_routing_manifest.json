@@ -97,7 +97,7 @@
     "total_suite_bytes": 2130160432
   },
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "2dd48fa045dc8e768ca3e5d83ac5f1a4eb5dd57fbef714a52e18c4111c194a1a090451c6d0412a61887aa7c3a8aa051007d6e0d4cbc55909edda1af593685fc7",
+  "cryptographic_seal": "5b38a9bed27b903a1063bde2cd2d188e657ee739733a28740f6ac0a6e8a12c33c9cc5a7a1fcb840e1dd114a8b7e78d31c706f9f52e5497275a6ee1b77fc12db7",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -127,7 +127,7 @@
     "issuance_date": "2026-12-24T18:25:59Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/vital_filing_ledger.jsonld",
-    "sha512": "77c31e554053df7968f6ff1c2cf823034332d4d47d129cf20ebf067a246844538a9a420e183205f1ce553d696fec9b26dd56ed4ca3cd95a72c1520e87b09a2d8",
+    "sha512": "22777bcbaacca851d7ffbd564800af89b6c533574119d79867d44cdbbd995a6e6c18c0394bc18ee88da7d70a6e0a7e7bcfd80aa9260307c58a30389b9257f2e9",
     "subject_keys": [
       "birthDate",
       "birthPlace",

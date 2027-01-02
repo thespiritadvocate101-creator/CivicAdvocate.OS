@@ -8,10 +8,10 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2027-01-02T08:28:20Z",
-  "civic:packageCount": 17,
-  "civic:totalSuiteBytes": 2130160432,
-  "civic:superMerkleRootSha512Raw": "3628b4eaf9429a500bb7cfbe9ecaff980c34b2919db88cf391f8b8081a8bf65453c320acb9d71737f94f3063664afdaeac49ad5763a457be4f9578f1b663ec65",
+  "civic:sealedAtUtc": "2027-01-02T10:24:23Z",
+  "civic:packageCount": 18,
+  "civic:totalSuiteBytes": 2213335130,
+  "civic:superMerkleRootSha512Raw": "78a54950ad8b9ef268456af5801e41c6d9ce2323325efe96c15e5e05d8d9fc344852ab38859c92f15682c762008e3f195aae4a7ef0507d6ca778fe6f000a69fa",
   "civic:superMerkleRootSha512Ascii": null,
   "civic:packages": [
     {
@@ -101,6 +101,17 @@
       "componentCount": 1,
       "merkleRootSha512Raw": "a2f234878e2b212d8a8f660b40a768c4cd01890fbb012d6a076a2fe4b1a3aa32a4206e0d64ae7badf6af4703de508381675e65af24e14104217a05c13040dce4",
       "merkleRootSha512Ascii": "a2f234878e2b212d8a8f660b40a768c4cd01890fbb012d6a076a2fe4b1a3aa32a4206e0d64ae7badf6af4703de508381675e65af24e14104217a05c13040dce4"
+    },
+    {
+      "identifier": "com.motorola.moto",
+      "softwareVersion": "9.0.710.10",
+      "versionCode": 340971010,
+      "ledgerFile": "moto_apk_ledger.jsonld",
+      "ledgerSha512": "cfe41a1b28831825be8cb90d48a543a2c32a9653b58a3c6652ba68bf6e04f0b2430e20179f47bd552c184ef4cd7eceaf4266f56c0c4e1174d5aa7b5e96e3182e",
+      "totalBytes": 83174698,
+      "componentCount": 1,
+      "merkleRootSha512Raw": "2930b75f844c3affd16ff92a8324bd0505a2a11a03491881d9ec921a80f96847aca501f0de15caf19baf6d23f1f47d0c8392c4b85fcdf28f7b850e611e963383",
+      "merkleRootSha512Ascii": "2930b75f844c3affd16ff92a8324bd0505a2a11a03491881d9ec921a80f96847aca501f0de15caf19baf6d23f1f47d0c8392c4b85fcdf28f7b850e611e963383"
     },
     {
       "identifier": "com.motorola.systemserver",
