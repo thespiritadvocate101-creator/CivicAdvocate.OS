@@ -1,0 +1,36 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.android.bluetooth:15:35",
+  "name": "Android Bluetooth",
+  "applicationCategory": "SystemApplication",
+  "operatingSystem": "Android 15 (SDK 35)",
+  "softwareVersion": "15",
+  "civic:packageName": "com.android.bluetooth",
+  "civic:versionCode": 35,
+  "civic:minSdk": 33,
+  "civic:targetSdk": 35,
+  "civic:sharedUserId": "android.uid.bluetooth",
+  "civic:appId": 1002,
+  "civic:apexModuleName": "com.android.btservices",
+  "civic:signingCertificate": "bfb06e63",
+  "civic:apkSigningVersion": 3,
+  "civic:sealedAtUtc": "2027-01-02T10:40:49Z",
+  "civic:totalBytes": 5946175,
+  "civic:merkleRootSha512Raw": "fd398c4d74835bbf91a0592cfef87390b0322339981b68a964903200774f71db1ad379e9a9908db9e8752a94e07ce57181688852b6bad123107e726e3e086319",
+  "civic:merkleRootSha512Ascii": "fd398c4d74835bbf91a0592cfef87390b0322339981b68a964903200774f71db1ad379e9a9908db9e8752a94e07ce57181688852b6bad123107e726e3e086319",
+  "civic:components": [
+    {
+      "name": "Bluetooth.apk",
+      "split": "base",
+      "codePath": "/apex/com.android.btservices/app/Bluetooth@V1UFNS35M.193-20-12-2-1/Bluetooth.apk",
+      "bytes": 5946175,
+      "sha512": "fd398c4d74835bbf91a0592cfef87390b0322339981b68a964903200774f71db1ad379e9a9908db9e8752a94e07ce57181688852b6bad123107e726e3e086319"
+    }
+  ]
+}

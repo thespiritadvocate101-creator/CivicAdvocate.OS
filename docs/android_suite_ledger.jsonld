@@ -8,11 +8,11 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2027-01-02T10:37:05Z",
-  "civic:packageCount": 19,
-  "civic:totalSuiteBytes": 2221216280,
-  "civic:superMerkleRootSha512Raw": "50b49cce19be51c8b26788aad6f8dcb0c77345ec6e4ef8a26c27d8eb52b7ce23b66cd70c9789468eb1aa5dc3ccc47526dc40f1e6f8a2e82b733609b3d9157754",
-  "civic:superMerkleRootSha512Ascii": "dc399c1f0f602f076a278fb721a01870b17bc9cfbe2145753cff63909de57de3858c4734d990be48aaf3bb7ef4d5ab04a4df45459f473b66bcebbc3c650ebc3c",
+  "civic:sealedAtUtc": "2027-01-02T10:40:50Z",
+  "civic:packageCount": 20,
+  "civic:totalSuiteBytes": 2227162455,
+  "civic:superMerkleRootSha512Raw": "8001c523bd929f67498bea9cd5349bea2b72e2fc0d650d7fa5711a2aabd623095ad53c62fafa825f393c928efe201243dce1cdf4e795b0de11d7b4087fb99694",
+  "civic:superMerkleRootSha512Ascii": "aa067521aab62b655ebe9fcc6b182f993d3085784cb66a3873c2e222076e89bd3cba233b294ca3bc72b512eb5232064f0ed63eb85b265d37f6c714e90bfb5394",
   "civic:packages": [
     {
       "identifier": "com.google.android.apps.bard",
@@ -24,6 +24,17 @@
       "componentCount": 0,
       "merkleRootSha512Raw": "f5844414420af1794b8c66b4940e7f32c5d4456145d128f067a0b1792a340deb7daed15510da0c12e8f1ce94b084889d137df49e79e70c501778d2fad67db15f",
       "merkleRootSha512Ascii": null
+    },
+    {
+      "identifier": "com.android.bluetooth",
+      "softwareVersion": "15",
+      "versionCode": 35,
+      "ledgerFile": "bluetooth_apk_ledger.jsonld",
+      "ledgerSha512": "13ebce9b4e8758ab14087c87c6b2f26a9d2504bfd2dbb0b02dca5591986d5f0837005902a6f206a9db82387fda67b4274ca51762ad3d6c71869b31fc880d155f",
+      "totalBytes": 5946175,
+      "componentCount": 1,
+      "merkleRootSha512Raw": "fd398c4d74835bbf91a0592cfef87390b0322339981b68a964903200774f71db1ad379e9a9908db9e8752a94e07ce57181688852b6bad123107e726e3e086319",
+      "merkleRootSha512Ascii": "fd398c4d74835bbf91a0592cfef87390b0322339981b68a964903200774f71db1ad379e9a9908db9e8752a94e07ce57181688852b6bad123107e726e3e086319"
     },
     {
       "identifier": "com.android.chrome",

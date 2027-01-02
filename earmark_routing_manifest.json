@@ -2,15 +2,20 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "android_suite_ledger_binding": {
-    "bound_at_utc": "2027-01-02T10:37:05Z",
+    "bound_at_utc": "2027-01-02T10:40:50Z",
     "ledger_path": "docs/android_suite_ledger.jsonld",
-    "ledger_sha512": "9652b81921a11f441105cf55e66a0448318662517fa5bd5d3f6edb56a2a117964cfc1cb0bbc20a462acf94c6efcc69b08003dc7a0fef46d26dc07022aaee1f0d",
-    "package_count": 19,
+    "ledger_sha512": "010eef6d74aa63c338d04adc69f53379c0ddd10a663478c971ac83c49b8b9a54a08ad9e0d790ec4877ba83cb2c1fd8239a2d396d48529a53995c6ccd5047ab8c",
+    "package_count": 20,
     "packages": [
       {
         "identifier": "com.google.android.apps.bard",
         "merkleRootSha512Raw": "f5844414420af1794b8c66b4940e7f32c5d4456145d128f067a0b1792a340deb7daed15510da0c12e8f1ce94b084889d137df49e79e70c501778d2fad67db15f",
         "softwareVersion": "1.0.411.1041356000.0-release"
+      },
+      {
+        "identifier": "com.android.bluetooth",
+        "merkleRootSha512Raw": "fd398c4d74835bbf91a0592cfef87390b0322339981b68a964903200774f71db1ad379e9a9908db9e8752a94e07ce57181688852b6bad123107e726e3e086319",
+        "softwareVersion": "15"
       },
       {
         "identifier": "com.android.chrome",
@@ -103,11 +108,11 @@
         "softwareVersion": "21.51.370"
       }
     ],
-    "super_merkle_root_sha512_raw": "50b49cce19be51c8b26788aad6f8dcb0c77345ec6e4ef8a26c27d8eb52b7ce23b66cd70c9789468eb1aa5dc3ccc47526dc40f1e6f8a2e82b733609b3d9157754",
-    "total_suite_bytes": 2221216280
+    "super_merkle_root_sha512_raw": "8001c523bd929f67498bea9cd5349bea2b72e2fc0d650d7fa5711a2aabd623095ad53c62fafa825f393c928efe201243dce1cdf4e795b0de11d7b4087fb99694",
+    "total_suite_bytes": 2227162455
   },
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "7a43cbe8b24028aecd0cb44452cba6f95e924096278a7374d9ff3f3fc9b55d2178425ec03829449f7c84480a0232f86a839c8b6a09645472e81addae9417e907",
+  "cryptographic_seal": "dfab2d39d5d5c06bcc80c9b6383fe85414868f65c5df9a568c80005cb055d6cd45e366fe691627f70bdee1935fe7d3fc9a161f34a8a3a97914f6c5eea5448950",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -137,7 +142,7 @@
     "issuance_date": "2026-12-24T18:25:59Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/vital_filing_ledger.jsonld",
-    "sha512": "c0fdffe9c4b60c762936da43ec018468d34617a40ebf211fa7ddc2a853a3b64e7379db8cc224d3641702633ed6594f0bb176cb0c86f930c135fb43b70457e08c",
+    "sha512": "8393dbe6c9aa422b9ce34a738e22478569ce23e279d8092c66c37b93c0260f29b17808e00e80370c992a6841ce2fd3052670cf1bfc3a43d4638f78801679fc81",
     "subject_keys": [
       "birthDate",
       "birthPlace",
