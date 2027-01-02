@@ -1,0 +1,39 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.motorola.systemserver:15:35",
+  "name": "Motorola System Server",
+  "applicationCategory": "SystemApplication",
+  "operatingSystem": "Android 15 (SDK 35)",
+  "softwareVersion": "15",
+  "civic:packageName": "com.motorola.systemserver",
+  "civic:versionCode": 35,
+  "civic:minSdk": 35,
+  "civic:targetSdk": 35,
+  "civic:sharedUserId": "moto.uid.system",
+  "civic:appId": 10153,
+  "civic:signingCertificate": "fc5bde53",
+  "civic:apkSigningVersion": 3,
+  "civic:grantedPermissions": [
+    "com.motorola.permission.BIND_EXPERIENCE",
+    "android.permission.QUERY_ALL_PACKAGES"
+  ],
+  "civic:sealedAtUtc": "2027-01-01T22:14:12Z",
+  "civic:totalBytes": 33182,
+  "civic:merkleRootSha512Raw": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b",
+  "civic:merkleRootSha512Ascii": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b",
+  "civic:components": [
+    {
+      "name": "MotoSystemServer.apk",
+      "split": "base",
+      "codePath": "/system/priv-app/MotoSystemServer/MotoSystemServer.apk",
+      "bytes": 33182,
+      "sha512": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b"
+    }
+  ]
+}

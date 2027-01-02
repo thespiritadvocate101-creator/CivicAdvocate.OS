@@ -2,10 +2,10 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "android_suite_ledger_binding": {
-    "bound_at_utc": "2027-01-01T01:17:05Z",
+    "bound_at_utc": "2027-01-02T02:02:43Z",
     "ledger_path": "docs/android_suite_ledger.jsonld",
-    "ledger_sha512": "670f9d1fc93ce5fd5c157dfd6a44ce664fa063e7d14cddafb5aefd6ebcee067077541e3000292a6a54911dcae2d2bf37231987d20cf73d75a4e7aa7f5736611b",
-    "package_count": 7,
+    "ledger_sha512": "2021cfb2a7ae323f59f7b40bcc8e90137137e54ca6447d95f1ba755b47d2502c60003fbcad74e0b1c13875ca13743818910a85d40425e421f9b642698a795714",
+    "package_count": 8,
     "packages": [
       {
         "identifier": "com.google.android.apps.bard",
@@ -28,6 +28,11 @@
         "softwareVersion": "17.88.13.ve.arm64"
       },
       {
+        "identifier": "com.motorola.systemserver",
+        "merkleRootSha512Raw": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b",
+        "softwareVersion": "15"
+      },
+      {
         "identifier": "com.enflick.android.TextNow",
         "merkleRootSha512Raw": "16ae59d0b9752bb0eabc7e79c8e4635e62659e7e4ad38cc1601f00c032f4c43a04216112c9feb6657f944cdc0492e37da447cb66d644217523fa62a63a6c8df4",
         "softwareVersion": "26.51.0.0"
@@ -43,11 +48,11 @@
         "softwareVersion": "159.0.8154.107"
       }
     ],
-    "super_merkle_root_sha512_raw": "36daa937f4f6b6cbfb7f12054489231ee396f1cedd3b2187232b2e0036db7a6a62362564e840aa5895c0cffe42af3da6990efd8c95d44cdfa8e64fd1c0b42905",
-    "total_suite_bytes": 1401618041
+    "super_merkle_root_sha512_raw": "7a88f7f1967e977d9c4c6333badf63df666b07fd15112b44dddbbb70aefb5ae4c6a381b2d0a1ff32e984d4860817359af0e3cd672339a819116bfc1eefe67814",
+    "total_suite_bytes": 1401651223
   },
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "f567ac4edcc51c3168fbeeab6346d2c9618c609475a32cffac249da08d231188e4446a6e7a27ea9d6aa0fe7decdf417c9cef88633ab9b10a339c7cf8821bb683",
+  "cryptographic_seal": "1ba1eca3e92fe72da973c997d83a9b7bb709730babdaf2538e783577eb1248284d241e82296eff8c82d4d47b523e0b0e3eb22796124a8612a825b5e4953f1e5c",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -64,20 +69,20 @@
     "vital_filing_ledger_sha512": "833ab61b2721488a9b923c5a637d86451c391d6aac03805da5dbb3543e3ec2043a6ac2aa3e708ff696d04d9ccfdd62307d9f4e92b1c07065463e3c8c1503b636"
   },
   "opbnb_ledger_binding": {
-    "block_range": "193809094 -> 222631487",
-    "credential_id": "urn:uuid:civicadvocate-audit-opbnb-20270101034012",
-    "issuance_date": "2027-01-01T03:40:12Z",
+    "block_range": "193809094 -> 222959084",
+    "credential_id": "urn:uuid:civicadvocate-audit-opbnb-20270102022503",
+    "issuance_date": "2027-01-02T02:25:03Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/opbnb_ledger.jsonld",
-    "sha512": "76068d15bc87bbe38a59e3055a6b1414cbd7db584ce14c76a30eb3ef60b09b2376b1266d3761d4d74dbd6d389eb7217f4b35991361a49608bfe5db9177a964be",
-    "transfer_count": 4473
+    "sha512": "475c1b364cb8da4fe922f5d1918b81f246b3c64842c59490fce3d7d0f7a55e333545c2e62186e2c90664cd37f1a5de743de9ed435ecd0aa9dc6cccd32fb67802",
+    "transfer_count": 4663
   },
   "vital_filing_ledger_binding": {
     "credential_id": "urn:uuid:civicadvocate-vital-filing-p195406969",
     "issuance_date": "2026-12-24T18:25:59Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/vital_filing_ledger.jsonld",
-    "sha512": "833ab61b2721488a9b923c5a637d86451c391d6aac03805da5dbb3543e3ec2043a6ac2aa3e708ff696d04d9ccfdd62307d9f4e92b1c07065463e3c8c1503b636",
+    "sha512": "0982a770f3baf4a6d398c909e73f2c5e2f13d09e930de241d3eb64e077925593de6582b63d5464fd10945c5bbe9104f08af4cd6f6d663281a339fb85a279ae5e",
     "subject_keys": [
       "birthDate",
       "birthPlace",
