@@ -2,9 +2,9 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "android_suite_ledger_binding": {
-    "bound_at_utc": "2027-01-02T10:35:57Z",
+    "bound_at_utc": "2027-01-02T10:37:05Z",
     "ledger_path": "docs/android_suite_ledger.jsonld",
-    "ledger_sha512": "a9a074f814a7794710c27e9dcb5c51c8c23a7f4623085f6bab57fa61777c257fe4c3251c96135fdecc1cd5557c4aeae346f87c0b4004a48befcec48de9af448d",
+    "ledger_sha512": "9652b81921a11f441105cf55e66a0448318662517fa5bd5d3f6edb56a2a117964cfc1cb0bbc20a462acf94c6efcc69b08003dc7a0fef46d26dc07022aaee1f0d",
     "package_count": 19,
     "packages": [
       {
@@ -107,7 +107,7 @@
     "total_suite_bytes": 2221216280
   },
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "65174661155723919a5408711bc1fdca01d1d3de92f55ae4b508a35a34f69008911bee4bc2ace80171529b531792a552a40f1ad32e0589dcb02d5761e3f5b00c",
+  "cryptographic_seal": "7a43cbe8b24028aecd0cb44452cba6f95e924096278a7374d9ff3f3fc9b55d2178425ec03829449f7c84480a0232f86a839c8b6a09645472e81addae9417e907",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -137,7 +137,7 @@
     "issuance_date": "2026-12-24T18:25:59Z",
     "issuer": "urn:did:civicadvocate:os:core",
     "path": "docs/vital_filing_ledger.jsonld",
-    "sha512": "eb14e036706920391967f558d09f9e23b08306098b489a419b9bb27f6ab630ac7d58efc422b1c24a03523b015e1f6a24c03770d6f00c63f80800d1416c73374c",
+    "sha512": "c0fdffe9c4b60c762936da43ec018468d34617a40ebf211fa7ddc2a853a3b64e7379db8cc224d3641702633ed6594f0bb176cb0c86f930c135fb43b70457e08c",
     "subject_keys": [
       "birthDate",
       "birthPlace",

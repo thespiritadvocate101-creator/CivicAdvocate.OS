@@ -20,7 +20,7 @@
   "civic:installerPackageName": "com.google.android.packageinstaller",
   "civic:signingCertificate": "db86cf3c",
   "civic:apkSigningVersion": 2,
-  "civic:sealedAtUtc": "2027-01-02T10:35:57Z",
+  "civic:sealedAtUtc": "2027-01-02T10:37:05Z",
   "civic:totalBytes": 7881150,
   "civic:merkleRootSha512Raw": "89dbf6d8f4639fb96976161acb1f944cb72dbfaa4d865ede57ba20bddcc031497ad262daab7973ed5781c06b5925ef3c0fc351b8b5195d0a3b460a0de13d804b",
   "civic:merkleRootSha512Ascii": "89dbf6d8f4639fb96976161acb1f944cb72dbfaa4d865ede57ba20bddcc031497ad262daab7973ed5781c06b5925ef3c0fc351b8b5195d0a3b460a0de13d804b",
