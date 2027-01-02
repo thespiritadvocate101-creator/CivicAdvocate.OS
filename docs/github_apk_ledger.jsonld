@@ -1,0 +1,26 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.github.android:1.231.0",
+  "identifier": "com.github.android",
+  "softwareVersion": "1.231.0",
+  "civic:versionCode": 10282,
+  "civic:minSdk": 26,
+  "civic:targetSdk": 36,
+  "civic:sealedAtUtc": "2027-01-02T08:17:47Z",
+  "civic:totalBytes": 41356012,
+  "civic:merkleRootSha512Raw": "8f80e30eeffbe3a6b75e6ab674f8ff6c56772ae5c0fb3665a3a56fe423529c642df945707ea30647205fa3fd74129f0356b84ca7e2cd9962f1c91bfbe3ade4c0",
+  "civic:merkleRootSha512Ascii": "8f80e30eeffbe3a6b75e6ab674f8ff6c56772ae5c0fb3665a3a56fe423529c642df945707ea30647205fa3fd74129f0356b84ca7e2cd9962f1c91bfbe3ade4c0",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "bytes": 41356012,
+      "sha512": "8f80e30eeffbe3a6b75e6ab674f8ff6c56772ae5c0fb3665a3a56fe423529c642df945707ea30647205fa3fd74129f0356b84ca7e2cd9962f1c91bfbe3ade4c0"
+    }
+  ]
+}
