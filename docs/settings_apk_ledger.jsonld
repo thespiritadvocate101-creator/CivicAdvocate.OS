@@ -1,0 +1,27 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.android.settings:15",
+  "identifier": "com.android.settings",
+  "softwareVersion": "15",
+  "civic:versionCode": 35,
+  "civic:minSdk": 35,
+  "civic:targetSdk": 35,
+  "civic:codePath": "/system_ext/priv-app/SettingsMoto",
+  "civic:sealedAtUtc": "2027-01-02T08:12:50Z",
+  "civic:totalBytes": 110615670,
+  "civic:merkleRootSha512Raw": "b2e9fa8c9865045c8ac81e10f86a95d1c829d9db8982023d01c4d947ed33cd66288ac6a5ed2450514ddd780a1897124c8ec5e242ad7de275212ee142c8b6f2be",
+  "civic:merkleRootSha512Ascii": "b2e9fa8c9865045c8ac81e10f86a95d1c829d9db8982023d01c4d947ed33cd66288ac6a5ed2450514ddd780a1897124c8ec5e242ad7de275212ee142c8b6f2be",
+  "civic:components": [
+    {
+      "name": "SettingsMoto.apk",
+      "bytes": 110615670,
+      "sha512": "b2e9fa8c9865045c8ac81e10f86a95d1c829d9db8982023d01c4d947ed33cd66288ac6a5ed2450514ddd780a1897124c8ec5e242ad7de275212ee142c8b6f2be"
+    }
+  ]
+}

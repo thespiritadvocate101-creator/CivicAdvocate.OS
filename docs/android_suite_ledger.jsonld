@@ -8,10 +8,10 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2027-01-02T08:03:32Z",
-  "civic:packageCount": 10,
-  "civic:totalSuiteBytes": 1499421522,
-  "civic:superMerkleRootSha512Raw": "965512fa260d6d423a28166b10dfe347aeadfedb853530bd787bc448e7ee8b6b0e1581789010ae141159e8da00167402889629110c584c208a287bba739f7926",
+  "civic:sealedAtUtc": "2027-01-02T08:12:51Z",
+  "civic:packageCount": 13,
+  "civic:totalSuiteBytes": 1681017337,
+  "civic:superMerkleRootSha512Raw": "8d55b9904211c6ed952a14db630bf540df041203464b380ce739707ddec6796c9882d17410ead9ed882356961bd2d019b3837a6f6019d63a6bc166530e984e19",
   "civic:superMerkleRootSha512Ascii": null,
   "civic:packages": [
     {
@@ -79,6 +79,39 @@
       "componentCount": 1,
       "merkleRootSha512Raw": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b",
       "merkleRootSha512Ascii": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b"
+    },
+    {
+      "identifier": "com.motorola.securityhub",
+      "softwareVersion": "05.0.0.035",
+      "versionCode": 500035,
+      "ledgerFile": "securityhub_apk_ledger.jsonld",
+      "ledgerSha512": "f8e17b60bd82ab1a7deff940f651da6641830aac0424600bea01e7ca6c19da47b5e3adc62d2c193ef9c00780296ad20f49028085d384104db1ec599a4a942c5d",
+      "totalBytes": 17095399,
+      "componentCount": 1,
+      "merkleRootSha512Raw": "a6790b5c4734d55b02f2767ddc99b05746d101a0034f1111530491f88a66e085749f5d756e5a46125e84f48c0adacd1d96eaabcdcd1b5e525019186d6a2a9bfd",
+      "merkleRootSha512Ascii": "a6790b5c4734d55b02f2767ddc99b05746d101a0034f1111530491f88a66e085749f5d756e5a46125e84f48c0adacd1d96eaabcdcd1b5e525019186d6a2a9bfd"
+    },
+    {
+      "identifier": "com.android.settings",
+      "softwareVersion": "15",
+      "versionCode": 35,
+      "ledgerFile": "settings_apk_ledger.jsonld",
+      "ledgerSha512": "67623a4ed3e99db4bc3bf06a6f2dadacd3ea7e4559a652595ca2357e518cb4e92b41455e533352cb1610baf9273ae562dbd0e8770c15137faf8423fd874ad768",
+      "totalBytes": 110615670,
+      "componentCount": 1,
+      "merkleRootSha512Raw": "b2e9fa8c9865045c8ac81e10f86a95d1c829d9db8982023d01c4d947ed33cd66288ac6a5ed2450514ddd780a1897124c8ec5e242ad7de275212ee142c8b6f2be",
+      "merkleRootSha512Ascii": "b2e9fa8c9865045c8ac81e10f86a95d1c829d9db8982023d01c4d947ed33cd66288ac6a5ed2450514ddd780a1897124c8ec5e242ad7de275212ee142c8b6f2be"
+    },
+    {
+      "identifier": "com.android.systemui",
+      "softwareVersion": "15",
+      "versionCode": 35,
+      "ledgerFile": "systemui_apk_ledger.jsonld",
+      "ledgerSha512": "a2a76426bae5f30008a42c90dc2ee072bf19844d448d809ebcac78cf4bf77335235b29f3eaec83c54a62f9e536f3332a9d97c60a1ec8a2046ca86ee57d7dfe8e",
+      "totalBytes": 53884746,
+      "componentCount": 1,
+      "merkleRootSha512Raw": "09db036f987573d8827dc901ebbf7fd54dd2e6fe64591d1e3762533cf1f85a1e5d0bc9e291a72b983b589152fb18bd676af0e2fb45bbfb01e5b89ec4a8b77ff6",
+      "merkleRootSha512Ascii": "09db036f987573d8827dc901ebbf7fd54dd2e6fe64591d1e3762533cf1f85a1e5d0bc9e291a72b983b589152fb18bd676af0e2fb45bbfb01e5b89ec4a8b77ff6"
     },
     {
       "identifier": "com.termux",

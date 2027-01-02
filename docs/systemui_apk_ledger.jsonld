@@ -1,0 +1,27 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.android.systemui:15",
+  "identifier": "com.android.systemui",
+  "softwareVersion": "15",
+  "civic:versionCode": 35,
+  "civic:minSdk": 35,
+  "civic:targetSdk": 35,
+  "civic:codePath": "/system_ext/priv-app/SystemUI",
+  "civic:sealedAtUtc": "2027-01-02T08:12:50Z",
+  "civic:totalBytes": 53884746,
+  "civic:merkleRootSha512Raw": "09db036f987573d8827dc901ebbf7fd54dd2e6fe64591d1e3762533cf1f85a1e5d0bc9e291a72b983b589152fb18bd676af0e2fb45bbfb01e5b89ec4a8b77ff6",
+  "civic:merkleRootSha512Ascii": "09db036f987573d8827dc901ebbf7fd54dd2e6fe64591d1e3762533cf1f85a1e5d0bc9e291a72b983b589152fb18bd676af0e2fb45bbfb01e5b89ec4a8b77ff6",
+  "civic:components": [
+    {
+      "name": "SystemUI.apk",
+      "bytes": 53884746,
+      "sha512": "09db036f987573d8827dc901ebbf7fd54dd2e6fe64591d1e3762533cf1f85a1e5d0bc9e291a72b983b589152fb18bd676af0e2fb45bbfb01e5b89ec4a8b77ff6"
+    }
+  ]
+}

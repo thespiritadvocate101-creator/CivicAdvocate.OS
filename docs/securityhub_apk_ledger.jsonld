@@ -1,0 +1,27 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.motorola.securityhub:05.0.0.035",
+  "identifier": "com.motorola.securityhub",
+  "softwareVersion": "05.0.0.035",
+  "civic:versionCode": 500035,
+  "civic:minSdk": 33,
+  "civic:targetSdk": 35,
+  "civic:codePath": "/system_ext/priv-app/MotoSecurityHub",
+  "civic:sealedAtUtc": "2027-01-02T08:12:50Z",
+  "civic:totalBytes": 17095399,
+  "civic:merkleRootSha512Raw": "a6790b5c4734d55b02f2767ddc99b05746d101a0034f1111530491f88a66e085749f5d756e5a46125e84f48c0adacd1d96eaabcdcd1b5e525019186d6a2a9bfd",
+  "civic:merkleRootSha512Ascii": "a6790b5c4734d55b02f2767ddc99b05746d101a0034f1111530491f88a66e085749f5d756e5a46125e84f48c0adacd1d96eaabcdcd1b5e525019186d6a2a9bfd",
+  "civic:components": [
+    {
+      "name": "MotoSecurityHub.apk",
+      "bytes": 17095399,
+      "sha512": "a6790b5c4734d55b02f2767ddc99b05746d101a0034f1111530491f88a66e085749f5d756e5a46125e84f48c0adacd1d96eaabcdcd1b5e525019186d6a2a9bfd"
+    }
+  ]
+}
