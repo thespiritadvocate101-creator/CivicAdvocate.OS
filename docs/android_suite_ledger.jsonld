@@ -8,10 +8,10 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2027-01-02T08:17:47Z",
-  "civic:packageCount": 14,
-  "civic:totalSuiteBytes": 1722373349,
-  "civic:superMerkleRootSha512Raw": "119987532f53ba4ca914ff8a04951a621d187981c17b92087a9e065aeace194cc046e76bac1904200241f5d0b501fc0b0f78d9f0e56131f2d825f1a37ad33d37",
+  "civic:sealedAtUtc": "2027-01-02T08:28:20Z",
+  "civic:packageCount": 17,
+  "civic:totalSuiteBytes": 2130160432,
+  "civic:superMerkleRootSha512Raw": "3628b4eaf9429a500bb7cfbe9ecaff980c34b2919db88cf391f8b8081a8bf65453c320acb9d71737f94f3063664afdaeac49ad5763a457be4f9578f1b663ec65",
   "civic:superMerkleRootSha512Ascii": null,
   "civic:packages": [
     {
@@ -48,6 +48,17 @@
       "merkleRootSha512Ascii": "8f80e30eeffbe3a6b75e6ab674f8ff6c56772ae5c0fb3665a3a56fe423529c642df945707ea30647205fa3fd74129f0356b84ca7e2cd9962f1c91bfbe3ade4c0"
     },
     {
+      "identifier": "com.google.android.gm",
+      "softwareVersion": "2026.12.07.1044564123.Release",
+      "versionCode": 66261326,
+      "ledgerFile": "gmail_apk_ledger.jsonld",
+      "ledgerSha512": "a99bb14bd20c9f85efe029f63c8b44a64855267dfb51b65e59a7822b8cb80058821fb9dda227cd3b76a10e5416218da4d591edf37522c3c65f38c381fe884d13",
+      "totalBytes": 134879285,
+      "componentCount": 5,
+      "merkleRootSha512Raw": "a0ba551821a11998ff9d77f5f8876b38d64ac30700a2c37c0a563b6f028574d15dac84dae7900bf62462706b54c045b8ec43fab48cb9f1894e6913691b8daa1b",
+      "merkleRootSha512Ascii": "a4c84a791591e3f9e94e564d7703cf4ee02b335c13de9729e39056e8579317b72391818b5da5eddd43ba0bf19203e38303ef21cad6c9a4a3a122164e803c9cb9"
+    },
+    {
       "identifier": "com.google.android.gms",
       "softwareVersion": "26.50.31",
       "versionCode": 265031035,
@@ -68,6 +79,17 @@
       "componentCount": 4,
       "merkleRootSha512Raw": "c8e7e27b42442db385d7a5cc8f9f73c3b11b1b114e95785d90906daa2fc3fe55377334f6d00994f0443b8605f5835d21b33a47d31486d6eac68eb77a2c421f13",
       "merkleRootSha512Ascii": "a2fcf49e2c49bf451adbafc004c70c53af8aeaf525b85b84a69e58c24ce549020719e2a7812be1ac60af333f710d3ce21ed180cc9e827f87576fa0b7d70aba4e"
+    },
+    {
+      "identifier": "com.google.android.apps.maps",
+      "softwareVersion": "26.50.01.1037654286",
+      "versionCode": 1068929364,
+      "ledgerFile": "maps_apk_ledger.jsonld",
+      "ledgerSha512": "9cdeb56eee1931ba1f8f7e37894b00f4d39eaf47866cc2380417f18c732e40c89bd1eabc09f10c3b8b925d22882d3cd4de6e02db8894d684fcbf8ebd3649b5e6",
+      "totalBytes": 123699658,
+      "componentCount": 5,
+      "merkleRootSha512Raw": "c3819f66428c1c9a83e174fba491337fecfa22a57149e007cc27949d4048e7b623d2f1067f3e07a468ec1f2471220bb638b11bee3e4fda7fd1e2cb7324e25da7",
+      "merkleRootSha512Ascii": "05130030749b6f8c82e657cca6b1c5d42a5b6be524dc251177bcb45865066c035f05bf5a70a33a8ff79dc2b673b86104b5bccf57834c0922ee117b7a938bf123"
     },
     {
       "identifier": "com.google.android.apps.messaging",
@@ -167,6 +189,17 @@
       "componentCount": 1,
       "merkleRootSha512Raw": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3",
       "merkleRootSha512Ascii": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3"
+    },
+    {
+      "identifier": "com.google.android.youtube",
+      "softwareVersion": "21.51.370",
+      "versionCode": 1561325216,
+      "ledgerFile": "youtube_apk_ledger.jsonld",
+      "ledgerSha512": "ba6bdf2e82c047cd794877183bf21fdfb78cdf5ed3411c9b21c36942969b3190bec55df7f346edadf612f677a2a2acf9e9b06f95d73d205adf745b1c15ff9a30",
+      "totalBytes": 149208140,
+      "componentCount": 5,
+      "merkleRootSha512Raw": "eb12e9c6ac9a25a2593e2178e9582a775bea024f7e96fa404a60fffa6cf7b874899a89f95443d27975c33262de9d0b01c309fc62358ad4d27d03f76e1667cf5c",
+      "merkleRootSha512Ascii": "4e90293941e39963af3329ce1c818e3d332ee8af2f55d9365d95c686581a07408e70179f64ca3f94064713e8e8891d994f7a7230afc4568c33da870ba70585ec"
     }
   ]
 }

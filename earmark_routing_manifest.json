@@ -2,10 +2,10 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "android_suite_ledger_binding": {
-    "bound_at_utc": "2027-01-02T08:17:58Z",
+    "bound_at_utc": "2027-01-02T08:28:35Z",
     "ledger_path": "docs/android_suite_ledger.jsonld",
-    "ledger_sha512": "3c1ff42dfddea025480644e42308ecd454361d0a92238ba90b5d559c3086691128d2967c7ef9ac99199cff321ea6fb0e7291733f24fecda7ae9bd8726fc999d1",
-    "package_count": 14,
+    "ledger_sha512": "15a0d17ba7d8bca417dd6826910ebe75866f5dbd84f58b2ba9dce3dac4a2d2186cc4640676e7157db4549c4a052babedc8a3f136768391fd045a0cb6fc20783f",
+    "package_count": 17,
     "packages": [
       {
         "identifier": "com.google.android.apps.bard",
@@ -23,6 +23,11 @@
         "softwareVersion": "1.231.0"
       },
       {
+        "identifier": "com.google.android.gm",
+        "merkleRootSha512Raw": "a0ba551821a11998ff9d77f5f8876b38d64ac30700a2c37c0a563b6f028574d15dac84dae7900bf62462706b54c045b8ec43fab48cb9f1894e6913691b8daa1b",
+        "softwareVersion": "2026.12.07.1044564123.Release"
+      },
+      {
         "identifier": "com.google.android.gms",
         "merkleRootSha512Raw": "d3e4212a4291d3fe3c315759e733bdeff03abf7199f651dff0f579193918dea4055b318123e654c35019fe1735b444c28742334ec89203cf100312fd9fe89531",
         "softwareVersion": "26.50.31"
@@ -31,6 +36,11 @@
         "identifier": "com.google.android.googlequicksearchbox",
         "merkleRootSha512Raw": "c8e7e27b42442db385d7a5cc8f9f73c3b11b1b114e95785d90906daa2fc3fe55377334f6d00994f0443b8605f5835d21b33a47d31486d6eac68eb77a2c421f13",
         "softwareVersion": "17.88.13.ve.arm64"
+      },
+      {
+        "identifier": "com.google.android.apps.maps",
+        "merkleRootSha512Raw": "c3819f66428c1c9a83e174fba491337fecfa22a57149e007cc27949d4048e7b623d2f1067f3e07a468ec1f2471220bb638b11bee3e4fda7fd1e2cb7324e25da7",
+        "softwareVersion": "26.50.01.1037654286"
       },
       {
         "identifier": "com.google.android.apps.messaging",
@@ -76,13 +86,18 @@
         "identifier": "com.google.android.webview",
         "merkleRootSha512Raw": "cdc0a4f6c68bd85d9260a531e2da9ecf7fe0ad274844b45e1629cfad11976a42cc521cce332eb7adba5d82e2a64ba8289d0fd971df346156748cb4849581fde3",
         "softwareVersion": "159.0.8154.107"
+      },
+      {
+        "identifier": "com.google.android.youtube",
+        "merkleRootSha512Raw": "eb12e9c6ac9a25a2593e2178e9582a775bea024f7e96fa404a60fffa6cf7b874899a89f95443d27975c33262de9d0b01c309fc62358ad4d27d03f76e1667cf5c",
+        "softwareVersion": "21.51.370"
       }
     ],
-    "super_merkle_root_sha512_raw": "119987532f53ba4ca914ff8a04951a621d187981c17b92087a9e065aeace194cc046e76bac1904200241f5d0b501fc0b0f78d9f0e56131f2d825f1a37ad33d37",
-    "total_suite_bytes": 1722373349
+    "super_merkle_root_sha512_raw": "3628b4eaf9429a500bb7cfbe9ecaff980c34b2919db88cf391f8b8081a8bf65453c320acb9d71737f94f3063664afdaeac49ad5763a457be4f9578f1b663ec65",
+    "total_suite_bytes": 2130160432
   },
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "3083a2980dbef19a0b02fb964c8461363faac1f8c2c06a5513cf9d8bf57c326228bff5a39760437df68fbe71cdfa648daafdf3a105b4563b73024afadeb685e8",
+  "cryptographic_seal": "f78ed65e6eeefe2667a91c9a663d2f6154c2d341fe8904427d851fd024d4b6ceedc86904d02791e8fcec7a49a0fd300d88ad9835de080610818808e0673f31cc",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -90,12 +105,12 @@
   },
   "earmark_amount": 0.0,
   "master_chain_binding": {
-    "android_suite_sha512": "3c1ff42dfddea025480644e42308ecd454361d0a92238ba90b5d559c3086691128d2967c7ef9ac99199cff321ea6fb0e7291733f24fecda7ae9bd8726fc999d1",
-    "audit_summary_sha512": "36b2b346c553075beb295b6ec13b7f0b19be0f72bc43c453e4127305fbd85ed9e35878dc21eea47fee62c9fb2002752ed577fd13a254b45702b9b640a70e0b6a",
-    "chained_at_utc": "2027-01-02T08:17:58Z",
-    "masterStateRoot": "e593b9b1a3424b26d875aa968a1df96f71328811c8650bdd0f88e5189750fd9974bc60728afc17c8b6a7a4c887a4854a72c54c243c39f3a3e241af877b2e4199",
+    "android_suite_sha512": "15a0d17ba7d8bca417dd6826910ebe75866f5dbd84f58b2ba9dce3dac4a2d2186cc4640676e7157db4549c4a052babedc8a3f136768391fd045a0cb6fc20783f",
+    "audit_summary_sha512": "87a0a10e0a9c745e6d02406f9970d513f8ae0f6a208a13a37163797b05591b361c2ff4399d7bd2e9ede0ce4f44b8e9edc91a4dbfc1d2af5d18fa4d0ac3919548",
+    "chained_at_utc": "2027-01-02T08:28:35Z",
+    "masterStateRoot": "f8eddabc0660395c66f99d3584e52a2f49ee492db4f3292103becd3f301aab71c296fc05e8158d34847a622c3d6b2df7ddea1d2bd6ed3760c47650099bf5d743",
     "opbnb_ledger_sha512": "059cb7ff31355f30f9ce45412a57541e284fd15630f807ed2f2adf3309a14d5f395f8fc367443fc94744a27d4043713bd8389747bbef4a010ea7bcdc551e7697",
-    "super_merkle_root_sha512_raw": "119987532f53ba4ca914ff8a04951a621d187981c17b92087a9e065aeace194cc046e76bac1904200241f5d0b501fc0b0f78d9f0e56131f2d825f1a37ad33d37",
+    "super_merkle_root_sha512_raw": "3628b4eaf9429a500bb7cfbe9ecaff980c34b2919db88cf391f8b8081a8bf65453c320acb9d71737f94f3063664afdaeac49ad5763a457be4f9578f1b663ec65",
     "vital_filing_ledger_sha512": "0982a770f3baf4a6d398c909e73f2c5e2f13d09e930de241d3eb64e077925593de6582b63d5464fd10945c5bbe9104f08af4cd6f6d663281a339fb85a279ae5e"
   },
   "opbnb_ledger_binding": {

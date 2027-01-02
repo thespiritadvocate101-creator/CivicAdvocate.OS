@@ -1,0 +1,47 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.google.android.youtube:21.51.370",
+  "identifier": "com.google.android.youtube",
+  "softwareVersion": "21.51.370",
+  "civic:versionCode": 1561325216,
+  "civic:minSdk": 32,
+  "civic:targetSdk": 37,
+  "civic:systemStubPath": "/product/app/YouTube",
+  "civic:sealedAtUtc": "2027-01-02T08:28:20Z",
+  "civic:totalBytes": 149208140,
+  "civic:merkleRootSha512Raw": "eb12e9c6ac9a25a2593e2178e9582a775bea024f7e96fa404a60fffa6cf7b874899a89f95443d27975c33262de9d0b01c309fc62358ad4d27d03f76e1667cf5c",
+  "civic:merkleRootSha512Ascii": "4e90293941e39963af3329ce1c818e3d332ee8af2f55d9365d95c686581a07408e70179f64ca3f94064713e8e8891d994f7a7230afc4568c33da870ba70585ec",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "bytes": 68300617,
+      "sha512": "977dd2baed7b65e9e1413068f92380cb750a36601aafd7422b6e30f6b6866ded88cf29c17456ef389d4ff13a7ef9d33f99a86acddef8f3a6cbf86281b04b9a4b"
+    },
+    {
+      "name": "split_config.arm64_v8a.apk",
+      "bytes": 78007388,
+      "sha512": "279ef37cd8b97da02490e33acc2edce72ff4954df96ac740fd359a4ded158f44ed27ad04989f78935523b4c2541dec20f70693c6cff97ff5abb86dd049e3090a"
+    },
+    {
+      "name": "split_config.az.apk",
+      "bytes": 303314,
+      "sha512": "1feabdd8c3dfe3739ad63083c44da2ce79d7d679b2d6c853206a597cb766fd68852229c0977cc77e08b3697c7f8c8334dc13030b1cd876c6db54484c18ab7116"
+    },
+    {
+      "name": "split_config.en.apk",
+      "bytes": 356562,
+      "sha512": "54723287d196879a5b9059d484dc8c7f3277e6998e2c7a64a81e42686f2b5b85f32463d4aa20c6561bfc9c4c033e2e68f9362b8bbc2f94117c8f502dacbddbb7"
+    },
+    {
+      "name": "split_config.xhdpi.apk",
+      "bytes": 2240259,
+      "sha512": "e2deb622780f5768792b626d2f3317f90e2e492d5544d1235006a9f1b168d0056f316ee07078c175e117ce2309382d150304e98a72249adc3e709d895ed71068"
+    }
+  ]
+}

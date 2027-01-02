@@ -1,0 +1,47 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.google.android.apps.maps:26.50.01.1037654286",
+  "identifier": "com.google.android.apps.maps",
+  "softwareVersion": "26.50.01.1037654286",
+  "civic:versionCode": 1068929364,
+  "civic:minSdk": 32,
+  "civic:targetSdk": 37,
+  "civic:systemStubPath": "/product/app/Maps",
+  "civic:sealedAtUtc": "2027-01-02T08:28:20Z",
+  "civic:totalBytes": 123699658,
+  "civic:merkleRootSha512Raw": "c3819f66428c1c9a83e174fba491337fecfa22a57149e007cc27949d4048e7b623d2f1067f3e07a468ec1f2471220bb638b11bee3e4fda7fd1e2cb7324e25da7",
+  "civic:merkleRootSha512Ascii": "05130030749b6f8c82e657cca6b1c5d42a5b6be524dc251177bcb45865066c035f05bf5a70a33a8ff79dc2b673b86104b5bccf57834c0922ee117b7a938bf123",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "bytes": 76011472,
+      "sha512": "aa8b2bb0e165131ce20547f22d8511ea90277df07a2d489845124015aa07d0074511a19d13472b782d43a27cd6c512652d6e4521fea410f83941e8cd5a328c80"
+    },
+    {
+      "name": "split_config.arm64_v8a.apk",
+      "bytes": 44369504,
+      "sha512": "ffc51d4d01c0086ec9a9085c8cd9d58acf59c98af0d3ad452ffdab354797e2888e2df81ff6f8d758cfbe9b6a1d9f91b7d7837494bf4ad6c083f4e323dbd33047"
+    },
+    {
+      "name": "split_config.az.apk",
+      "bytes": 958674,
+      "sha512": "9c07c89dde4f8a74fd52d9b6f0145293fccd65caa0611ead12f6e14a22ad188e3a1e92d44f26834b0e315c30035d465eb529366c5b420940d7dd8f592d0271cf"
+    },
+    {
+      "name": "split_config.en.apk",
+      "bytes": 1319122,
+      "sha512": "cc2d543349b60d6267e570e30fe203892f0d4c684cc4acc68e92dab55344b4375d469284780bd6f6f94359bc2fa367b1f99a516765af71a0cd9e251524922c22"
+    },
+    {
+      "name": "split_config.xhdpi.apk",
+      "bytes": 1040886,
+      "sha512": "090c42992843d4fe1280827559805a08754192efd778348b7fba222e81ca943c06ab65933b4b5393a2bfd440124d63289869bcf01d7d0ab78534c5829c21d31f"
+    }
+  ]
+}

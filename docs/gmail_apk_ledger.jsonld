@@ -1,0 +1,47 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.google.android.gm:2026.12.07.1044564123.Release",
+  "identifier": "com.google.android.gm",
+  "softwareVersion": "2026.12.07.1044564123.Release",
+  "civic:versionCode": 66261326,
+  "civic:minSdk": 32,
+  "civic:targetSdk": 37,
+  "civic:systemStubPath": "/product/app/Gmail2",
+  "civic:sealedAtUtc": "2027-01-02T08:28:20Z",
+  "civic:totalBytes": 134879285,
+  "civic:merkleRootSha512Raw": "a0ba551821a11998ff9d77f5f8876b38d64ac30700a2c37c0a563b6f028574d15dac84dae7900bf62462706b54c045b8ec43fab48cb9f1894e6913691b8daa1b",
+  "civic:merkleRootSha512Ascii": "a4c84a791591e3f9e94e564d7703cf4ee02b335c13de9729e39056e8579317b72391818b5da5eddd43ba0bf19203e38303ef21cad6c9a4a3a122164e803c9cb9",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "bytes": 89537276,
+      "sha512": "f2902d823fedd22316e6e07e0a7632cc10a2cfe8fffc7626333ab5c2ca1d0052e736e61ae9886f220e9d65f1bae1f2d9c421cb2094138bbbf883576b4163276f"
+    },
+    {
+      "name": "split_config.arm64_v8a.apk",
+      "bytes": 41288602,
+      "sha512": "2e92691ecfdf8a9deffd9902bdf7c66201e5e6b0779974d1147e8f45e573adaa93c4e0790a79cc60b1f5c2625b12a301c541fc48ca2900d1e874c858ef1f5be1"
+    },
+    {
+      "name": "split_config.az.apk",
+      "bytes": 1351890,
+      "sha512": "65fe3d4912cf0031a738b29d9e92d38c6be5bdbaf5a8deeba9b8a192f6c851c568d25c05dffc18df8b234bdc2ea793523a7b5146c7419d07724a13a6a32ec2cf"
+    },
+    {
+      "name": "split_config.en.apk",
+      "bytes": 1437906,
+      "sha512": "5616d072612ac21fb1ee986484819eb9e9b26d52f67ee124b5e1e3ceb6117e4730844d38be5dda4900be99fb627637a5f4dbeca1fef32d08df95c1053899f959"
+    },
+    {
+      "name": "split_config.xhdpi.apk",
+      "bytes": 1263611,
+      "sha512": "27575138c5a052e8eab65d07d1a6eaceac152fd0182df76787f36481818e886cb87daa27fb5ec1d9a1fa9c8f34a197a149b2eeb906f65608e02a4e022b33e261"
+    }
+  ]
+}
