@@ -8,11 +8,11 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2027-01-02T10:40:50Z",
-  "civic:packageCount": 20,
-  "civic:totalSuiteBytes": 2227162455,
-  "civic:superMerkleRootSha512Raw": "8001c523bd929f67498bea9cd5349bea2b72e2fc0d650d7fa5711a2aabd623095ad53c62fafa825f393c928efe201243dce1cdf4e795b0de11d7b4087fb99694",
-  "civic:superMerkleRootSha512Ascii": "aa067521aab62b655ebe9fcc6b182f993d3085784cb66a3873c2e222076e89bd3cba233b294ca3bc72b512eb5232064f0ed63eb85b265d37f6c714e90bfb5394",
+  "civic:sealedAtUtc": "2027-01-02T11:32:18Z",
+  "civic:packageCount": 21,
+  "civic:totalSuiteBytes": 2231154511,
+  "civic:superMerkleRootSha512Raw": "0ae80c95c2f9a3b5e50ad51a3e00994b6365dc08c770add9df7ff2f5e3bcaff8756c77ef007aea8b74e9e46b37809a2a032e080327c832d9f337b541385d14d8",
+  "civic:superMerkleRootSha512Ascii": "e180c9fd03841068b298c8a0c4194e613da65962cbc12a2b5f1dcffe9f1c221c8da64e988540edd0b5372472cb9f407b1cd59766f2fc37b902eb55e70c2b2e30",
   "civic:packages": [
     {
       "identifier": "com.google.android.apps.bard",
@@ -134,6 +134,17 @@
       "componentCount": 1,
       "merkleRootSha512Raw": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b",
       "merkleRootSha512Ascii": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b"
+    },
+    {
+      "identifier": "com.android.nfc",
+      "softwareVersion": "15",
+      "versionCode": 35,
+      "ledgerFile": "nfc_apk_ledger.jsonld",
+      "ledgerSha512": "b322d0954a31a536bfe3347a534511eb531e88ae62cda1459747f7b2ceadd19db11c08591edd05150cfadfadb822f7ec499f58cba132794d7410e2a34b6867ed",
+      "totalBytes": 3992056,
+      "componentCount": 1,
+      "merkleRootSha512Raw": "05e38515e81299cdc6aaa6c29dc5164b8dcca0339641d3c1313420db9249ea9cefa38355db2d2f46ca1a0a24ad17b3366cd3e615c07819a40fc8d9cd8b361841",
+      "merkleRootSha512Ascii": "05e38515e81299cdc6aaa6c29dc5164b8dcca0339641d3c1313420db9249ea9cefa38355db2d2f46ca1a0a24ad17b3366cd3e615c07819a40fc8d9cd8b361841"
     },
     {
       "identifier": "com.motorola.securityhub",

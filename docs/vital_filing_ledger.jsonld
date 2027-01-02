@@ -74,10 +74,10 @@
   },
   "civic:androidSuiteAnchor": {
     "ledger": "docs/android_suite_ledger.jsonld",
-    "ledgerSha512": "010eef6d74aa63c338d04adc69f53379c0ddd10a663478c971ac83c49b8b9a54a08ad9e0d790ec4877ba83cb2c1fd8239a2d396d48529a53995c6ccd5047ab8c",
-    "superMerkleRootSha512Raw": "8001c523bd929f67498bea9cd5349bea2b72e2fc0d650d7fa5711a2aabd623095ad53c62fafa825f393c928efe201243dce1cdf4e795b0de11d7b4087fb99694",
-    "packageCount": 20,
-    "totalSuiteBytes": 2227162455,
-    "chainedAtUtc": "2027-01-02T10:40:50Z"
+    "ledgerSha512": "c15b6faf0a6c4756e3716157939c999669f1336da2b8157f72d0a5f2def2aa3248ea6ccdffb6322d36c3fcf32d933659e530eb8c3dfa559d1bfff0eb43067347",
+    "superMerkleRootSha512Raw": "0ae80c95c2f9a3b5e50ad51a3e00994b6365dc08c770add9df7ff2f5e3bcaff8756c77ef007aea8b74e9e46b37809a2a032e080327c832d9f337b541385d14d8",
+    "packageCount": 21,
+    "totalSuiteBytes": 2231154511,
+    "chainedAtUtc": "2027-01-02T11:32:18Z"
   }
 }

@@ -1,0 +1,35 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.android.nfc:15:35",
+  "name": "Android NFC Service",
+  "applicationCategory": "SystemApplication",
+  "operatingSystem": "Android 15 (SDK 35)",
+  "softwareVersion": "15",
+  "civic:packageName": "com.android.nfc",
+  "civic:versionCode": 35,
+  "civic:minSdk": 35,
+  "civic:targetSdk": 35,
+  "civic:sharedUserId": "android.uid.nfc",
+  "civic:appId": 1027,
+  "civic:signingCertificate": "fc65b29f",
+  "civic:apkSigningVersion": 3,
+  "civic:sealedAtUtc": "2027-01-02T11:32:18Z",
+  "civic:totalBytes": 3992056,
+  "civic:merkleRootSha512Raw": "05e38515e81299cdc6aaa6c29dc5164b8dcca0339641d3c1313420db9249ea9cefa38355db2d2f46ca1a0a24ad17b3366cd3e615c07819a40fc8d9cd8b361841",
+  "civic:merkleRootSha512Ascii": "05e38515e81299cdc6aaa6c29dc5164b8dcca0339641d3c1313420db9249ea9cefa38355db2d2f46ca1a0a24ad17b3366cd3e615c07819a40fc8d9cd8b361841",
+  "civic:components": [
+    {
+      "name": "NQNfcNci.apk",
+      "split": "base",
+      "codePath": "/system_ext/priv-app/NQNfcNci/NQNfcNci.apk",
+      "bytes": 3992056,
+      "sha512": "05e38515e81299cdc6aaa6c29dc5164b8dcca0339641d3c1313420db9249ea9cefa38355db2d2f46ca1a0a24ad17b3366cd3e615c07819a40fc8d9cd8b361841"
+    }
+  ]
+}
