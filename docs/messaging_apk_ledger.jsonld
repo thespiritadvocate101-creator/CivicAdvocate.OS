@@ -1,0 +1,33 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "civic": "https://civicadvocate.os"
+    }
+  ],
+  "@type": "SoftwareApplication",
+  "@id": "urn:android:package:com.google.android.apps.messaging:messages.android_20261203_04_RC03.phone_dynamic",
+  "identifier": "com.google.android.apps.messaging",
+  "softwareVersion": "messages.android_20261203_04_RC03.phone_dynamic",
+  "civic:versionCode": 330909063,
+  "civic:minSdk": 32,
+  "civic:targetSdk": 37,
+  "civic:systemStub": {
+    "codePath": "/product/priv-app/Messages",
+    "softwareVersion": "messages.android_20250225_00_RC03.phone_dynamic",
+    "versionCode": 272158063,
+    "minSdk": 26,
+    "targetSdk": 35
+  },
+  "civic:sealedAtUtc": "2027-01-02T07:53:55Z",
+  "civic:totalBytes": 96204420,
+  "civic:merkleRootSha512Raw": "a2f234878e2b212d8a8f660b40a768c4cd01890fbb012d6a076a2fe4b1a3aa32a4206e0d64ae7badf6af4703de508381675e65af24e14104217a05c13040dce4",
+  "civic:merkleRootSha512Ascii": "a2f234878e2b212d8a8f660b40a768c4cd01890fbb012d6a076a2fe4b1a3aa32a4206e0d64ae7badf6af4703de508381675e65af24e14104217a05c13040dce4",
+  "civic:components": [
+    {
+      "name": "base.apk",
+      "bytes": 96204420,
+      "sha512": "a2f234878e2b212d8a8f660b40a768c4cd01890fbb012d6a076a2fe4b1a3aa32a4206e0d64ae7badf6af4703de508381675e65af24e14104217a05c13040dce4"
+    }
+  ]
+}
