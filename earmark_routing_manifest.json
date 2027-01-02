@@ -2,10 +2,10 @@
   "account_id": "INSERT_OFFICIAL_STATE_CLAIM_ID_HERE",
   "allocation_target": "Texas Comptroller of Public Accounts",
   "android_suite_ledger_binding": {
-    "bound_at_utc": "2027-01-02T07:54:09Z",
+    "bound_at_utc": "2027-01-02T08:03:42Z",
     "ledger_path": "docs/android_suite_ledger.jsonld",
-    "ledger_sha512": "c73c6d05ec4f5665e455a81a9848004f20447dff53d510c2c0246b3a23ddb5703f909ff7ab1b19ede2cf10b709feaeed55c86ae41fb1b1a63e5102e911c16450",
-    "package_count": 9,
+    "ledger_sha512": "944772dd7de8fc877348d9b85d1f98678249dbf5ef39f8df0b71cfff08a6c521cdf63951e8b472d3d28aa3ff30603bb96343e0a5f063706fc23b06d8d1c75e14",
+    "package_count": 10,
     "packages": [
       {
         "identifier": "com.google.android.apps.bard",
@@ -38,6 +38,11 @@
         "softwareVersion": "15"
       },
       {
+        "identifier": "com.termux",
+        "merkleRootSha512Raw": "c0e953b33ea938e0e574a4de9ac1f8fca51c83fd517ee1b962606f4c45c54329019b5d61c3ed7807dcf3d27dee21c79a4ca2300b4a04e4699f5297031c70fd53",
+        "softwareVersion": "googleplay.2026.10.09"
+      },
+      {
         "identifier": "com.enflick.android.TextNow",
         "merkleRootSha512Raw": "16ae59d0b9752bb0eabc7e79c8e4635e62659e7e4ad38cc1601f00c032f4c43a04216112c9feb6657f944cdc0492e37da447cb66d644217523fa62a63a6c8df4",
         "softwareVersion": "26.51.0.0"
@@ -53,11 +58,11 @@
         "softwareVersion": "159.0.8154.107"
       }
     ],
-    "super_merkle_root_sha512_raw": "584ff7489c9af918c049224b8dcb2763be8329977ac34810d4bf221fd497e0ea41a97da1d15956a183154833b28621901d86bb655abe152a02f0b5d1ef685624",
-    "total_suite_bytes": 1497855643
+    "super_merkle_root_sha512_raw": "965512fa260d6d423a28166b10dfe347aeadfedb853530bd787bc448e7ee8b6b0e1581789010ae141159e8da00167402889629110c584c208a287bba739f7926",
+    "total_suite_bytes": 1499421522
   },
   "classification": "Verified Unclaimed Property Claim Master Reserve",
-  "cryptographic_seal": "4ae8421013cac9000f65df3692e70d71ddc74d4280c54a0df2c12c67019178b721c89a4d25b32a85fe3af41f401e8662916476bf82a6e741cbbb00cca78a94ef",
+  "cryptographic_seal": "a1e50aae2f0df668ce9ea96f37f8203d3e7955850c3b435bb19f92b1a2ef5cc616c28a0e1c6ca79725679858a7d7a8c6e1e83484cde282cb6025a7f34e22ffa6",
   "destination_routing": {
     "entity": "State Treasury / Holder Portal",
     "timestamp_utc": "2026-09-27T20:23:13.819016+00:00",
@@ -65,12 +70,12 @@
   },
   "earmark_amount": 0.0,
   "master_chain_binding": {
-    "android_suite_sha512": "c73c6d05ec4f5665e455a81a9848004f20447dff53d510c2c0246b3a23ddb5703f909ff7ab1b19ede2cf10b709feaeed55c86ae41fb1b1a63e5102e911c16450",
-    "audit_summary_sha512": "ed16e95e2476a77fedafb973e2acd280790faace28960f37130043fba5a418a820eba7d1bc7d2b316fd73286452ce29108067b8016e550501a40e2da6622a926",
-    "chained_at_utc": "2027-01-02T07:54:09Z",
-    "masterStateRoot": "293f54685760831906e4be6584a397dd9af76d0295796073354953198f7175614b1418ca68127bbba0e00b488acebc0b546e22640a9df600196f5e0988a76e6b",
+    "android_suite_sha512": "944772dd7de8fc877348d9b85d1f98678249dbf5ef39f8df0b71cfff08a6c521cdf63951e8b472d3d28aa3ff30603bb96343e0a5f063706fc23b06d8d1c75e14",
+    "audit_summary_sha512": "35b1b053db162b6e07d21fb663d42e6a3682de9801c58090b0abd76b83285ef2ed6b7e16638fe4ac67b3a161b0a6ea7cb247d592d9fa4d860015159ca9741250",
+    "chained_at_utc": "2027-01-02T08:03:42Z",
+    "masterStateRoot": "be840b9c347f414eb28fcfb0981b805d1f9c6902f53ea926b6e841224a95fb719f0ead793c764d0949531f80448e1429f6d49957a697fb9cd4605ec5b9f1f563",
     "opbnb_ledger_sha512": "059cb7ff31355f30f9ce45412a57541e284fd15630f807ed2f2adf3309a14d5f395f8fc367443fc94744a27d4043713bd8389747bbef4a010ea7bcdc551e7697",
-    "super_merkle_root_sha512_raw": "584ff7489c9af918c049224b8dcb2763be8329977ac34810d4bf221fd497e0ea41a97da1d15956a183154833b28621901d86bb655abe152a02f0b5d1ef685624",
+    "super_merkle_root_sha512_raw": "965512fa260d6d423a28166b10dfe347aeadfedb853530bd787bc448e7ee8b6b0e1581789010ae141159e8da00167402889629110c584c208a287bba739f7926",
     "vital_filing_ledger_sha512": "0982a770f3baf4a6d398c909e73f2c5e2f13d09e930de241d3eb64e077925593de6582b63d5464fd10945c5bbe9104f08af4cd6f6d663281a339fb85a279ae5e"
   },
   "opbnb_ledger_binding": {

@@ -8,10 +8,10 @@
   "@type": "SoftwareSourceCode",
   "@id": "urn:civicadvocate:os:android-suite-ledger",
   "name": "CivicAdvocate.OS Android Suite Super-Merkle Ledger",
-  "civic:sealedAtUtc": "2027-01-02T07:53:56Z",
-  "civic:packageCount": 9,
-  "civic:totalSuiteBytes": 1497855643,
-  "civic:superMerkleRootSha512Raw": "584ff7489c9af918c049224b8dcb2763be8329977ac34810d4bf221fd497e0ea41a97da1d15956a183154833b28621901d86bb655abe152a02f0b5d1ef685624",
+  "civic:sealedAtUtc": "2027-01-02T08:03:32Z",
+  "civic:packageCount": 10,
+  "civic:totalSuiteBytes": 1499421522,
+  "civic:superMerkleRootSha512Raw": "965512fa260d6d423a28166b10dfe347aeadfedb853530bd787bc448e7ee8b6b0e1581789010ae141159e8da00167402889629110c584c208a287bba739f7926",
   "civic:superMerkleRootSha512Ascii": null,
   "civic:packages": [
     {
@@ -79,6 +79,17 @@
       "componentCount": 1,
       "merkleRootSha512Raw": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b",
       "merkleRootSha512Ascii": "e7ea70ba28ae54bb5c9b9d25d572b037baca76fbaacc4abee22efb56b4b2b0ebf74270f1c2396738dfadde79a19ff4a16c721475d19cd285151c50335735695b"
+    },
+    {
+      "identifier": "com.termux",
+      "softwareVersion": "googleplay.2026.10.09",
+      "versionCode": 142,
+      "ledgerFile": "termux_apk_ledger.jsonld",
+      "ledgerSha512": "76c444f9f6a44542611d96191f23625a4cf91feadd233442fec98011c79cce66502059ff31ddcfcf17dfd3ced95e692cd6051a519ab58ee929d5ee1bfdb3d613",
+      "totalBytes": 1565879,
+      "componentCount": 1,
+      "merkleRootSha512Raw": "c0e953b33ea938e0e574a4de9ac1f8fca51c83fd517ee1b962606f4c45c54329019b5d61c3ed7807dcf3d27dee21c79a4ca2300b4a04e4699f5297031c70fd53",
+      "merkleRootSha512Ascii": "c0e953b33ea938e0e574a4de9ac1f8fca51c83fd517ee1b962606f4c45c54329019b5d61c3ed7807dcf3d27dee21c79a4ca2300b4a04e4699f5297031c70fd53"
     },
     {
       "identifier": "com.enflick.android.TextNow",
